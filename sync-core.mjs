@@ -226,10 +226,14 @@ function settle(rows, q, cashIndex = false) {
     /* 现金指数：price 取 regularMarketPrice（收盘后即官方收盘）；前收取"不晚于美东当日的
        末根日K"。注意不能用 quote.regularMarketPreviousClose——亚太指数在次日上午查询时，
        Yahoo 给的前收仍是"上一交易日的前收"，会整体错一根（HSI/上证/日经都会中招）。
-       仅当 price 与末根K线完全相等（chart 已含最新结算）时才退到倒数第二根；
-       原先是 0.1% 容差，遇到当日微涨（STOXX50 +0.09%）会误判同一根、涨跌幅被放大。 */
+       仅当 price 与末根K线视为同一收盘（chart 已含最新结算）时才退到倒数第二根；
+       原先是 0.1% 容差，遇到当日微涨（STOXX50 +0.09%）会误判同一根、涨跌幅被放大；
+       改为完全相等后又太严——quote 价常是 chart 收盘的四舍五入值（^RUT 2750.297 vs
+       2750.30005），差 0.003 超过 1e-6 容差导致 prev 误取末根本身、chg=0（2026-11-30 场）。
+       折中：按两位小数舍入后比较。 */
     const price = q.regularMarketPrice;
-    const same = Math.abs(price - l2.close) <= Math.abs(l2.close) * 1e-6;
+    const same = price != null &&
+      Math.abs(Math.round(price * 100) - Math.round(l2.close * 100)) < 1;
     return { date: et, price, prev: same ? p2.close : l2.close, fixed: true };
   }
   const price = live && q.regularMarketPreviousClose != null ? q.regularMarketPreviousClose : q.regularMarketPrice;
