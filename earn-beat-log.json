@@ -965,5 +965,31 @@
   "addedAt": "2026-11-14T02:49:39.950Z",
   "zhDone": true,
   "isNew": false
+ },
+ {
+  "d": "2026-12-01",
+  "sess": "pre",
+  "sym": "VSTS",
+  "name": "Vestis",
+  "size": "小型",
+  "cut": 8,
+  "chg": null,
+  "at": null,
+  "px": null,
+  "mcap": 1930859140,
+  "capPx": 15.78,
+  "mcapAt": null,
+  "epsAct": 0.21,
+  "epsEst": 0.169,
+  "surp": 24.6,
+  "rev": 661816000,
+  "net": 15673000,
+  "sec": "租赁服务",
+  "desc": "Vestis Corporation 在美国和加拿大提供制服租赁和工作场所用品。其产品包括制服选项，如衬衫、裤子、外套、长袍、磨砂服、高能见度服装、无颗粒服装和阻燃服装，以及鞋子和配饰",
+  "guide": null,
+  "q": "2026Q4",
+  "addedAt": "2026-12-02T01:07:00.969Z",
+  "zhDone": true,
+  "isNew": true
  }
 ]
