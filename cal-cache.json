@@ -691,5 +691,24 @@
   "symbols": [
    "MOB"
   ]
+ },
+ "2026-12-02|time-pre-market": {
+  "at": "2026-12-02T14:51:47.782Z",
+  "symbols": [
+   "BMO",
+   "BNS",
+   "DCI",
+   "M",
+   "VFS",
+   "SIG",
+   "CBRL",
+   "CXM",
+   "WDH",
+   "SY"
+  ]
+ },
+ "2026-12-01|time-after-hours": {
+  "at": "2026-12-02T14:51:48.839Z",
+  "symbols": []
  }
 }
