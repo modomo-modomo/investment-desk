@@ -710,5 +710,32 @@
  "2026-12-01|time-after-hours": {
   "at": "2026-12-02T14:51:48.839Z",
   "symbols": []
+ },
+ "2026-12-03|time-pre-market": {
+  "at": "2026-12-03T14:54:55.129Z",
+  "symbols": [
+   "RY",
+   "TD",
+   "CM",
+   "KR",
+   "DG",
+   "BF.B",
+   "HRL",
+   "VSXY",
+   "SAIC",
+   "DOO",
+   "PVH",
+   "HOV",
+   "CSIQ",
+   "CAL",
+   "BBW",
+   "GCO",
+   "LE",
+   "MNY"
+  ]
+ },
+ "2026-12-02|time-after-hours": {
+  "at": "2026-12-03T14:54:57.179Z",
+  "symbols": []
  }
 }
