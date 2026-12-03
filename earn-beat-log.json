@@ -1016,6 +1016,32 @@
   "q": "2026Q4",
   "addedAt": "2026-12-02T14:53:42.885Z",
   "zhDone": true,
+  "isNew": false
+ },
+ {
+  "d": "2026-12-02",
+  "sess": "pre",
+  "sym": "BMO",
+  "name": "Bank Of Montreal",
+  "size": "大市值",
+  "cut": 3,
+  "chg": null,
+  "at": null,
+  "px": null,
+  "mcap": 108524773000,
+  "capPx": 162.81,
+  "mcapAt": null,
+  "epsAct": 3.74,
+  "epsEst": 3.716,
+  "surp": 0.6,
+  "rev": 9670000000,
+  "net": 2363000000,
+  "sec": "银行 - 多元化",
+  "desc": "蒙特利尔银行主要在北美提供多元化的金融服务。它通过加拿大个人和商业银行业务运营；美国银行业；财富管理；和资本市场部分。该公司提供支票账户、储蓄账户、货币市场和证书",
+  "guide": null,
+  "q": "2026Q4",
+  "addedAt": "2026-12-03T01:07:41.446Z",
+  "zhDone": true,
   "isNew": true
  }
 ]
