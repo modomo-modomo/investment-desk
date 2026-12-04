@@ -737,5 +737,16 @@
  "2026-12-02|time-after-hours": {
   "at": "2026-12-03T14:54:57.179Z",
   "symbols": []
+ },
+ "2026-12-04|time-pre-market": {
+  "at": "2026-12-04T13:49:35.021Z",
+  "symbols": [
+   "CMCM",
+   "JFIN"
+  ]
+ },
+ "2026-12-03|time-after-hours": {
+  "at": "2026-12-04T13:49:37.073Z",
+  "symbols": []
  }
 }
