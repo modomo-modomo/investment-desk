@@ -230,10 +230,13 @@ function settle(rows, q, cashIndex = false) {
        原先是 0.1% 容差，遇到当日微涨（STOXX50 +0.09%）会误判同一根、涨跌幅被放大；
        改为完全相等后又太严——quote 价常是 chart 收盘的四舍五入值（^RUT 2750.297 vs
        2750.30005），差 0.003 超过 1e-6 容差导致 prev 误取末根本身、chg=0（2026-11-30 场）。
-       折中：按两位小数舍入后比较。 */
+       两位小数舍入比较仍不够：交易所官方价精度更低（^RUT 2772.9 vs chart 2772.909912、
+       ^FTSE 10976.26 vs 10976.2998），舍入后差 1~4 同样漏判（2026-12-07 场）。
+       根治：改用日期判断——chart 末根日期已到 quote 的美东当日（rows2 已 filter <= et），
+       即说明 chart 已含当天结算根、price 与 l2.close 是同一收盘（精度不同无妨），prev 取 p2。
+       此判断不看价格差，彻底避开舍入失配，也不把微涨当日（STOXX50 +0.09%）误判为同一根。 */
     const price = q.regularMarketPrice;
-    const same = price != null &&
-      Math.abs(Math.round(price * 100) - Math.round(l2.close * 100)) < 1;
+    const same = price != null && norm(l2.date) === norm(et);
     return { date: et, price, prev: same ? p2.close : l2.close, fixed: true };
   }
   const price = live && q.regularMarketPreviousClose != null ? q.regularMarketPreviousClose : q.regularMarketPrice;

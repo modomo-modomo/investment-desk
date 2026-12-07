@@ -1,10 +1,10 @@
 window.WIND_LIVE = {
  "meta": {
-  "syncedAt": "2026-12-05T00:21:44.862Z",
+  "syncedAt": "2026-12-07T01:01:04.531Z",
   "source": "Yahoo Finance",
   "stockDate": "20261204",
-  "indexDate": "20261204",
-  "crossDate": "20261204"
+  "indexDate": "20261206",
+  "crossDate": "20261206"
  },
  "stocks": {
   "TSLA.O": {
@@ -18,7 +18,7 @@ window.WIND_LIVE = {
    "ytd": -6.26,
    "mcap": 1623200104448,
    "pre": null,
-   "post": -1.28
+   "post": -1.3
   },
   "META.O": {
    "name": "脸书(META PLATFORMS)",
@@ -31,7 +31,7 @@ window.WIND_LIVE = {
    "ytd": -3.8,
    "mcap": 1599440158720,
    "pre": null,
-   "post": -1.18
+   "post": -1.25
   },
   "IREN.O": {
    "name": "IREN",
@@ -44,7 +44,7 @@ window.WIND_LIVE = {
    "ytd": -66.09,
    "mcap": 6144694784,
    "pre": null,
-   "post": -2.62
+   "post": -2.9
   },
   "NBIS.O": {
    "name": "NEBIUS",
@@ -57,7 +57,7 @@ window.WIND_LIVE = {
    "ytd": 13.01,
    "mcap": 29773529088,
    "pre": null,
-   "post": -2.89
+   "post": -2.87
   },
   "CRWV.O": {
    "name": "COREWEAVE",
@@ -70,7 +70,7 @@ window.WIND_LIVE = {
    "ytd": -39.56,
    "mcap": 26660665344,
    "pre": null,
-   "post": -2.38
+   "post": -3.09
   },
   "BE.N": {
    "name": "BLOOM ENERGY",
@@ -83,7 +83,7 @@ window.WIND_LIVE = {
    "ytd": 118.37,
    "mcap": 63716974592,
    "pre": null,
-   "post": -2.77
+   "post": -2.88
   },
   "AMD.O": {
    "name": "超威半导体(AMD)",
@@ -96,7 +96,7 @@ window.WIND_LIVE = {
    "ytd": 101.88,
    "mcap": 746666328064,
    "pre": null,
-   "post": -1.94
+   "post": -2.23
   },
   "TSM.N": {
    "name": "台积电(TAIWAN SEMICONDUCTOR MANUFACTURING)",
@@ -109,7 +109,7 @@ window.WIND_LIVE = {
    "ytd": 12.14,
    "mcap": 1858883813376,
    "pre": null,
-   "post": -1.68
+   "post": -1.76
   },
   "TER.O": {
    "name": "泰瑞达(TERADYNE)",
@@ -122,7 +122,7 @@ window.WIND_LIVE = {
    "ytd": 13.51,
    "mcap": 36782993408,
    "pre": null,
-   "post": -0.68
+   "post": -2.76
   },
   "ONTO.N": {
    "name": "ONTO INNOVATION",
@@ -148,7 +148,7 @@ window.WIND_LIVE = {
    "ytd": 95.9,
    "mcap": 137626206208,
    "pre": null,
-   "post": -2.09
+   "post": -1.54
   },
   "RBRK.N": {
    "name": "RUBRIK",
@@ -161,7 +161,7 @@ window.WIND_LIVE = {
    "ytd": 62.51,
    "mcap": 25655162880,
    "pre": null,
-   "post": -1.71
+   "post": -2.52
   },
   "OKTA.O": {
    "name": "OKTA",
@@ -174,7 +174,7 @@ window.WIND_LIVE = {
    "ytd": 173.09,
    "mcap": 39963697152,
    "pre": null,
-   "post": -1.49
+   "post": -1.38
   },
   "CHKP.O": {
    "name": "CHECK POINT SOFTWARE TECHNOLOGIES",
@@ -200,7 +200,7 @@ window.WIND_LIVE = {
    "ytd": -17.98,
    "mcap": 1792836239360,
    "pre": null,
-   "post": -1.9
+   "post": -0.95
   },
   "2105.HK": {
    "name": "来凯医药(LAEKNA)",
@@ -265,7 +265,7 @@ window.WIND_LIVE = {
    "ytd": 31.81,
    "mcap": 1268483227648,
    "pre": null,
-   "post": -0.01
+   "post": 0.02
   },
   "688825.SH": {
    "name": "长鑫科技(CXMT)",
@@ -343,7 +343,7 @@ window.WIND_LIVE = {
    "ytd": -40.06,
    "mcap": 62187925504,
    "pre": null,
-   "post": -1.64
+   "post": -2.16
   },
   "SOFI.O": {
    "name": "SOFI TECHNOLOGIES",
@@ -356,7 +356,7 @@ window.WIND_LIVE = {
    "ytd": -52.88,
    "mcap": 16794053632,
    "pre": null,
-   "post": -1.42
+   "post": -1.55
   },
   "ABCL.O": {
    "name": "ABCELLERA BIOLOGICS",
@@ -369,7 +369,7 @@ window.WIND_LIVE = {
    "ytd": 263.56,
    "mcap": 4072925184,
    "pre": null,
-   "post": -1.19
+   "post": -1.2
   },
   "TWST.O": {
    "name": "TWIST BIOSCIENCE",
@@ -382,7 +382,7 @@ window.WIND_LIVE = {
    "ytd": 239.86,
    "mcap": 7505110016,
    "pre": null,
-   "post": -0.98
+   "post": -1.89
   },
   "MRNA.O": {
    "name": "MODERNA",
@@ -395,7 +395,7 @@ window.WIND_LIVE = {
    "ytd": 720.93,
    "mcap": 102506676224,
    "pre": null,
-   "post": -0.61
+   "post": -0.36
   },
   "LITE.O": {
    "name": "LUMENTUM",
@@ -408,7 +408,7 @@ window.WIND_LIVE = {
    "ytd": 49.66,
    "mcap": 52404088832,
    "pre": null,
-   "post": -2.57
+   "post": -2.92
   },
   "AEHR.O": {
    "name": "AEHR TEST SYSTEMS",
@@ -421,7 +421,7 @@ window.WIND_LIVE = {
    "ytd": 132.08,
    "mcap": 1686636160,
    "pre": null,
-   "post": -2.29
+   "post": -2.8
   },
   "FROG.O": {
    "name": "JFROG",
@@ -434,7 +434,7 @@ window.WIND_LIVE = {
    "ytd": 101.61,
    "mcap": 14967163904,
    "pre": null,
-   "post": -0.74
+   "post": -1.75
   },
   "301000.SZ": {
    "name": "肇民科技(ZHAOMIN TECH)",
@@ -627,22 +627,22 @@ window.WIND_LIVE = {
   },
   "N225.GI": {
    "name": "日经225",
-   "date": "20261204",
-   "level": 59944.73,
-   "prev": 61609.9,
-   "chg": -2.7,
-   "d5": 4.25,
-   "d20": -4.97,
+   "date": "20261206",
+   "level": 60077.75,
+   "prev": 59944.73,
+   "chg": 0.22,
+   "d5": 0.01,
+   "d20": -1.64,
    "amount": null
   },
   "KS11.GI": {
    "name": "韩国综合指数",
-   "date": "20261204",
-   "level": 5241.55,
-   "prev": 5518.27,
-   "chg": -5.01,
-   "d5": 11.26,
-   "d20": -7.78,
+   "date": "20261206",
+   "level": 5226.23,
+   "prev": 5241.55,
+   "chg": -0.29,
+   "d5": 0.1,
+   "d20": 3.29,
    "amount": null
   },
   "GDAXI.GI": {
@@ -651,8 +651,8 @@ window.WIND_LIVE = {
    "level": 25917.05,
    "prev": 25812.68,
    "chg": 0.4,
-   "d5": 2.78,
-   "d20": -1.97,
+   "d5": 1.87,
+   "d20": -1.55,
    "amount": null
   },
   "FTSE.GI": {
@@ -661,8 +661,8 @@ window.WIND_LIVE = {
    "level": 10976.26,
    "prev": 10926.5,
    "chg": 0.46,
-   "d5": 3.46,
-   "d20": 1.36,
+   "d5": 2.59,
+   "d20": 1.8,
    "amount": null
   },
   "SX5E.DF": {
@@ -671,148 +671,8 @@ window.WIND_LIVE = {
    "level": 6201.54,
    "prev": 6221.01,
    "chg": -0.31,
-   "d5": 3.11,
-   "d20": -1.02,
-   "amount": null
-  },
-  "HSI.HI": {
-   "name": "恒生指数",
-   "date": "20261204",
-   "level": 22272.52,
-   "prev": 22536.62,
-   "chg": -1.17,
-   "d5": -1.86,
-   "d20": -10.18,
-   "amount": null
-  },
-  "HSTECH.HI": {
-   "name": "恒生科技指数",
-   "date": "20261204",
-   "level": 3469.14,
-   "prev": 3517.81,
-   "chg": -1.38,
-   "d5": -4.64,
-   "d20": -16.49,
-   "amount": null
-  },
-  "HSHCI.HI": {
-   "name": "恒生医疗保健",
-   "date": "20261204",
-   "level": 3486.37,
-   "prev": 3588.56,
-   "chg": -2.85,
-   "d5": 2,
-   "d20": -5.52,
-   "amount": null
-  },
-  "HSHKI.HI": {
-   "name": "恒生港股通",
-   "date": "20261204",
-   "level": 3211.94,
-   "prev": 3262.3,
-   "chg": -1.54,
-   "d5": -1.74,
-   "d20": -10.96,
-   "amount": null
-  },
-  "HSSCHKY.HI": {
-   "name": "恒生港股通高股息率",
-   "date": "20261204",
-   "level": 2625.56,
-   "prev": 2646.98,
-   "chg": -0.81,
-   "d5": -0.54,
-   "d20": -4.74,
-   "amount": null
-  },
-  "000001.SH": {
-   "name": "上证指数",
-   "date": "20261204",
-   "level": 3618.69,
-   "prev": 3664.02,
-   "chg": -1.24,
-   "d5": 0.34,
-   "d20": -1.93,
-   "amount": null
-  },
-  "000688.SH": {
-   "name": "科创50",
-   "date": "20261204",
-   "level": 1361.08,
-   "prev": 1383.2,
-   "chg": -1.6,
-   "d5": 1.1,
-   "d20": 5.78,
-   "amount": null
-  },
-  "000698.SH": {
-   "name": "科创100",
-   "date": "20261204",
-   "level": 1404.82,
-   "prev": 1463.58,
-   "chg": -4.01,
-   "d5": 3.74,
-   "d20": -5.2,
-   "amount": null
-  },
-  "399006.SZ": {
-   "name": "创业板指",
-   "date": "20261204",
-   "level": 2354.09,
-   "prev": 2464.51,
-   "chg": -4.48,
-   "d5": -3.68,
-   "d20": -8.29,
-   "amount": null
-  },
-  "000300.SH": {
-   "name": "沪深300",
-   "date": "20261204",
-   "level": 4005.79,
-   "prev": 4059.93,
-   "chg": -1.33,
-   "d5": -1.41,
-   "d20": -2.62,
-   "amount": null
-  },
-  "000905.SH": {
-   "name": "中证500",
-   "date": "20261204",
-   "level": 6415.04,
-   "prev": 6594.31,
-   "chg": -2.72,
-   "d5": 1.61,
-   "d20": -4.83,
-   "amount": null
-  },
-  "000852.SH": {
-   "name": "中证1000",
-   "date": "20261204",
-   "level": 6070,
-   "prev": 6315.79,
-   "chg": -3.89,
-   "d5": 1.46,
-   "d20": -8.72,
-   "amount": null
-  },
-  "932000.SH": {
-   "name": "中证2000",
-   "date": "20261204",
-   "level": 2533.96,
-   "prev": 2658.72,
-   "chg": -4.69,
-   "d5": 0.09,
-   "d20": -9.03,
-   "amount": null
-  },
-  "BSE50.BJ": {
-   "name": "北证50",
-   "date": "20261204",
-   "level": 829.12,
-   "prev": 879.5,
-   "chg": -5.73,
-   "d5": -2.66,
-   "d20": -8.89,
+   "d5": 1.84,
+   "d20": -0.48,
    "amount": null
   }
  },
@@ -832,11 +692,11 @@ window.WIND_LIVE = {
   "DXY": {
    "name": "美元指数",
    "unit": "1973年3月=100",
-   "date": "20261204",
-   "value": 105.039,
-   "d1": 0,
-   "d5": 0.99,
-   "d20": 3.48,
+   "date": "20261206",
+   "value": 104.898,
+   "d1": -0.14,
+   "d5": 0.49,
+   "d20": 3.3,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -844,11 +704,11 @@ window.WIND_LIVE = {
   "GOLD": {
    "name": "COMEX黄金(近月)",
    "unit": "美元/金衡盎司",
-   "date": "20261204",
-   "value": 3770.9,
-   "d1": -1.29,
-   "d5": 3.61,
-   "d20": -7.42,
+   "date": "20261206",
+   "value": 3783.3,
+   "d1": 0.33,
+   "d5": 3.21,
+   "d20": -8.03,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -856,11 +716,11 @@ window.WIND_LIVE = {
   "SILVER": {
    "name": "COMEX白银(近月)",
    "unit": "美元/金衡盎司",
-   "date": "20261204",
-   "value": 46.383,
-   "d1": -0.25,
-   "d5": 7.45,
-   "d20": -11.01,
+   "date": "20261206",
+   "value": 46.123,
+   "d1": 0.96,
+   "d5": 7.47,
+   "d20": -11.7,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -868,11 +728,11 @@ window.WIND_LIVE = {
   "COPPER": {
    "name": "COMEX铜(近月，折美元/吨)",
    "unit": "美元/吨",
-   "date": "20261204",
-   "value": 12556.43,
-   "d1": 0.33,
-   "d5": 3.24,
-   "d20": -11.05,
+   "date": "20261206",
+   "value": 12468.24,
+   "d1": 1.39,
+   "d5": 3.54,
+   "d20": -9.5,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -880,11 +740,11 @@ window.WIND_LIVE = {
   "WTI": {
    "name": "WTI原油(近月)",
    "unit": "美元/桶",
-   "date": "20261204",
-   "value": 84.36,
-   "d1": 1.55,
-   "d5": 1.54,
-   "d20": -4.27,
+   "date": "20261206",
+   "value": 83.15,
+   "d1": -1.43,
+   "d5": 0.91,
+   "d20": -8.14,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -892,11 +752,11 @@ window.WIND_LIVE = {
   "BRENT": {
    "name": "布伦特原油(近月)",
    "unit": "美元/桶",
-   "date": "20261204",
-   "value": 92.94,
-   "d1": 1.64,
-   "d5": -2.62,
-   "d20": -1.78,
+   "date": "20261206",
+   "value": 91.63,
+   "d1": -1.41,
+   "d5": -4.21,
+   "d20": -6.78,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
