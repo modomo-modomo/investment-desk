@@ -756,5 +756,32 @@
  "2026-12-04|time-after-hours": {
   "at": "2026-12-07T13:53:46.334Z",
   "symbols": []
+ },
+ "2026-12-08|time-pre-market": {
+  "at": "2026-12-08T13:49:35.375Z",
+  "symbols": [
+   "AZO",
+   "SUNB",
+   "SAIL",
+   "GME",
+   "CNM",
+   "OLLI",
+   "ASO",
+   "KFY",
+   "THO",
+   "BRC",
+   "UNFI",
+   "WLY",
+   "WLYB",
+   "GIII",
+   "YEXT",
+   "DBI",
+   "ANTA",
+   "VERU"
+  ]
+ },
+ "2026-12-07|time-after-hours": {
+  "at": "2026-12-08T13:49:36.407Z",
+  "symbols": []
  }
 }
