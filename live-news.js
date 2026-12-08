@@ -1,8 +1,8 @@
 window.NEWS_DATA = {
  "meta": {
-  "syncedAt": "2026-12-07T13:57:23.300Z",
+  "syncedAt": "2026-12-08T00:21:30.749Z",
   "source": "东方财富 7×24 / Yahoo 标题",
-  "corpus": 3000,
+  "corpus": 3200,
   "total": 0,
   "ok": 0,
   "full": 0
@@ -10,6 +10,14 @@ window.NEWS_DATA = {
  "items": {},
  "trump": {
   "items": [
+   {
+    "d": "2026-12-08",
+    "t": "12-08 02:27",
+    "o": "特朗普表示，如果政府停摆就无法援助<b>乌克兰</b>。",
+    "src": "东方财富 7×24（转载 X / 财经媒体）",
+    "r": "地缘表态缺乏可执行细节时，对能源只有短期扰动，不作为交易依据。",
+    "isNew": true
+   },
    {
     "d": "2026-12-07",
     "t": "12-07 00:00",
@@ -97,164 +105,71 @@ window.NEWS_DATA = {
     "src": "东方财富 7×24（转载 X / 财经媒体）",
     "r": "对联储独立性的施压与当前利率路径正面对撞，会放大波动，但不改变数据决定的政策方向。",
     "isNew": false
-   },
-   {
-    "d": "2026-12-04",
-    "t": "12-04 04:58",
-    "o": "【特朗普签署能源审批改革<b>法案</b>】美国能源基础设施建设迎来重大政策调整。当地时间周四，美国总统特朗普正式签署《两党美国可负担性与就业法案》(BAAJA)，通过压缩联邦审批时间、简化环境审查程序以及限制项目许可被撤销的情形，为能源和基础设施项目建设扫清障碍。这项法案获得共和党和部分民主",
-    "src": "东方财富 7×24（转载 X / 财经媒体）",
-    "r": "情绪类表态，暂无具体政策动作，观察后续是否落地。",
-    "isNew": false
    }
   ],
-  "logCount": 171
+  "logCount": 172
  },
  "moversNews": {
-  "EPRX": {
+  "COGT": {
+   "ok": true,
+   "title": "Cogent Says FDA Requires Risk Evaluation and Mitigation Strategy in Bezuclastinib NDA Review Cycle; Shares Fall After-Hours",
+   "summary": "",
+   "t": "12-08 06:56",
+   "src": "MT Newswires（英文）",
+   "cause": false,
+   "en": true
+  },
+  "USNA": {
+   "ok": true,
+   "title": "USANA stock surges on $180M windfall from Built Brands sale",
+   "summary": "",
+   "t": "12-08 06:26",
+   "src": "Investing.com（英文）",
+   "cause": false,
+   "en": true
+  },
+  "ELRY": {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   },
-  "MOD": {
+  "USBC": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "GOW": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "TROX": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "ALXO": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "TOL": {
    "ok": true,
-   "title": "Can Modexus Deliver on Its Ambitious Fiscal 2029 Targets?",
+   "title": "Toll Brothers (TOL) Reports Q4 Earnings: What Key Metrics Have to Say",
    "summary": "",
-   "t": "12-04 19:10",
+   "t": "12-08 07:00",
    "src": "Zacks（英文）",
    "cause": false,
    "en": true
   },
-  "GSIW": {
+  "QXL": {
+   "ok": false,
+   "note": "原因未知（本场次窗口内未检索到对应消息；最近相关：Quantum X Labs已就其QATACOMB加密技术提交美国专利申请，12-03 21:50）"
+  },
+  "ELDN": {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   },
-  "BHF": {
+  "KREF": {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   },
-  "JLHL": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "BTQ": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "CNCK": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "AIIO": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "TSLA": {
-   "ok": true,
-   "title": "特斯拉CEO马斯克于在2026年年度股东大会上表示 特斯拉目前拥有超过170万已付费使用FSD功能的客户",
-   "summary": "特斯拉CEO马斯克于在2026年年度股东大会上表示，特斯拉目前拥有超过170万已付费使用FSD功能的客户。",
-   "t": "12-04 10:46",
-   "src": "东方财富 7×24",
-   "cause": true,
-   "mismatch": false,
-   "score": 4,
-   "cand": 3
-  },
-  "PSTL": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "EVLV": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "GUER": {
-   "ok": true,
-   "title": "Guerrilla RF Announces Pricing of Public Offering of Common Stock",
-   "summary": "",
-   "t": "12-04 21:00",
-   "src": "Business Wire（英文）",
-   "cause": false,
-   "en": true
-  },
-  "CYPH": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "AVZO": {
-   "ok": true,
-   "title": "Avenzo Therapeutics Announces Preliminary Results from Partner VelaVigo’s Phase 1 China-Based Study of VBC103 (AVZO-103), a Potential First-in-Class Nectin-4/TROP2 Bispecific ADC, Presented at ESMO Asia Congress 2026",
-   "summary": "",
-   "t": "12-04 22:00",
-   "src": "Business Wire（英文）",
-   "cause": false,
-   "en": true
-  },
-  "SILC": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "SNDK": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "EVMN": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "MWH": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "WQEY": {
-   "ok": true,
-   "title": "WISeQey Launches CertifyID PKI Core to Take Post-Quantum Trust Infrastructure to Market as U.S. Agencies, Cloudflare and Google Chrome Accelerate the Retirement of Classical Cryptograph",
-   "summary": "",
-   "t": "12-04 21:10",
-   "src": "GlobeNewswire（英文）",
-   "cause": false,
-   "en": true
-  },
-  "OPAL": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "BKV": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "RBLX": {
-   "ok": false,
-   "note": "原因未知（本场次窗口内未检索到对应消息；最近相关：摩根士丹利将Roblox目标价从50美元上调至68美元，12-07 18:31）"
-  },
-  "BE": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "COHR": {
-   "ok": true,
-   "title": "COHR or SYM: Which Technology Services Stock Is a Better Buy Now?",
-   "summary": "",
-   "t": "12-04 22:26",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "LAES": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "TEO": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "EVH": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "WRN": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "IMXI": {
+  "CIA": {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   },
@@ -262,346 +177,15 @@ window.NEWS_DATA = {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   },
-  "GEV": {
-   "ok": false,
-   "note": "原因未知（本场次窗口内未检索到对应消息；最近相关：GE Vernova CEO：面向软银项目的设备出货预计于2028至2029年加速，12-03 21:17）"
-  },
-  "AMD": {
-   "ok": false,
-   "note": "原因未知（本场次窗口内未检索到对应消息；最近相关：美股芯片股盘前跌幅扩大，12-07 20:31）"
-  },
-  "IRLA": {
-   "ok": true,
-   "title": "Roth Capital Partners Initiates IRulya Therapeutics at Buy",
-   "summary": "",
-   "t": "12-04 21:40",
-   "src": "MT Newswires（英文）",
-   "cause": false,
-   "en": true
-  },
-  "MXL": {
+  "BVS": {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   },
-  "EMBC": {
+  "MVST": {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   },
-  "MU": {
-   "ok": true,
-   "title": "美光称存储供应紧张或延续至2028年，芯片ETF东财上涨3.11%",
-   "summary": "截至今日9:55，半导体概念走强，芯片ETF东财（159599）上涨3.11%，最新报价2.355元，成交额突破5600万元，近五日涨幅12.53%。跟踪指数成分股中，复旦微电、豪威集团、汇顶科技、芯源微、兆易创新等跟涨。",
-   "t": "12-04 09:58",
-   "src": "东方财富 7×24",
-   "cause": false,
-   "mismatch": true,
-   "score": -4,
-   "cand": 1
-  },
-  "NVDA": {
-   "ok": true,
-   "title": "黄仁勋被指双标",
-   "summary": "美国芯片巨头英伟达公司首席执行官黄仁勋12月3日上午出席国会参议院银行委员会举行的公开听证会，就维护美国在人工智能领域的优势和遵守芯片出口管制等话题接受质询。",
-   "t": "12-04 08:30",
-   "src": "东方财富 7×24",
-   "cause": true,
-   "mismatch": false,
-   "score": 4,
-   "cand": 3
-  },
-  "AAOI": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "REFI": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "MTC": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "FEAM": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "AXTI": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "HQ": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "MTA": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "NANO": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "CON": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "LITE": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "AEHR": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "ANT": {
-   "ok": false,
-   "note": "原因未知（本场次窗口内未检索到对应消息；最近相关：Anthropic股价盘中创上市新高后迅速转跌 跌幅扩大至5.5%，12-04 22:48）"
-  },
-  "DELL": {
-   "ok": false,
-   "note": "原因未知（本场次窗口内未检索到对应消息；最近相关：摩根士丹利上调苹果、戴尔目标价，12-07 19:31）"
-  },
-  "NBIS": {
-   "ok": false,
-   "note": "原因未知（本场次窗口内未检索到对应消息；最近相关：美股新云服务商走低，12-04 22:36）"
-  },
-  "VRT": {
-   "ok": true,
-   "title": "Wall Street Analysts See a 53.61% Upside in Vertiv (VRT): Can the Stock Really Move This High?",
-   "summary": "",
-   "t": "12-04 21:55",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "WDC": {
-   "ok": true,
-   "title": "Western Digital Corporation (WDC) is Attracting Investor Attention: Here is What You Should Know",
-   "summary": "",
-   "t": "12-04 21:00",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "FCEL": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "TTMI": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "P": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "PYXS": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "EU": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "MENS": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "MRVL": {
-   "ok": false,
-   "note": "原因未知（本场次窗口内未检索到对应消息；最近相关：美股AI硬件板块盘前普跌 Coherent、迈威尔科技跌超6%，12-04 17:02）"
-  },
-  "ANGX": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "PLBY": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "STX": {
-   "ok": true,
-   "title": "Can Enterprise Storage Demand Diversify Seagate's Revenue Base?",
-   "summary": "",
-   "t": "12-04 20:27",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "NVTS": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "BRUN": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "IMSR": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "COHU": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "BXDC": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "CLS": {
-   "ok": true,
-   "title": "Celestica Stock Slides 38.1% in Six Months: Buy, Hold or Sell?",
-   "summary": "",
-   "t": "12-04 21:10",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "VICR": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "PENG": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "WYFI": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "ALAB": {
-   "ok": true,
-   "title": "ALAB Jumps 21% in a Month: Should You Buy, Sell or Hold the Stock?",
-   "summary": "",
-   "t": "12-04 21:33",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "WULF": {
-   "ok": true,
-   "title": "Market Chatter: Anthropic Data Center Partner TeraWulf Plans $5 Billion Bond Sale",
-   "summary": "",
-   "t": "12-04 17:35",
-   "src": "MT Newswires（英文）",
-   "cause": false,
-   "en": true
-  },
-  "NXDR": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "AEVA": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "CTEV": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "TONX": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "POET": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "SHAZ": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "PRVA": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "CPRI": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "BBWI": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "CRSR": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "CRDO": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "IMMX": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "VPG": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "SITM": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "EROC": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "ZOAR": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "ONTO": {
-   "ok": true,
-   "title": "Semiconductor Metrology & Inspection Equipment Market Forecast to Grow from $10.79 Billion (2026) to $22.48 Billion by 2032, Profiling KLA, Applied Materials, ASML, Onto Innovation & Other Key Players",
-   "summary": "",
-   "t": "12-04 22:24",
-   "src": "GlobeNewswire（英文）",
-   "cause": false,
-   "en": true
-  },
-  "GLW": {
-   "ok": true,
-   "title": "How Much Upside is Left in Corning (GLW)? Wall Street Analysts Think 41.92%",
-   "summary": "",
-   "t": "12-04 21:55",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "FLNC": {
-   "ok": true,
-   "title": "FLNC Delivery Delays Deepen Q4 Loss as Record Orders Raise the Stakes",
-   "summary": "",
-   "t": "12-04 21:55",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "IMRX": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "NLST": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "TKC": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "AIP": {
-   "ok": true,
-   "title": "AIPC板块短线拉升 中国长城涨停",
-   "summary": "AIPC板块短线拉升，中国长城涨停，国芯科技涨超15%，隆利科技、科森科技、中石科技、胜宏科技、佰维存储等跟涨。",
-   "t": "12-04 09:44",
-   "src": "东方财富 7×24",
-   "cause": false,
-   "mismatch": true,
-   "score": -1,
-   "cand": 1
-  },
-  "APMD": {
+  "BRCC": {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   },
@@ -609,187 +193,108 @@ window.NEWS_DATA = {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   },
-  "INTC": {
-   "ok": false,
-   "note": "原因未知（本场次窗口内未检索到对应消息；最近相关：英特尔：9倍光罩尺寸封装已启动量产 正推进14倍与面板级，12-07 14:43）"
-  },
-  "INIO": {
+  "ANGI": {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   },
-  "UROY": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "ENTG": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "CAMT": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "CAPR": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "UMC": {
+  "AGCO": {
    "ok": true,
-   "title": "United Microelectronics Reports 18% Growth in November Sales",
+   "title": "AGCO Says Cyberattack at PTx Unit Likely to Materially Hit Q4, Full-Year Results",
    "summary": "",
-   "t": "12-04 16:33",
+   "t": "12-08 08:07",
    "src": "MT Newswires（英文）",
    "cause": false,
    "en": true
   },
-  "VSH": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "ARXS": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "SMTC": {
-   "ok": true,
-   "title": "Wall Street Analysts Believe Semtech (SMTC) Could Rally 71.95%: Here's is How to Trade",
-   "summary": "",
-   "t": "12-04 21:55",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "VIAV": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "ASPI": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "CIEN": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "FWDI": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "TER": {
-   "ok": true,
-   "title": "Teradyne is Overvalued at 21.34X P/E: Should You Still Buy the Stock?",
-   "summary": "",
-   "t": "12-04 21:24",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "TSEM": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "PROK": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "ACMR": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "FORM": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "ICHR": {
-   "ok": true,
-   "title": "Wall Street Analysts Think Ichor Holdings (ICHR) Could Surge 130.72%: Read This Before Placing a Bet",
-   "summary": "",
-   "t": "12-04 21:55",
-   "src": "Zacks（英文）",
-   "cause": false,
-   "en": true
-  },
-  "RZLV": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "APLD": {
-   "ok": true,
-   "title": "Applied Digital Cratered by 34% in 2026: The Top Active Analyst Prediction Says 335% Gains Await Today’s Buyers",
-   "summary": "",
-   "t": "12-04 21:45",
-   "src": "24/7 Wall St.（英文）",
-   "cause": false,
-   "en": true
-  },
-  "FPS": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "EOSE": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "QNC": {
-   "ok": true,
-   "title": "Aegis Advances Work with Quantum eMotion on Post-Quantum Security for Battery Storage Communications as NSA Urges Immediate Post-Quantum Migration",
-   "summary": "",
-   "t": "12-04 17:00",
-   "src": "TMX Newsfile（英文）",
-   "cause": false,
-   "en": true
-  },
-  "AREC": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "FFIV": {
-   "ok": true,
-   "title": "Why Is F5 (FFIV) Stock Going Up?",
-   "summary": "",
-   "t": "12-04 21:42",
-   "src": "Trefis（英文）",
-   "cause": false,
-   "en": true
-  },
-  "SANM": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "SMCI": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "VERX": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "OUST": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "AMSC": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "OPRT": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "PURR": {
-   "ok": false,
-   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
-  },
-  "LEU": {
-   "ok": true,
-   "title": "Centrus Stock Is Down 65% in a Year—The Questions Its Investor Day Has to Answer Monday",
-   "summary": "",
-   "t": "12-04 22:20",
-   "src": "MarketBeat（英文）",
-   "cause": false,
-   "en": true
-  },
   "GLOO": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "STDN": {
+   "ok": true,
+   "title": "Standard Nuclear Appoints John Berger as COO",
+   "summary": "",
+   "t": "12-08 06:44",
+   "src": "MT Newswires（英文）",
+   "cause": false,
+   "en": true
+  },
+  "URG": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "RILY": {
+   "ok": true,
+   "title": "BRC Group Holdings, Inc. Publicly Files Registration Statement for Proposed Exchange Offers for Its 6.00% Senior Notes due January 2028 (Nasdaq: RILYT) and 5.25% Senior Notes due August 2028 (Nasdaq: RILYZ)",
+   "summary": "",
+   "t": "12-08 05:33",
+   "src": "PR Newswire（英文）",
+   "cause": false,
+   "en": true
+  },
+  "YDES": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "WQEY": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "ZOAR": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "STXS": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "OPRA": {
+   "ok": true,
+   "title": "Opera's Ordinary Shares Begin Trading on Nasdaq, Replacing ADSs",
+   "summary": "",
+   "t": "12-08 05:05",
+   "src": "PR Newswire（英文）",
+   "cause": false,
+   "en": true
+  },
+  "BLSM": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "CX": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "ALMS": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "TII": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "PBYI": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "EPM": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "TBLA": {
+   "ok": false,
+   "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
+  },
+  "BKV": {
+   "ok": true,
+   "title": "Why BKV Stock Swooned by Almost 36% Today",
+   "summary": "",
+   "t": "12-08 07:55",
+   "src": "Motley Fool（英文）",
+   "cause": false,
+   "en": true
+  },
+  "TROO": {
    "ok": false,
    "note": "原因未知（东财快讯与 Yahoo 新闻均未检索到本场次窗口内的消息，需人工核对公告）"
   }
@@ -797,11 +302,110 @@ window.NEWS_DATA = {
  "geo": {
   "items": [
    {
-    "t": "2026-12-07 21:34",
+    "t": "2026-12-08 07:52",
+    "topic": "美伊谈判",
+    "o": "【美国财长贝森特将于美东时间12月8日上午9:30就伊朗问题举行新闻发布会】美国财长贝森特将于美东时间12月8日上午9:30就伊朗问题举行新闻发布会。",
+    "r": "地缘表态，暂无具体动作，观察后续是否落地。",
+    "imp": "原油与地缘风险溢价",
+    "lvl": "t",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-08 07:50",
     "topic": "俄乌局势",
-    "o": "【英国将向乌克兰提供新一批“风暴之影”巡航导弹】当地时间12月7日，英国首相府发表声明称，首相伯纳姆当天宣布，英国将向乌克兰提供新一批“风暴之影”远程巡航导弹，并于2027年1月开始交付。声明未透露此次提供导弹的具体数量及援助金额。根据声明，伯纳姆将于当天下午与到访的乌克兰总统泽连斯基举行会晤。",
+    "o": "【俄称打击乌多处设施 乌称击退多次进攻】俄罗斯国防部12月7日发布战报称，俄军各集群部队对158个区域内乌军使用的交通基础设施目标、生产车间、无人机和无人艇储存点，以及乌军部队和外国雇佣兵临时部署点实施打击。俄军无人机还打击了服务于乌军的数据处理中心、能源基础设施。防空系统拦截并击落乌军制导航空炸弹、美制“海马斯”火箭弹和多架固定翼无人机。",
     "r": "军事行动抬高短期风险溢价，油价与黄金最先反应；未升级到封锁级事件通常 3-5 个交易日回吐。",
     "imp": "能源/军工/欧洲风险偏好",
+    "lvl": "t",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-08 07:12",
+    "topic": "APEC",
+    "o": "【中方强调国际社会应同缅甸加强接触合作】据央视新闻，中国常驻联合国代表傅聪7日在安理会缅甸问题公开会上发言，强调国际社会应切实尊重缅甸主权，同缅甸加强接触合作。",
+    "r": "地缘表态，暂无具体动作，观察后续是否落地。",
+    "imp": "中美关系 · 贸易与供应链",
+    "lvl": "t",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-08 07:04",
+    "topic": "俄乌局势",
+    "o": "【泽连斯基称英国将再向乌提供“风暴之影”巡航导弹】乌克兰总统泽连斯基当地时间12月7日晚在社交媒体发文称，当天他在英国伦敦与英国首相伯纳姆举行会晤，英国决定再向乌方提供一批“风暴之影”巡航导弹。",
+    "r": "军事行动抬高短期风险溢价，油价与黄金最先反应；未升级到封锁级事件通常 3-5 个交易日回吐。",
+    "imp": "能源/军工/欧洲风险偏好",
+    "lvl": "s",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-08 03:41",
+    "topic": "俄乌局势",
+    "o": "【泽连斯基称英国将再向乌提供“风暴阴影”巡航导弹】乌克兰总统泽连斯基7日晚在社交媒体发文称，当天他在英国伦敦与英国首相伯纳姆举行会晤，英国决定再向乌方提供一批“风暴阴影”巡航导弹。泽连斯基称，双方还讨论了冬季援助方案、前线局势以及旨在结束战争的外交工作。他强调，在和平谈判桌上，乌方需要一个强大的欧洲。",
+    "r": "谈判类表态先按「预期扰动」处理：有文本协议才算拐点，口头善意不改变仓位。",
+    "imp": "能源/军工/欧洲风险偏好",
+    "lvl": "s",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-08 02:31",
+    "topic": "美伊谈判",
+    "o": "伊朗外长阿拉格齐表示，解决核问题有“外交途径”。",
+    "r": "地缘表态，暂无具体动作，观察后续是否落地。",
+    "imp": "原油与地缘风险溢价",
+    "lvl": "t",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-08 02:27",
+    "topic": "俄乌局势",
+    "o": "特朗普表示，如果政府停摆就无法援助乌克兰。",
+    "r": "地缘表态，暂无具体动作，观察后续是否落地。",
+    "imp": "能源/军工/欧洲风险偏好",
+    "lvl": "t",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-07 23:39",
+    "topic": "俄乌局势",
+    "o": "【芬兰总统说不希望俄乌冲突蔓延至波罗的海】据芬兰通讯社12月7日报道，芬兰总统斯图布日前说，芬兰不希望乌克兰在芬兰领海或波罗的海国际水域袭击俄罗斯船只，以免俄乌冲突从黑海蔓延至波罗的海。",
+    "r": "军事行动抬高短期风险溢价，油价与黄金最先反应；未升级到封锁级事件通常 3-5 个交易日回吐。",
+    "imp": "能源/军工/欧洲风险偏好",
+    "lvl": "t",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-07 23:09",
+    "topic": "俄乌局势",
+    "o": "【中俄将举行第二十一轮战略安全磋商】俄罗斯联邦安全会议秘书绍伊古于12月7日晚抵京，将出席中俄有关机制性会议。中共中央政治局委员、中央外办主任王毅将同绍伊古举行中俄第二十一轮战略安全磋商。",
+    "r": "谈判类表态先按「预期扰动」处理：有文本协议才算拐点，口头善意不改变仓位。",
+    "imp": "能源/军工/欧洲风险偏好",
+    "lvl": "s",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-07 23:06",
+    "topic": "俄乌局势",
+    "o": "【俄外交官探视被扣俄记者 要求美方停止迫害】据俄新社7日报道，俄罗斯外交部发言人扎哈罗娃当天说，俄外交官已获美方许可，对在美国被扣押的俄罗斯第一频道电视台记者米哈伊尔·阿金琴科进行了领事探视。",
+    "r": "地缘表态，暂无具体动作，观察后续是否落地。",
+    "imp": "能源/军工/欧洲风险偏好",
+    "lvl": "t",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-07 23:03",
+    "topic": "美伊谈判",
+    "o": "伊朗海军表示，一艘油轮在霍尔木兹海峡东部触雷后起火。",
+    "r": "地缘表态，暂无具体动作，观察后续是否落地。",
+    "imp": "原油与地缘风险溢价",
+    "lvl": "t",
+    "isNew": true
+   },
+   {
+    "t": "2026-12-07 23:01",
+    "topic": "美伊谈判",
+    "o": "【伊朗说最高领袖未授权开展核谈判】据法尔斯通讯社等伊朗媒体7日报道，伊朗原子能组织主席伊斯拉米当天说，伊朗最高领袖穆杰塔巴未授权开展核谈判，伊方目前也并无相关计划。伊斯拉米说，美国执意就核问题进行谈判，但伊方没有这方面计划。目前，国际原子能机构没有任何核查人员在伊朗。",
+    "r": "谈判类表态先按「预期扰动」处理：有文本协议才算拐点，口头善意不改变仓位。",
+    "imp": "原油与地缘风险溢价",
     "lvl": "s",
     "isNew": true
    },
@@ -812,52 +416,7 @@ window.NEWS_DATA = {
     "r": "谈判类表态先按「预期扰动」处理：有文本协议才算拐点，口头善意不改变仓位。",
     "imp": "原油与地缘风险溢价",
     "lvl": "s",
-    "isNew": true
-   },
-   {
-    "t": "2026-12-07 18:35",
-    "topic": "美伊谈判",
-    "o": "伊朗总统提名新任石油部长。",
-    "r": "地缘表态，暂无具体动作，观察后续是否落地。",
-    "imp": "原油与地缘风险溢价",
-    "lvl": "t",
-    "isNew": true
-   },
-   {
-    "t": "2026-12-07 18:24",
-    "topic": "美伊谈判",
-    "o": "【以防长称埃森科特抢先组阁意在阻止美以袭击伊朗】以色列看守政府国防部长卡茨7日表示，正直党领导人埃森科特匆忙宣布组阁成功，意在阻止以色列和美国在新政府宣誓就职前联合对伊朗发动袭击。",
-    "r": "军事行动抬高短期风险溢价，油价与黄金最先反应；未升级到封锁级事件通常 3-5 个交易日回吐。",
-    "imp": "原油与地缘风险溢价",
-    "lvl": "t",
-    "isNew": true
-   },
-   {
-    "t": "2026-12-07 18:15",
-    "topic": "俄乌局势",
-    "o": "【波兰众议院副议长：参与乌克兰军事行动对波兰不利】波兰众议院副议长克日什托夫·博萨克在TVN24电视台节目中表示，参与乌克兰的任何军事行动都对波兰不利。",
-    "r": "军事行动抬高短期风险溢价，油价与黄金最先反应；未升级到封锁级事件通常 3-5 个交易日回吐。",
-    "imp": "能源/军工/欧洲风险偏好",
-    "lvl": "t",
-    "isNew": true
-   },
-   {
-    "t": "2026-12-07 17:14",
-    "topic": "美伊谈判",
-    "o": "以色列正直党领导人艾森科特表示，若获军方高层同意，将参与美国对伊朗的军事打击。",
-    "r": "军事行动抬高短期风险溢价，油价与黄金最先反应；未升级到封锁级事件通常 3-5 个交易日回吐。",
-    "imp": "原油与地缘风险溢价",
-    "lvl": "t",
-    "isNew": true
-   },
-   {
-    "t": "2026-12-07 16:21",
-    "topic": "俄乌局势",
-    "o": "【乌官员：乌方期待本月底前举行新一轮和平谈判】当地时间7日，乌克兰总统办公室主任布达诺夫表示，乌方希望于12月底前举行和平谈判框架下的新一轮会晤，具体日期暂未确定。他强调，结束冲突是一个复杂的过程，无法依靠单次会晤完成。",
-    "r": "谈判类表态先按「预期扰动」处理：有文本协议才算拐点，口头善意不改变仓位。",
-    "imp": "能源/军工/欧洲风险偏好",
-    "lvl": "s",
-    "isNew": true
+    "isNew": false
    },
    {
     "t": "2026-12-07 16:13",
@@ -866,34 +425,7 @@ window.NEWS_DATA = {
     "r": "谈判类表态先按「预期扰动」处理：有文本协议才算拐点，口头善意不改变仓位。",
     "imp": "原油与地缘风险溢价",
     "lvl": "s",
-    "isNew": true
-   },
-   {
-    "t": "2026-12-07 16:10",
-    "topic": "APEC",
-    "o": "【乌克兰对华农药启动反倾销调查】乌克兰跨部门国际贸易委员会2026年11月10日发布公告，应乌克兰生产商申请，依据委员会2026年11月3日第AD-614/2026/441-01号决议，对原产于中国的农药启动反倾销调查。",
-    "r": "地缘表态，暂无具体动作，观察后续是否落地。",
-    "imp": "中美关系 · 贸易与供应链",
-    "lvl": "t",
-    "isNew": true
-   },
-   {
-    "t": "2026-12-07 16:09",
-    "topic": "APEC",
-    "o": "【韩国对华合金钢盘条征收临时反倾销税】韩国企划财政部2026年12月1日发布第2026-118号公告，对原产于中国的合金钢盘条（Bars and rods of steel）征收临时反倾销税。",
-    "r": "地缘表态，暂无具体动作，观察后续是否落地。",
-    "imp": "中美关系 · 贸易与供应链",
-    "lvl": "t",
-    "isNew": true
-   },
-   {
-    "t": "2026-12-07 15:47",
-    "topic": "美伊谈判",
-    "o": "【伊朗外长：部分国家对本地区双标】当地时间12月6日，伊朗外长阿拉格齐接受采访时表示，建立信任是美方必须迈出的关键一步。在伊朗看来，主动权完全掌握在美国手中。令人遗憾的是，美方的表态显然不利于谈判进程。",
-    "r": "谈判类表态先按「预期扰动」处理：有文本协议才算拐点，口头善意不改变仓位。",
-    "imp": "原油与地缘风险溢价",
-    "lvl": "s",
-    "isNew": true
+    "isNew": false
    },
    {
     "t": "2026-12-07 15:28",
@@ -902,7 +434,7 @@ window.NEWS_DATA = {
     "r": "制裁升级利空受影响供应链、利好替代环节；落地前是情绪波动，不提前建仓。",
     "imp": "中美关系 · 贸易与供应链",
     "lvl": "s",
-    "isNew": true
+    "isNew": false
    },
    {
     "t": "2026-12-07 14:37",
@@ -930,33 +462,6 @@ window.NEWS_DATA = {
     "imp": "原油与地缘风险溢价",
     "lvl": "s",
     "isNew": true
-   },
-   {
-    "t": "2026-12-07 10:53",
-    "topic": "俄乌局势",
-    "o": "【俄方称将采取必要措施维护在北极的利益】俄罗斯外交部欧洲事务司司长马斯连尼科夫6日表示，美国、丹麦和格陵兰岛之间的协议加强了北约在北极地区的作用，俄方将采取必要措施维护自身在北极的利益，并保障其北部边界的安全。马斯连尼科夫对俄新社说，该协议支持北约在北极地区开展更积极的活动，包括举行演习和收集情报等，令北约在高纬度地区的角色得到强化，同时限制了非北约成员国、非欧盟成员国和非北约伙伴国在格陵兰岛的活动。他强调，俄方对北极地区的任何一方都不构成威胁，愿意通过政治和外交渠道寻求现有问题的解决方案。丹麦议会11月19日表决通过一项涉及其自治领地格陵兰岛的安全与防卫协议。该协议由丹麦、格陵兰岛与美国于9…",
-    "r": "谈判类表态先按「预期扰动」处理：有文本协议才算拐点，口头善意不改变仓位。",
-    "imp": "能源/军工/欧洲风险偏好",
-    "lvl": "s",
-    "isNew": true
-   },
-   {
-    "t": "2026-12-07 08:17",
-    "topic": "俄乌局势",
-    "o": "【普京或缺席美国G20峰会】据美联社12月5日报道，俄罗斯总统普京预计不会出席在美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会。俄罗斯总统新闻秘书佩斯科夫表示，该国外长拉夫罗夫将率领代表团参会。多家媒体分析认为，普京缺席G20峰会，意味着外界此前期待的俄美领导人借峰会再次会晤、推动俄乌局势取得进展的可能性进一步降低。",
-    "r": "峰会声明逐条核对：有具体承诺才计入基本面，措辞性共识不评分。",
-    "imp": "能源/军工/欧洲风险偏好",
-    "lvl": "s",
-    "isNew": false
-   },
-   {
-    "t": "2026-12-05 22:08",
-    "topic": "美伊谈判",
-    "o": "伊朗外交部长阿拉格齐表示，核政策未发生改变。",
-    "r": "地缘表态，暂无具体动作，观察后续是否落地。",
-    "imp": "原油与地缘风险溢价",
-    "lvl": "t",
-    "isNew": true
    }
   ],
   "logCount": 60
@@ -967,30 +472,31 @@ window.NEWS_DATA = {
    "kind": "daily",
    "source": "auto",
    "stance": "指数下跌、个股抗跌（结构性调整）",
-   "stanceNote": "美股 标普 -1.47%、纳指 -2.37%、道指 -0.77%；中国香港 恒生 +0.36%、中国内地 上证 -0.50%。VIX +5.0% 至 22.76；等权相对市值加权 20 日 +2.0%——中位数个股强于权重，跌的是大票不是全市场。",
+   "stanceNote": "美股 标普 -1.02%、纳指 -1.49%、道指 -0.67%；中国香港 恒生 —、中国内地 上证 —。VIX +7.3% 至 23.26；等权相对市值加权 20 日 +2.7%——中位数个股强于权重，跌的是大票不是全市场。",
    "conclusions": [
     [
-     "三大市场同日收盘：标普 -1.5%、恒生 +0.4%、上证 -0.5%。",
-     "指数收跌，纳指 -2.4% vs 道指 -0.8%——成长端更弱，资金偏向价值/防御。"
+     "三大市场同日收盘：标普 -1.0%、恒生 —、上证 —。",
+     "指数收跌，纳指 -1.5% vs 道指 -0.7%——成长端更弱，资金偏向价值/防御。"
     ],
     [
-     "结构：等权 +0.6%（周） vs 市值加权 -0.0%，差 +0.7%。",
+     "结构：等权 +0.0%（周） vs 市值加权 -1.6%，差 +1.6%。",
      "本周个股表现好于指数，属于“权重拖累、广度改善”的组合，指数弱不代表持仓弱。"
     ],
     [
-     "跨资产：10Y 5.02%、美元指数 104.90、BTC $46,388。",
-     "VIX 22.76（+5.0%）——波动率抬升，分歧在放大；BTC 当日 -0.0%，加密走弱，风险偏好边际收缩。"
+     "跨资产：10Y 5.00%、美元指数 104.64、BTC $47,738。",
+     "VIX 23.26（+7.3%）——波动率抬升，分歧在放大；BTC 当日 +2.9%，风险偏好的边际信号偏正面。"
     ]
    ],
    "snapshot": {
-    "spx": -1.47,
-    "ndx": -2.37,
-    "hsi": 0.36,
-    "sh": -0.5,
-    "vix": 22.76,
-    "btc": 46388,
-    "us10y": 5.022
-   }
+    "spx": -1.02,
+    "ndx": -1.49,
+    "hsi": null,
+    "sh": null,
+    "vix": 23.26,
+    "btc": 47738,
+    "us10y": 5.004
+   },
+   "t": "2026-12-08T00:20:51.191Z"
   },
   {
    "d": "2026-12-04",

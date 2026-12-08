@@ -1,6 +1,990 @@
 [
  {
   "date": "2026-12-07",
+  "session": "post",
+  "ts": "2026-12-08T00:19:37.756Z",
+  "state": "POST",
+  "rows": [
+   {
+    "sym": "COGT",
+    "name": "Cogent Biosciences",
+    "sec": "医疗",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 6952818302,
+    "mv": -30.62,
+    "px": 38.47,
+    "prePx": null,
+    "postPx": 26.69,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "USNA",
+    "name": "USANA Health Sciences",
+    "sec": "医疗",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 254035439,
+    "mv": 21.09,
+    "px": 15.15,
+    "prePx": null,
+    "postPx": 18.34,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ELRY",
+    "name": "Elroy Air",
+    "sec": "工业",
+    "ind": "航空航天与国防",
+    "zh": "Elroy Air, Inc. 是一家技术开发商，设计和开发用于商业、快速响应和国防物流的自主重型货运无人机。它提供货物吊舱系统，例如用于重型有效载荷的托盘吊舱；和用于较轻有效载荷的快速吊舱，以及用于多米飞行的 Chap",
+    "track": "其它",
+    "mcap": 384461002,
+    "mv": -19.71,
+    "px": 6.95,
+    "prePx": null,
+    "postPx": 5.58,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "USBC",
+    "name": "USBC",
+    "sec": "金融",
+    "ind": "科学技术仪器",
+    "zh": "USBC, Inc. 及其子公司在美国从事数字金融技术业务。该公司开发变革性金融服务，包括数字资产、银行解决方案和非侵入性健康监测研究。它服务于零售用户、金融科技合作伙伴",
+    "track": "其它",
+    "mcap": 130269787,
+    "mv": 18.97,
+    "px": 0.3,
+    "prePx": null,
+    "postPx": 0.36,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "GOW",
+    "name": "GOWell Energy Technology",
+    "sec": "可选消费",
+    "ind": "石油和天然气设备与服务",
+    "zh": "GOWell Energy Technology 提供集成电缆测井技术和解决方案，专注于提高油井评估、完整性和性能。它提供设备、记录数据解释以及维修和保养服务。该公司服务于整个能源领域，包括",
+    "track": "其它",
+    "mcap": 112176432,
+    "mv": -14.47,
+    "px": 2.35,
+    "prePx": null,
+    "postPx": 2.01,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "TROX",
+    "name": "Tronox (UK)",
+    "sec": "原材料",
+    "ind": "化学品",
+    "zh": "Tronox Holdings plc 在北美、南美洲和中美洲、欧洲、中东、非洲和亚太地区作为 TiO2 颜料制造商运营。公司经营含钛矿砂矿；并从事选矿和冶炼业务。它提供 TiO2 颜料；你",
+    "track": "其它",
+    "mcap": 363328106,
+    "mv": 13.82,
+    "px": 2.17,
+    "prePx": null,
+    "postPx": 2.47,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ALXO",
+    "name": "ALX Oncology",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "ALX Oncology Holdings Inc.是一家临床阶段的免疫肿瘤公司，专注于为美国癌症患者开发治疗方法。该公司的主要候选产品是 Evorpacept，这是一种 CD47 阻断治疗生物制剂，开发为与其他抗癌药物",
+    "track": "其它",
+    "mcap": 182923514,
+    "mv": 9.65,
+    "px": 1.33,
+    "prePx": null,
+    "postPx": 1.46,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "TOL",
+    "name": "Toll Brothers",
+    "sec": "可选消费",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 13412917320,
+    "mv": -9.49,
+    "px": 144.64,
+    "prePx": null,
+    "postPx": 130.91,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "QXL",
+    "name": "Quantum X Labs",
+    "sec": "科技",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 105075999,
+    "mv": -9.12,
+    "px": 4.39,
+    "prePx": null,
+    "postPx": 3.99,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ELDN",
+    "name": "Eledon Pharmaceuticals",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "Eledon Pharmaceuticals, Inc. 是一家临床阶段生物技术公司。它利用其针对 CD40 配体 (CD40L) 途径的免疫学专业知识来开发保护移植器官和预防排斥反应的疗法，以及治疗肌萎缩侧索硬化症 (",
+    "track": "其它",
+    "mcap": 157095066,
+    "mv": 9.09,
+    "px": 1.69,
+    "prePx": null,
+    "postPx": 1.84,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "KREF",
+    "name": "KKR Real Estate Finance Trust",
+    "sec": "房地产",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 306588411,
+    "mv": 8.32,
+    "px": 5.11,
+    "prePx": null,
+    "postPx": 5.54,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "CIA",
+    "name": "Citizens ($1.00 Par)",
+    "sec": "金融",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 168846871,
+    "mv": 8.25,
+    "px": 3.3,
+    "prePx": null,
+    "postPx": 3.57,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "PUSA",
+    "name": "Powerus",
+    "sec": "可选消费",
+    "ind": "航空航天与国防",
+    "zh": "Powerus Corporation 构建并扩展硬件和统一自治系统。其系统旨在在高后果环境中移动、保护和维持关键资产。该公司成立于 2025 年，总部位于南卡罗来纳州罗克希尔。",
+    "track": "其它",
+    "mcap": 278467050,
+    "mv": 7.32,
+    "px": 1.64,
+    "prePx": null,
+    "postPx": 1.76,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "BVS",
+    "name": "Bioventus",
+    "sec": "医疗",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 905805277,
+    "mv": 7.26,
+    "px": 10.19,
+    "prePx": null,
+    "postPx": 10.93,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "MVST",
+    "name": "Microvast",
+    "sec": "Miscellaneous",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 169526674,
+    "mv": 6.77,
+    "px": 0.33,
+    "prePx": null,
+    "postPx": 0.35,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "BRCC",
+    "name": "BRC",
+    "sec": "必需消费",
+    "ind": "包装食品",
+    "zh": "BRC Inc. 通过其子公司在美国采购、烘焙和销售咖啡和咖啡配件。该公司提供服装、黑色步枪品牌服装、咖啡冲泡设备以及户外和生活方式装备。它通过批发、直接面向消费者以及其他方式销售其产品",
+    "track": "其它",
+    "mcap": 192272634,
+    "mv": 6.74,
+    "px": 7.26,
+    "prePx": null,
+    "postPx": 7.75,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "IMUX",
+    "name": "Immunic",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "Immunic, Inc. 是一家生物技术公司，在美国和德国开发一系列选择性口服免疫疗法，用于治疗慢性炎症和自身免疫性疾病。其主导开发项目为IMU-838，目前处于临床3期和临床2期开发阶段",
+    "track": "其它",
+    "mcap": 145388925,
+    "mv": 6.62,
+    "px": 7.7,
+    "prePx": null,
+    "postPx": 8.21,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ANGI",
+    "name": "Angi",
+    "sec": "可选消费",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 209723233,
+    "mv": -6.39,
+    "px": 5.28,
+    "prePx": null,
+    "postPx": 4.94,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "AGCO",
+    "name": "AGCO",
+    "sec": "工业",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 7377049837,
+    "mv": -5.97,
+    "px": 102.12,
+    "prePx": null,
+    "postPx": 96.02,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "GLOO",
+    "name": "Gloo",
+    "sec": "科技",
+    "ind": "软件 - 应用程序",
+    "zh": "Gloo Holdings, Inc. 为信仰和繁荣的生态系统设计和开发垂直技术平台。它向网络能力提供商（NCP）以及教堂和前线组织（CFL）提供产品和服务。该公司的平台包括下标Gloo Workspace",
+    "track": "其它",
+    "mcap": 251710363,
+    "mv": -5.84,
+    "px": 2.57,
+    "prePx": null,
+    "postPx": 2.42,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "STDN",
+    "name": "Standard Nuclear",
+    "sec": "原材料",
+    "ind": "特种化学品",
+    "zh": "标准核公司是美国一家独立的先进核燃料公司。它从事先进核燃料的设计、工程和制造，主要关注先进反应堆使用的 TRISO 燃料。它为先进反应堆设计的开发商提供服务",
+    "track": "其它",
+    "mcap": 1223184089,
+    "mv": 5.3,
+    "px": 7.17,
+    "prePx": null,
+    "postPx": 7.55,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "URG",
+    "name": "Ur Energy Common Shares (Canada)",
+    "sec": "原材料",
+    "ind": "铀",
+    "zh": "Ur-Energy Inc. 在美国从事铀矿产的收购、勘探、开发和运营。它拥有位于美国的 12 个项目的权益。该公司的旗舰项目是 Lost Creek 项目，占地约 1,800 unp",
+    "track": "其它",
+    "mcap": 187049488,
+    "mv": 5.24,
+    "px": 0.42,
+    "prePx": null,
+    "postPx": 0.44,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "RILY",
+    "name": "BRC",
+    "sec": "金融",
+    "ind": "金融集团",
+    "zh": "BRC Group Holdings, Inc. 通过其子公司在北美、澳大利亚、欧洲、中东、非洲、亚洲和拉丁美洲提供金融服务。资本市场部门提供投资银行和机构经纪服务；面向中间市场的直接贷款服务",
+    "track": "其它",
+    "mcap": 116378291,
+    "mv": 5.14,
+    "px": 2.92,
+    "prePx": null,
+    "postPx": 3.07,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "YDES",
+    "name": "YD Bio",
+    "sec": "医疗",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 464653630,
+    "mv": -5.07,
+    "px": 6.11,
+    "prePx": null,
+    "postPx": 5.8,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "WQEY",
+    "name": "WISeQey",
+    "sec": "科技",
+    "ind": "软件 - 应用程序",
+    "zh": "WISeQey Corp. 是一家网络安全公司，在北美、欧洲、中东、非洲、亚太地区和拉丁美洲提供集成安全解决方案。该公司设计、制造、分销和销售经过通用标准 EAL5+ 和 FIPS 140-3 认证的高端安全微处理器",
+    "track": "其它",
+    "mcap": 129857353,
+    "mv": -4.85,
+    "px": 9.9,
+    "prePx": null,
+    "postPx": 9.42,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ZOAR",
+    "name": "Zoar",
+    "sec": "医疗",
+    "ind": "药品制造商 - 一般",
+    "zh": "Zoar Limited 是一家制药公司，在非洲、中东、印度、中南美洲、亚洲和欧洲从事药物成分 (API) 和中间体的开发、制造和分销。该公司提供用于抗癌、呼吸系统疾病、医疗保健等领域的原料药（API）。",
+    "track": "其它",
+    "mcap": 482398200,
+    "mv": 4.83,
+    "px": 2.48,
+    "prePx": null,
+    "postPx": 2.6,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "STXS",
+    "name": "Stereotaxis",
+    "sec": "医疗",
+    "ind": "医疗器械及用品",
+    "zh": "Stereotaxis, Inc. 为美国和国际介入实验室设计、制造和销售机器人系统、仪器和信息系统。该公司提供机器人磁导航 (RMN) 系统，例如 Genesis RMN，使医生能够完成",
+    "track": "其它",
+    "mcap": 102368568,
+    "mv": 4.72,
+    "px": 0.88,
+    "prePx": null,
+    "postPx": 0.92,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "OPRA",
+    "name": "Opera",
+    "sec": "科技",
+    "ind": "互联网内容和信息",
+    "zh": "Opera Limited 及其子公司在爱尔兰、新加坡、美国和国际上提供移动和 PC 网络浏览器及相关产品和服务。该公司提供专业浏览器，包括Opera One浏览器、Opera AI、Opera GX； Opera Ne",
+    "track": "其它",
+    "mcap": 1177434720,
+    "mv": 4.45,
+    "px": 13.26,
+    "prePx": null,
+    "postPx": 13.85,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "BLSM",
+    "name": "BlossomHill Therapeutics",
+    "sec": "医疗",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 454842048,
+    "mv": 4.44,
+    "px": 11.49,
+    "prePx": null,
+    "postPx": 12,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "CX",
+    "name": "Cemex B. de C.V.",
+    "sec": "工业",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 15644254307,
+    "mv": 4.36,
+    "px": 9.87,
+    "prePx": null,
+    "postPx": 10.3,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ALMS",
+    "name": "Alumis",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "Alumis Inc.是一家临床阶段的生物制药公司，专注于自身免疫性疾病药物的开发和商业化。该公司提供 envudeucitinib，一种酪氨酸激酶 2 (TYK2) 抑制剂，用于治疗斑块型银屑病和系统性红斑狼疮；和A-",
+    "track": "其它",
+    "mcap": 554335542,
+    "mv": 4.29,
+    "px": 4.21,
+    "prePx": null,
+    "postPx": 4.39,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "TII",
+    "name": "Titan Mining Common Shares",
+    "sec": "科技",
+    "ind": "其他工业金属和采矿",
+    "zh": "Titan Mining Corporation 是一家自然资源公司，收购、勘探、开发、生产和提取矿产。该公司勘探锌和石墨以及氧化铁铜金矿床。其主要资产是帝国州矿山项目，占地约",
+    "track": "其它",
+    "mcap": 140124184,
+    "mv": 4.17,
+    "px": 1.44,
+    "prePx": null,
+    "postPx": 1.5,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "PBYI",
+    "name": "Puma Biotechnology",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "Puma Biotechnology, Inc. 是一家生物制药公司，专注于产品的开发和商业化，以增强美国和国际上的癌症护理。它提供 NERLYNX，这是 neratinib 的口服版本，用于治疗早期 HER2 过表达的",
+    "track": "其它",
+    "mcap": 411001930,
+    "mv": 4.15,
+    "px": 7.69,
+    "prePx": null,
+    "postPx": 8.01,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "EPM",
+    "name": "Evolution Petroleum",
+    "sec": "能源",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 142633332,
+    "mv": 4.11,
+    "px": 3.41,
+    "prePx": null,
+    "postPx": 3.55,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "TBLA",
+    "name": "Taboola.com",
+    "sec": "科技",
+    "ind": "互联网内容和信息",
+    "zh": "Taboola.com Ltd. 及其子公司在以色列、美国、英国、德国和国际上运营基于人工智能的算法引擎平台。它提供 Taboola，这是一个与网站、设备和移动应用程序合作的平台，用于识别",
+    "track": "其它",
+    "mcap": 525889769,
+    "mv": 4.04,
+    "px": 1.98,
+    "prePx": null,
+    "postPx": 2.06,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "BKV",
+    "name": "BKV",
+    "sec": "能源",
+    "ind": "石油和天然气勘探与生产",
+    "zh": "BKV Corporation 在德克萨斯州沃思堡盆地的巴尼特页岩和宾夕法尼亚州东北部阿巴拉契亚盆地的马塞勒斯页岩生产和销售天然气。它还涉及天然气的收集、加工和运输；发电；和碳捕获",
+    "track": "其它",
+    "mcap": 1923332248,
+    "mv": 4.02,
+    "px": 11.44,
+    "prePx": null,
+    "postPx": 11.9,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "TROO",
+    "name": "TROOPS",
+    "sec": "金融",
+    "ind": "信用服务",
+    "zh": "TROOPS, Inc. 及其子公司在香港、澳大利亚和中华人民共和国提供保险产品咨询服务。该公司还提供抵押贷款、个人贷款和公司贷款；与移民申请相关的咨询和转介服务",
+    "track": "其它",
+    "mcap": 166137826,
+    "mv": 4,
+    "px": 1.25,
+    "prePx": null,
+    "postPx": 1.3,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "KXIN",
+    "name": "Kaixin",
+    "sec": "可选消费",
+    "ind": "汽车和卡车经销商",
+    "zh": "开心控股是一家投资控股公司，在中华人民共和国销售国产和进口汽车。它还通过经销商网络销售新车和二手车，重点关注奥迪、宝马、梅赛德斯-奔驰、路虎、宾利、劳斯莱斯和 P 等汽车品牌。",
+    "track": "其它",
+    "mcap": 153041506,
+    "mv": -3.95,
+    "px": 4.56,
+    "prePx": null,
+    "postPx": 4.38,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "NB",
+    "name": "NioCorp Developments",
+    "sec": "原材料",
+    "ind": "其他工业金属和采矿",
+    "zh": "NioCorp Developments Ltd. 从事北美矿藏的勘探和开发。其主要矿产是 Elk Creek 铌、钪和钛项目，包括 550 英亩的土地和相关矿权，以及另外 80 英亩的土地。",
+    "track": "其它",
+    "mcap": 367646700,
+    "mv": 3.93,
+    "px": 2.29,
+    "prePx": null,
+    "postPx": 2.38,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "LDI",
+    "name": "loanDepot",
+    "sec": "金融",
+    "ind": "抵押贷款金融",
+    "zh": "LoanDepot, Inc. 在美国从事住宅抵押贷款的发放、融资、销售和服务。该公司提供符合机构规定的传统优质巨额贷款、联邦援助住宅抵押贷款、房屋净值信贷额度和封闭式第二留置权。它还",
+    "track": "其它",
+    "mcap": 146090052,
+    "mv": 3.87,
+    "px": 0.39,
+    "prePx": null,
+    "postPx": 0.4,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "DNUT",
+    "name": "Krispy Kreme",
+    "sec": "必需消费",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 559537500,
+    "mv": 3.85,
+    "px": 3.08,
+    "prePx": null,
+    "postPx": 3.2,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "INDP",
+    "name": "Indaptus Therapeutics",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "Indaptus Therapeutics, Inc.是一家临床生物技术公司，从事各种抗癌和抗病毒免疫治疗产品的开发。其主要临床候选药物包括 Decoy20，用于产生单药活性和/或基于联合治疗的持久反应",
+    "track": "其它",
+    "mcap": 514568653,
+    "mv": -3.85,
+    "px": 4.2,
+    "prePx": null,
+    "postPx": 4.04,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "SSII",
+    "name": "SS Innovations International",
+    "sec": "医疗",
+    "ind": "医疗器械",
+    "zh": "SS Innovations International, Inc. 及其子公司在印度、菲律宾、印度尼西亚、南美洲、伊拉克、塞浦路斯、阿曼、阿拉伯联合酋长国 (UAE)、尼泊尔和国际上作为一家商业阶段的手术​​机器人公司",
+    "track": "其它",
+    "mcap": 300866990,
+    "mv": 3.85,
+    "px": 1.3,
+    "prePx": null,
+    "postPx": 1.35,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "DAVE",
+    "name": "Dave",
+    "sec": "金融",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 2903386329,
+    "mv": -3.8,
+    "px": 236.11,
+    "prePx": null,
+    "postPx": 227.14,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ANVS",
+    "name": "Annovis Bio",
+    "sec": "医疗",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 100476482,
+    "mv": 3.78,
+    "px": 1.85,
+    "prePx": null,
+    "postPx": 1.92,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "TMC",
+    "name": "TMC the metals",
+    "sec": "原材料",
+    "ind": "其他工业金属和采矿",
+    "zh": "TMC the Metals Company Inc. 是一家深海矿物勘探公司，专注于加利福尼亚海底发现的多金属结核的收集、加工和精炼。主要勘探镍、钴、铜和锰产品。公司持有勘探及商业",
+    "track": "其它",
+    "mcap": 1012764048,
+    "mv": 3.76,
+    "px": 2.13,
+    "prePx": null,
+    "postPx": 2.21,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "AMRO",
+    "name": "Amaero",
+    "sec": "工业",
+    "ind": "航空航天与国防",
+    "zh": "Amaero Inc.从事增材制造和先进制造用耐火材料和钛合金球形金属粉末的研究、开发、制造和销售。公司提供钛增材制造粉末、耐火增材制造粉末、粉末冶金",
+    "track": "其它",
+    "mcap": 179998272,
+    "mv": -3.7,
+    "px": 6.75,
+    "prePx": null,
+    "postPx": 6.5,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "LTH",
+    "name": "Life Time",
+    "sec": "可选消费",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 11131349510,
+    "mv": -3.66,
+    "px": 49.44,
+    "prePx": null,
+    "postPx": 47.63,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ADIG",
+    "name": "ADI Global Distribution",
+    "sec": "工业",
+    "ind": "电脑硬件",
+    "zh": "ADI Global Distribution Inc. 在美国和国际范围内经营安全、AV 和智能生活产品的分销商。该公司销售视频监控、电力、自动化、访问控制、AV、消防、入侵、智能生活、通信、数据通信和网络产品。",
+    "track": "其它",
+    "mcap": 750141270,
+    "mv": -3.63,
+    "px": 9.08,
+    "prePx": null,
+    "postPx": 8.75,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "FRHC",
+    "name": "Freedom",
+    "sec": "金融",
+    "ind": "金融集团",
+    "zh": "Freedom Holding Corp.通过其子公司提供证券经纪、证券交易、做市、投资研究、投资咨询、零售和商业银行以及保险产品。它通过四个部门运营：经纪部门、银行部门、保险部门和其他部门。破产者",
+    "track": "其它",
+    "mcap": 8362275312,
+    "mv": -3.52,
+    "px": 143.02,
+    "prePx": null,
+    "postPx": 137.99,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ATER",
+    "name": "Aterian",
+    "sec": "可选消费",
+    "ind": "家具、固定装置和电器",
+    "zh": "Aterian, Inc. 及其子公司作为一家消费品公司在北美、智利、哥伦比亚、阿根廷和国际上运营。该公司在 Squa 旗下提供家用和厨房电器、厨具、空气质量电器、健康和美容产品以及精油。",
+    "track": "其它",
+    "mcap": 375801276,
+    "mv": -3.48,
+    "px": 1.77,
+    "prePx": null,
+    "postPx": 1.71,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "NPO",
+    "name": "Enpro",
+    "sec": "工业",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 5804689063,
+    "mv": -3.44,
+    "px": 264.33,
+    "prePx": null,
+    "postPx": 255.25,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ERAS",
+    "name": "Erasca",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "Erasca, Inc. 是一家临床阶段精准肿瘤学公司，专注于为 RAS/MAPK 通路驱动的癌症患者发现、开发和商业化治疗方法。该公司的产品线包括ERAS-0015，这是一种泛RAS分子胶，用于治疗RAS突变患者",
+    "track": "其它",
+    "mcap": 6699757981,
+    "mv": -3.41,
+    "px": 18.79,
+    "prePx": null,
+    "postPx": 18.15,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "CRGY",
+    "name": "Crescent Energy",
+    "sec": "能源",
+    "ind": "石油和天然气勘探与生产",
+    "zh": "Crescent Energy Company 在美国从事原油、天然气和液化天然气的勘探和生产。该公司的业务主要集中在伊格尔福特盆地、二叠纪盆地和尤因塔盆地。它拥有美国石油和天然气盆地的矿产和特许权权益。克里",
+    "track": "其它",
+    "mcap": 4440020001,
+    "mv": 3.39,
+    "px": 10.62,
+    "prePx": null,
+    "postPx": 10.98,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "NPWR",
+    "name": "NET Power",
+    "sec": "能源",
+    "ind": "特种工业机械",
+    "zh": "NET Power Inc. 在美国作为一家能源技术公司运营。其技术包括富氧燃烧循环，这是一种发电系统，旨在利用天然气发电，同时捕获大气排放。该公司成立于 2010 年，总部位于德克萨斯州休斯顿",
+    "track": "其它",
+    "mcap": 173013428,
+    "mv": 3.38,
+    "px": 0.77,
+    "prePx": null,
+    "postPx": 0.8,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "XGN",
+    "name": "Exagen",
+    "sec": "医疗",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 116469114,
+    "mv": -3.38,
+    "px": 4.14,
+    "prePx": null,
+    "postPx": 4,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "CYD",
+    "name": "China Yuchai International",
+    "sec": "工业",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 756744555,
+    "mv": 3.34,
+    "px": 19.74,
+    "prePx": null,
+    "postPx": 20.4,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "CURR",
+    "name": "Currenc",
+    "sec": "可选消费",
+    "ind": "软件 - 应用程序",
+    "zh": "CURRENC Group Inc. 是一家投资控股公司，在马来西亚和印度尼西亚提供汇款和通话时间交易服务。它分为两个部门：汇款服务部门和通话时间销售部门。公司为金融机构提供跨境汇款解决方案",
+    "track": "其它",
+    "mcap": 271722162,
+    "mv": -3.31,
+    "px": 2.7,
+    "prePx": null,
+    "postPx": 2.61,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "EXFY",
+    "name": "Expensify",
+    "sec": "科技",
+    "ind": "软件 - 应用程序",
+    "zh": "Expensify, Inc. 在美国和国际上提供基于云的费用管理软件平台。该公司提供 Expensify，这是一个平台，用于管理公司卡、支付账单、生成发票、收款、预订旅行以及跟踪和管理",
+    "track": "其它",
+    "mcap": 157069016,
+    "mv": -3.25,
+    "px": 1.23,
+    "prePx": null,
+    "postPx": 1.19,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "MGNX",
+    "name": "MacroGenics",
+    "sec": "医疗",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 137404234,
+    "mv": 3.19,
+    "px": 1.88,
+    "prePx": null,
+    "postPx": 1.94,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ADUR",
+    "name": "Aduro Clean Technologies",
+    "sec": "工业",
+    "ind": "污染与处理控制",
+    "zh": "Aduro Clean Technologies Inc. 在加拿大和荷兰从事水基化学品回收技术的开发。该公司的平台将报废塑料和轮胎橡胶转化为化学品和燃料；升级重质原油；并将可再生石油转化为可再生燃料和化学品",
+    "track": "其它",
+    "mcap": 306969457,
+    "mv": 3.05,
+    "px": 8.19,
+    "prePx": null,
+    "postPx": 8.44,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
   "session": "pre",
   "ts": "2026-12-07T13:54:29.822Z",
   "state": "PRE",
@@ -17,8 +1001,8 @@
     "px": 6.27,
     "prePx": 1.94,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -59.17,
+    "closePx": 2.56,
     "earn": false
    },
    {
@@ -33,24 +1017,24 @@
     "px": 142.59,
     "prePx": 210,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 32.59,
+    "closePx": 189.06,
     "earn": false
    },
    {
     "sym": "GSIW",
     "name": "Garden Stage",
     "sec": "金融",
-    "ind": "",
-    "zh": "",
+    "ind": "资本市场",
+    "zh": "Garden Stage Limited通过其子公司在香港提供金融服务。它提供配售和包销；证券交易及经纪；资产管理；投资咨询；介绍和转介服务；和尽职调查服务。公司成立于2022年",
     "track": "其它",
     "mcap": 152973058,
     "mv": -19.7,
     "px": 14.43,
     "prePx": 11.59,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -11.64,
+    "closePx": 12.75,
     "earn": false
    },
    {
@@ -65,8 +1049,8 @@
     "px": 43.78,
     "prePx": 36.75,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -18.32,
+    "closePx": 35.76,
     "earn": false
    },
    {
@@ -81,8 +1065,8 @@
     "px": 4.23,
     "prePx": 4.84,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 122.85,
+    "closePx": 9.42,
     "earn": false
    },
    {
@@ -97,8 +1081,8 @@
     "px": 2.49,
     "prePx": 2.82,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.61,
+    "closePx": 2.45,
     "earn": false
    },
    {
@@ -113,24 +1097,24 @@
     "px": 1.22,
     "prePx": 1.06,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -13.93,
+    "closePx": 1.05,
     "earn": false
    },
    {
     "sym": "AIIO",
     "name": "Robo.ai",
     "sec": "科技",
-    "ind": "",
-    "zh": "",
+    "ind": "软件 - 基础设施",
+    "zh": "Robo.ai Inc. 是一家科技公司。该公司专注于构建跨人工智能的基础设施；机器人技术和智能移动；先进制造；以及数字资产和资本。从事政府人工智能系统的开发、集成和制造",
     "track": "其它",
     "mcap": 102126178,
     "mv": 11.29,
     "px": 10.81,
     "prePx": 12.03,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.9,
+    "closePx": 9.74,
     "earn": false
    },
    {
@@ -145,8 +1129,8 @@
     "px": 410.65,
     "prePx": 371.42,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -10.36,
+    "closePx": 368.12,
     "earn": false
    },
    {
@@ -161,8 +1145,8 @@
     "px": 22.86,
     "prePx": 24.99,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.71,
+    "closePx": 22.47,
     "earn": false
    },
    {
@@ -177,8 +1161,8 @@
     "px": 4.92,
     "prePx": 4.47,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 1.22,
+    "closePx": 4.98,
     "earn": false
    },
    {
@@ -193,8 +1177,8 @@
     "px": 8.41,
     "prePx": 7.65,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.5,
+    "closePx": 8.2,
     "earn": false
    },
    {
@@ -209,24 +1193,24 @@
     "px": 1.94,
     "prePx": 1.77,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -23.2,
+    "closePx": 1.49,
     "earn": false
    },
    {
     "sym": "AVZO",
     "name": "Avenzo Therapeutics",
     "sec": "医疗",
-    "ind": "",
-    "zh": "",
+    "ind": "生物技术",
+    "zh": "Avenzo Therapeutics, Inc. 是一家生物技术公司，专注于为患者开发肿瘤疗法。该公司开发小分子抑制剂和抗体药物偶联物，旨在治疗晚期和转移性实体瘤癌症。 Avenzo Therapeutics 有限公司",
     "track": "其它",
     "mcap": 723400477,
     "mv": 8.21,
     "px": 6.9,
     "prePx": 7.47,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 9.42,
+    "closePx": 7.55,
     "earn": false
    },
    {
@@ -241,8 +1225,8 @@
     "px": 40.97,
     "prePx": 44.24,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 10.72,
+    "closePx": 45.36,
     "earn": false
    },
    {
@@ -257,8 +1241,8 @@
     "px": 102.46,
     "prePx": 94.3,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -11.35,
+    "closePx": 90.83,
     "earn": false
    },
    {
@@ -273,8 +1257,8 @@
     "px": 8.48,
     "prePx": 9.12,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 7.08,
+    "closePx": 9.08,
     "earn": false
    },
    {
@@ -289,8 +1273,8 @@
     "px": 31.55,
     "prePx": 29.17,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -11.6,
+    "closePx": 27.89,
     "earn": false
    },
    {
@@ -305,8 +1289,8 @@
     "px": 10.92,
     "prePx": 10.1,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.34,
+    "closePx": 9.9,
     "earn": false
    },
    {
@@ -321,24 +1305,24 @@
     "px": 0.89,
     "prePx": 0.95,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.46,
+    "closePx": 0.87,
     "earn": false
    },
    {
     "sym": "BKV",
     "name": "BKV",
     "sec": "能源",
-    "ind": "",
-    "zh": "",
+    "ind": "石油和天然气勘探与生产",
+    "zh": "BKV Corporation 在德克萨斯州沃思堡盆地的巴尼特页岩和宾夕法尼亚州东北部阿巴拉契亚盆地的马塞勒斯页岩生产和销售天然气。它还涉及天然气的收集、加工和运输；发电；和碳捕获",
     "track": "其它",
     "mcap": 1923332248,
     "mv": -7.36,
     "px": 17.81,
     "prePx": 16.5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -35.77,
+    "closePx": 11.44,
     "earn": false
    },
    {
@@ -353,8 +1337,8 @@
     "px": 59.74,
     "prePx": 64,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 7.97,
+    "closePx": 64.5,
     "earn": false
    },
    {
@@ -369,8 +1353,8 @@
     "px": 215.51,
     "prePx": 200.37,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.39,
+    "closePx": 195.27,
     "earn": false
    },
    {
@@ -385,8 +1369,8 @@
     "px": 244.3,
     "prePx": 228.16,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.19,
+    "closePx": 238.95,
     "earn": false
    },
    {
@@ -401,8 +1385,8 @@
     "px": 3.37,
     "prePx": 3.59,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 10.39,
+    "closePx": 3.72,
     "earn": false
    },
    {
@@ -417,24 +1401,24 @@
     "px": 10.22,
     "prePx": 9.56,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.39,
+    "closePx": 10.26,
     "earn": false
    },
    {
     "sym": "EVH",
     "name": "Evolent Health",
     "sec": "可选消费",
-    "ind": "",
-    "zh": "",
+    "ind": "健康信息服务",
+    "zh": "Evolent Health, Inc. 通过其子公司在美国的肿瘤学、心脏病学和肌肉骨骼市场提供专业护理管理服务。该公司为健康计划管理提供基于价值的综合护理平台。它还提供行政",
     "track": "其它",
     "mcap": 455815242,
     "mv": -6.44,
     "px": 4.04,
     "prePx": 3.78,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 1.73,
+    "closePx": 4.11,
     "earn": false
    },
    {
@@ -449,24 +1433,24 @@
     "px": 1.32,
     "prePx": 1.4,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 3.03,
+    "closePx": 1.36,
     "earn": false
    },
    {
     "sym": "IMXI",
     "name": "International Money Express",
     "sec": "可选消费",
-    "ind": "",
-    "zh": "",
+    "ind": "软件 - 基础设施",
+    "zh": "International Money Express, Inc. 及其子公司在美国、拉丁美洲、墨西哥、中美洲和南美洲、加勒比地区、非洲和亚洲作为全渠道汇款服务公司运营。该公司提供汇款服务，其中包括一套",
     "track": "其它",
     "mcap": 165301135,
     "mv": -6.39,
     "px": 5.48,
     "prePx": 5.13,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.92,
+    "closePx": 5.26,
     "earn": false
    },
    {
@@ -481,8 +1465,8 @@
     "px": 1.62,
     "prePx": 1.72,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 1.23,
+    "closePx": 1.64,
     "earn": false
    },
    {
@@ -497,8 +1481,8 @@
     "px": 785.17,
     "prePx": 735.97,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.85,
+    "closePx": 731.42,
     "earn": false
    },
    {
@@ -513,8 +1497,8 @@
     "px": 451.14,
     "prePx": 423.62,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.98,
+    "closePx": 428.69,
     "earn": false
    },
    {
@@ -529,8 +1513,8 @@
     "px": 53.25,
     "prePx": 50,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 3.27,
+    "closePx": 54.99,
     "earn": false
    },
    {
@@ -545,8 +1529,8 @@
     "px": 46.4,
     "prePx": 43.61,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.19,
+    "closePx": 42.6,
     "earn": false
    },
    {
@@ -561,8 +1545,8 @@
     "px": 7.71,
     "prePx": 8.16,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.97,
+    "closePx": 7.78,
     "earn": false
    },
    {
@@ -577,8 +1561,8 @@
     "px": 727.08,
     "prePx": 684.12,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.73,
+    "closePx": 678.12,
     "earn": false
    },
    {
@@ -593,8 +1577,8 @@
     "px": 138.81,
     "prePx": 130.62,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.72,
+    "closePx": 130.87,
     "earn": false
    },
    {
@@ -609,40 +1593,40 @@
     "px": 39.25,
     "prePx": 36.95,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.68,
+    "closePx": 35.45,
     "earn": false
    },
    {
     "sym": "REFI",
     "name": "Chicago Atlantic Real Estate Finance",
     "sec": "房地产",
-    "ind": "",
-    "zh": "",
+    "ind": "房地产投资信托基金 - 抵押贷款",
+    "zh": "芝加哥大西洋房地产金融公司在美国作为商业抵押房地产投资信托公司运营。该公司从事以商业房地产担保的第一抵押贷款和替代结构性融资的发起、构建和投资。公司简介",
     "track": "其它",
     "mcap": 218297898,
     "mv": -5.86,
     "px": 8.53,
     "prePx": 8.03,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.12,
+    "closePx": 8.52,
     "earn": false
    },
    {
     "sym": "MTC",
     "name": "MMTec Common Shares",
     "sec": "科技",
-    "ind": "",
-    "zh": "",
+    "ind": "资本市场",
+    "zh": "MMTec, Inc. 及其子公司开发和部署平台，使金融机构能够参与全球证券市场交易和结算。它通过两个部门运营：顾家部门、MM 未来部门和慧聪证券部门；和 MM 全球。该公司提供市场数据，f",
     "track": "其它",
     "mcap": 539526925,
     "mv": -5.84,
     "px": 5.31,
     "prePx": 5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.88,
+    "closePx": 5.21,
     "earn": false
    },
    {
@@ -657,8 +1641,8 @@
     "px": 2.44,
     "prePx": 2.3,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -12.91,
+    "closePx": 2.13,
     "earn": false
    },
    {
@@ -673,8 +1657,8 @@
     "px": 36.7,
     "prePx": 34.62,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.12,
+    "closePx": 33.72,
     "earn": false
    },
    {
@@ -689,8 +1673,8 @@
     "px": 10.32,
     "prePx": 10.9,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.39,
+    "closePx": 10.28,
     "earn": false
    },
    {
@@ -705,8 +1689,8 @@
     "px": 7.39,
     "prePx": 7.8,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.49,
+    "closePx": 7.28,
     "earn": false
    },
    {
@@ -721,24 +1705,24 @@
     "px": 3.83,
     "prePx": 4.04,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -12.53,
+    "closePx": 3.35,
     "earn": false
    },
    {
     "sym": "CON",
     "name": "Concentra Parent",
     "sec": "医疗",
-    "ind": "",
-    "zh": "",
+    "ind": "医疗设施",
+    "zh": "Concentra Group Holdings Parent, Inc. 在美国提供职业健康服务。该公司分为三个部门：职业健康中心、现场健康诊所和其他业务。它提供职业健康服务，包括工人赔偿、雇主和缺点",
     "track": "其它",
     "mcap": 5592553486,
     "mv": 5.43,
     "px": 44.48,
     "prePx": 46.9,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.13,
+    "closePx": 44.54,
     "earn": false
    },
    {
@@ -753,8 +1737,8 @@
     "px": 577.87,
     "prePx": 546.6,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.43,
+    "closePx": 552.29,
     "earn": false
    },
    {
@@ -769,8 +1753,8 @@
     "px": 51.43,
     "prePx": 48.66,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -10.77,
+    "closePx": 45.89,
     "earn": false
    },
    {
@@ -785,8 +1769,8 @@
     "px": 126,
     "prePx": 119.22,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.19,
+    "closePx": 115.68,
     "earn": false
    },
    {
@@ -801,8 +1785,8 @@
     "px": 355.17,
     "prePx": 335.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.92,
+    "closePx": 334.14,
     "earn": false
    },
    {
@@ -817,8 +1801,8 @@
     "px": 101.65,
     "prePx": 96.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.81,
+    "closePx": 93.71,
     "earn": false
    },
    {
@@ -833,8 +1817,8 @@
     "px": 191.54,
     "prePx": 181.41,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.76,
+    "closePx": 174.77,
     "earn": false
    },
    {
@@ -849,8 +1833,8 @@
     "px": 315.64,
     "prePx": 299,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.33,
+    "closePx": 298.83,
     "earn": false
    },
    {
@@ -865,8 +1849,8 @@
     "px": 10.29,
     "prePx": 9.75,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -11.13,
+    "closePx": 9.14,
     "earn": false
    },
    {
@@ -881,8 +1865,8 @@
     "px": 65.43,
     "prePx": 62,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.93,
+    "closePx": 60.24,
     "earn": false
    },
    {
@@ -897,8 +1881,8 @@
     "px": 112.41,
     "prePx": 106.5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.75,
+    "closePx": 108.2,
     "earn": false
    },
    {
@@ -913,8 +1897,8 @@
     "px": 2.12,
     "prePx": 2.23,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.91,
+    "closePx": 1.91,
     "earn": false
    },
    {
@@ -929,24 +1913,24 @@
     "px": 0.59,
     "prePx": 0.55,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -18.49,
+    "closePx": 0.48,
     "earn": false
    },
    {
     "sym": "MENS",
     "name": "Jyong Biotech",
     "sec": "医疗",
-    "ind": "",
-    "zh": "",
+    "ind": "生物技术",
+    "zh": "Jyong Biotech Ltd.是一家科学驱动的生物技术公司，在美国、欧盟和亚洲从事用于治疗泌尿系统疾病的植物源药物的开发和商业化。它开发了Botreso，用于治疗良性前列腺增生/l",
     "track": "其它",
     "mcap": 161178654,
     "mv": -5.18,
     "px": 2.12,
     "prePx": 2.01,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.42,
+    "closePx": 2.09,
     "earn": false
    },
    {
@@ -961,8 +1945,8 @@
     "px": 151.91,
     "prePx": 144.05,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.42,
+    "closePx": 146.71,
     "earn": false
    },
    {
@@ -977,8 +1961,8 @@
     "px": 4.41,
     "prePx": 4.64,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.76,
+    "closePx": 4.2,
     "earn": false
    },
    {
@@ -993,8 +1977,8 @@
     "px": 1.23,
     "prePx": 1.29,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 6.5,
+    "closePx": 1.31,
     "earn": false
    },
    {
@@ -1009,8 +1993,8 @@
     "px": 543.12,
     "prePx": 515.17,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.17,
+    "closePx": 509.63,
     "earn": false
    },
    {
@@ -1025,8 +2009,8 @@
     "px": 8.09,
     "prePx": 7.68,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.9,
+    "closePx": 7.37,
     "earn": false
    },
    {
@@ -1041,8 +2025,8 @@
     "px": 4.38,
     "prePx": 4.16,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -12.9,
+    "closePx": 3.81,
     "earn": false
    },
    {
@@ -1057,8 +2041,8 @@
     "px": 2.79,
     "prePx": 2.65,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.79,
+    "closePx": 2.74,
     "earn": false
    },
    {
@@ -1073,8 +2057,8 @@
     "px": 44.33,
     "prePx": 42.12,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.83,
+    "closePx": 42.19,
     "earn": false
    },
    {
@@ -1089,8 +2073,8 @@
     "px": 15.54,
     "prePx": 14.77,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.71,
+    "closePx": 15.43,
     "earn": false
    },
    {
@@ -1105,8 +2089,8 @@
     "px": 205.1,
     "prePx": 195,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.98,
+    "closePx": 188.73,
     "earn": false
    },
    {
@@ -1121,8 +2105,8 @@
     "px": 140.75,
     "prePx": 133.83,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.35,
+    "closePx": 131.81,
     "earn": false
    },
    {
@@ -1137,8 +2121,8 @@
     "px": 43.8,
     "prePx": 41.66,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.05,
+    "closePx": 40.71,
     "earn": false
    },
    {
@@ -1153,8 +2137,8 @@
     "px": 10.03,
     "prePx": 9.54,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.2,
+    "closePx": 10.01,
     "earn": false
    },
    {
@@ -1169,8 +2153,8 @@
     "px": 201.43,
     "prePx": 191.63,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.36,
+    "closePx": 186.61,
     "earn": false
    },
    {
@@ -1185,8 +2169,8 @@
     "px": 11.03,
     "prePx": 10.49,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.9,
+    "closePx": 10.6,
     "earn": false
    },
    {
@@ -1201,8 +2185,8 @@
     "px": 2.22,
     "prePx": 2.11,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.45,
+    "closePx": 2.23,
     "earn": false
    },
    {
@@ -1217,8 +2201,8 @@
     "px": 10.82,
     "prePx": 10.3,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.67,
+    "closePx": 9.99,
     "earn": false
    },
    {
@@ -1233,24 +2217,24 @@
     "px": 23.49,
     "prePx": 24.66,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.36,
+    "closePx": 23.17,
     "earn": false
    },
    {
     "sym": "TONX",
     "name": "TON Strategy",
     "sec": "金融",
-    "ind": "",
-    "zh": "",
+    "ind": "软件 - 应用程序",
+    "zh": "TON Strategy Company 通过其子公司，作为一家基于互动视频的社交商务公司运营。该公司分为三个部门：TON、MARKET.live 和 Go Fund Yourself。该公司提供数字资产金库和 Web3",
     "track": "其它",
     "mcap": 127864717,
     "mv": 4.78,
     "px": 2.3,
     "prePx": 2.41,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 2.61,
+    "closePx": 2.36,
     "earn": false
    },
    {
@@ -1265,8 +2249,8 @@
     "px": 4.3,
     "prePx": 4.09,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.37,
+    "closePx": 3.94,
     "earn": false
    },
    {
@@ -1281,24 +2265,24 @@
     "px": 23.07,
     "prePx": 21.97,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.5,
+    "closePx": 21.57,
     "earn": false
    },
    {
     "sym": "PRVA",
     "name": "Privia Health",
     "sec": "医疗",
-    "ind": "",
-    "zh": "",
+    "ind": "健康信息服务",
+    "zh": "Privia Health Group, Inc. 是美国一家全国性的医生支持公司。该公司与医生诊所、健康计划和卫生系统合作。它还提供技术和人口健康工具来增强提供商的工作流程；管理服务组织",
     "track": "其它",
     "mcap": 3415246285,
     "mv": 4.75,
     "px": 26.73,
     "prePx": 28,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.97,
+    "closePx": 26.47,
     "earn": false
    },
    {
@@ -1313,8 +2297,8 @@
     "px": 17.36,
     "prePx": 16.55,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.62,
+    "closePx": 16.21,
     "earn": false
    },
    {
@@ -1329,8 +2313,8 @@
     "px": 18.08,
     "prePx": 17.24,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.81,
+    "closePx": 17.03,
     "earn": false
    },
    {
@@ -1345,8 +2329,8 @@
     "px": 12.12,
     "prePx": 11.55,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.66,
+    "closePx": 12.04,
     "earn": false
    },
    {
@@ -1361,8 +2345,8 @@
     "px": 102.25,
     "prePx": 97.5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.1,
+    "closePx": 94.99,
     "earn": false
    },
    {
@@ -1377,8 +2361,8 @@
     "px": 7.62,
     "prePx": 7.97,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.18,
+    "closePx": 7.53,
     "earn": false
    },
    {
@@ -1393,8 +2377,8 @@
     "px": 51.36,
     "prePx": 49.06,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.04,
+    "closePx": 48.26,
     "earn": false
    },
    {
@@ -1409,8 +2393,8 @@
     "px": 141.44,
     "prePx": 135,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.02,
+    "closePx": 130.09,
     "earn": false
    },
    {
@@ -1425,8 +2409,8 @@
     "px": 7.28,
     "prePx": 6.95,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.37,
+    "closePx": 7.18,
     "earn": false
    },
    {
@@ -1441,8 +2425,8 @@
     "px": 2.68,
     "prePx": 2.8,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.46,
+    "closePx": 2.48,
     "earn": false
    },
    {
@@ -1457,8 +2441,8 @@
     "px": 188.83,
     "prePx": 180.4,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.66,
+    "closePx": 178.15,
     "earn": false
    },
    {
@@ -1473,8 +2457,8 @@
     "px": 112.93,
     "prePx": 107.95,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.16,
+    "closePx": 107.1,
     "earn": false
    },
    {
@@ -1489,8 +2473,8 @@
     "px": 5.19,
     "prePx": 4.96,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.12,
+    "closePx": 5.08,
     "earn": false
    },
    {
@@ -1505,40 +2489,40 @@
     "px": 4.08,
     "prePx": 3.9,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.37,
+    "closePx": 3.82,
     "earn": false
    },
    {
     "sym": "NLST",
     "name": "Netlist",
     "sec": "科技",
-    "ind": "",
-    "zh": "",
+    "ind": "电子及电脑分销",
+    "zh": "Netlist, Inc. 为美国和国际的服务器、高性能计算和通信市场设计、制造和销售内存子系统。公司的专有技术和设计技术组合包括平面设计、替代包装技术",
     "track": "其它",
     "mcap": 2190494770,
     "mv": -4.4,
     "px": 5.65,
     "prePx": 5.4,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -13.72,
+    "closePx": 4.88,
     "earn": false
    },
    {
     "sym": "TKC",
     "name": "Turkcell Iletisim Hizmetleri AS",
     "sec": "通信服务",
-    "ind": "",
-    "zh": "",
+    "ind": "电信服务",
+    "zh": "Turkcell Iletisim Hizmetleri A.S. 及其子公司致力于在土耳其、白俄罗斯、北塞浦路斯土耳其共和国、德国和荷兰建立和运营全球移动通信 (GSM) 网络系统。它通过 Turkcell Turki",
     "track": "其它",
     "mcap": 3700400000,
     "mv": -4.4,
     "px": 4.21,
     "prePx": 4.02,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.28,
+    "closePx": 4.03,
     "earn": false
    },
    {
@@ -1553,8 +2537,8 @@
     "px": 18.01,
     "prePx": 17.22,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.22,
+    "closePx": 17.07,
     "earn": false
    },
    {
@@ -1569,8 +2553,8 @@
     "px": 20.5,
     "prePx": 21.4,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.73,
+    "closePx": 19.94,
     "earn": false
    },
    {
@@ -1585,8 +2569,8 @@
     "px": 9.11,
     "prePx": 9.51,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -15.48,
+    "closePx": 7.7,
     "earn": false
    },
    {
@@ -1601,8 +2585,8 @@
     "px": 58.51,
     "prePx": 55.95,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.91,
+    "closePx": 55.64,
     "earn": false
    },
    {
@@ -1617,8 +2601,8 @@
     "px": 14.89,
     "prePx": 14.24,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.96,
+    "closePx": 14.3,
     "earn": false
    },
    {
@@ -1633,8 +2617,8 @@
     "px": 2.52,
     "prePx": 2.41,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.4,
+    "closePx": 2.53,
     "earn": false
    },
    {
@@ -1649,8 +2633,8 @@
     "px": 159.35,
     "prePx": 152.41,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.15,
+    "closePx": 152.73,
     "earn": false
    },
    {
@@ -1665,8 +2649,8 @@
     "px": 99.21,
     "prePx": 94.89,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.48,
+    "closePx": 95.76,
     "earn": false
    },
    {
@@ -1681,8 +2665,8 @@
     "px": 2.07,
     "prePx": 1.98,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.31,
+    "closePx": 1.96,
     "earn": false
    },
    {
@@ -1697,8 +2681,8 @@
     "px": 13.84,
     "prePx": 13.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.12,
+    "closePx": 13.27,
     "earn": false
    },
    {
@@ -1713,24 +2697,24 @@
     "px": 24.68,
     "prePx": 23.61,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.23,
+    "closePx": 23.39,
     "earn": false
    },
    {
     "sym": "ARXS",
     "name": "Arxis",
     "sec": "工业",
-    "ind": "",
-    "zh": "",
+    "ind": "航空航天与国防",
+    "zh": "Arxis, Inc. 在美国为关键任务应用设计和制造电子和机械元件。该公司通过两个部门运营：电子元件部门和机械元件部门。其电子元件部门提供工程电子元件和",
     "track": "其它",
     "mcap": 23991208883,
     "mv": -4.33,
     "px": 55.66,
     "prePx": 53.25,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.47,
+    "closePx": 51.5,
     "earn": false
    },
    {
@@ -1745,8 +2729,8 @@
     "px": 105.37,
     "prePx": 100.81,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4,
+    "closePx": 101.16,
     "earn": false
    },
    {
@@ -1761,8 +2745,8 @@
     "px": 30.95,
     "prePx": 29.61,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3,
+    "closePx": 30.02,
     "earn": false
    },
    {
@@ -1777,8 +2761,8 @@
     "px": 2.34,
     "prePx": 2.24,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 5.98,
+    "closePx": 2.48,
     "earn": false
    },
    {
@@ -1793,8 +2777,8 @@
     "px": 278.01,
     "prePx": 266.15,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.74,
+    "closePx": 270.39,
     "earn": false
    },
    {
@@ -1809,8 +2793,8 @@
     "px": 3.3,
     "prePx": 3.16,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -11.21,
+    "closePx": 2.93,
     "earn": false
    },
    {
@@ -1825,8 +2809,8 @@
     "px": 235.6,
     "prePx": 225.61,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.85,
+    "closePx": 221.81,
     "earn": false
    },
    {
@@ -1841,24 +2825,24 @@
     "px": 133.15,
     "prePx": 127.52,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.19,
+    "closePx": 123.58,
     "earn": false
    },
    {
     "sym": "PROK",
     "name": "ProKidney",
     "sec": "医疗",
-    "ind": "",
-    "zh": "",
+    "ind": "生物技术",
+    "zh": "ProKidney Corp.是一家临床阶段的生物技术公司，在美国从事治疗慢性肾脏疾病的细胞疗法的开发。该公司开发了 rilparencel，一种使用自体选定肾细胞的细胞疗法，目前正处于 III 期临床试验中",
     "track": "其它",
     "mcap": 361346146,
     "mv": 4.2,
     "px": 1.19,
     "prePx": 1.24,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.68,
+    "closePx": 1.17,
     "earn": false
    },
    {
@@ -1873,8 +2857,8 @@
     "px": 41.62,
     "prePx": 39.88,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.61,
+    "closePx": 39.7,
     "earn": false
    },
    {
@@ -1889,8 +2873,8 @@
     "px": 79.83,
     "prePx": 76.5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.21,
+    "closePx": 76.47,
     "earn": false
    },
    {
@@ -1905,8 +2889,8 @@
     "px": 27.13,
     "prePx": 26,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.35,
+    "closePx": 26.22,
     "earn": false
    },
    {
@@ -1921,8 +2905,8 @@
     "px": 1.2,
     "prePx": 1.15,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -13.33,
+    "closePx": 1.04,
     "earn": false
    },
    {
@@ -1937,8 +2921,8 @@
     "px": 14.49,
     "prePx": 13.89,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.04,
+    "closePx": 13.18,
     "earn": false
    },
    {
@@ -1953,8 +2937,8 @@
     "px": 21.9,
     "prePx": 21,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.17,
+    "closePx": 20.33,
     "earn": false
    },
    {
@@ -1969,8 +2953,8 @@
     "px": 1.69,
     "prePx": 1.62,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.51,
+    "closePx": 1.58,
     "earn": false
    },
    {
@@ -1985,8 +2969,8 @@
     "px": 1.58,
     "prePx": 1.64,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 3.8,
+    "closePx": 1.64,
     "earn": false
    },
    {
@@ -2001,24 +2985,24 @@
     "px": 1.7,
     "prePx": 1.63,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -15.88,
+    "closePx": 1.43,
     "earn": false
    },
    {
     "sym": "FFIV",
     "name": "F5",
     "sec": "通信服务",
-    "ind": "",
-    "zh": "",
+    "ind": "软件 - 基础设施",
+    "zh": "F5, Inc. 在美国、欧洲、中东、非洲和亚太地区提供多云应用程序安全和交付解决方案。该公司的分布式云服务使客户能够在架构中部署、保护和操作从本地到本地的应用程序",
     "track": "其它",
     "mcap": 22554093332,
     "mv": 4.12,
     "px": 395.9,
     "prePx": 412.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.01,
+    "closePx": 395.88,
     "earn": false
    },
    {
@@ -2033,8 +3017,8 @@
     "px": 153.94,
     "prePx": 147.6,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2,
+    "closePx": 150.86,
     "earn": false
    },
    {
@@ -2049,24 +3033,24 @@
     "px": 24.53,
     "prePx": 23.52,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.91,
+    "closePx": 23.08,
     "earn": false
    },
    {
     "sym": "VERX",
     "name": "Vertex",
     "sec": "科技",
-    "ind": "",
-    "zh": "",
+    "ind": "软件 - 应用程序",
+    "zh": "Vertex, Inc. 及其子公司为美国和国际上的零售贸易、批发贸易和制造业提供企业税务技术解决方案。公司提供交易决策；合规性和报告，包括工作流程管理",
     "track": "其它",
     "mcap": 3016557974,
     "mv": 4.12,
     "px": 18.61,
     "prePx": 19.38,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.48,
+    "closePx": 18.7,
     "earn": false
    },
    {
@@ -2081,8 +3065,8 @@
     "px": 31.49,
     "prePx": 30.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.87,
+    "closePx": 29.64,
     "earn": false
    },
    {
@@ -2097,8 +3081,8 @@
     "px": 25.26,
     "prePx": 24.24,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.57,
+    "closePx": 23.6,
     "earn": false
    },
    {
@@ -2113,8 +3097,8 @@
     "px": 11.39,
     "prePx": 11.85,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.02,
+    "closePx": 11.16,
     "earn": false
    },
    {
@@ -2129,8 +3113,8 @@
     "px": 7.42,
     "prePx": 7.12,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.91,
+    "closePx": 7.13,
     "earn": false
    },
    {
@@ -2145,8 +3129,8 @@
     "px": 83.5,
     "prePx": 86.86,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -10.67,
+    "closePx": 74.59,
     "earn": false
    },
    {
@@ -2161,8 +3145,8 @@
     "px": 2.75,
     "prePx": 2.86,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.55,
+    "closePx": 2.57,
     "earn": false
    },
    {
@@ -2177,8 +3161,8 @@
     "px": 33.31,
     "prePx": 32,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.04,
+    "closePx": 31.63,
     "earn": false
    },
    {
@@ -2193,8 +3177,8 @@
     "px": 5.66,
     "prePx": 5.88,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.12,
+    "closePx": 5.54,
     "earn": false
    },
    {
@@ -2209,8 +3193,8 @@
     "px": 0.54,
     "prePx": 0.52,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.01,
+    "closePx": 0.52,
     "earn": false
    },
    {
@@ -2225,8 +3209,8 @@
     "px": 2.58,
     "prePx": 2.48,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.94,
+    "closePx": 2.53,
     "earn": false
    },
    {
@@ -2241,8 +3225,8 @@
     "px": 21.73,
     "prePx": 22.57,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 2.21,
+    "closePx": 22.21,
     "earn": false
    },
    {
@@ -2257,8 +3241,8 @@
     "px": 7.51,
     "prePx": 7.22,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -10.79,
+    "closePx": 6.7,
     "earn": false
    },
    {
@@ -2273,8 +3257,8 @@
     "px": 60.17,
     "prePx": 62.5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 7.99,
+    "closePx": 64.98,
     "earn": false
    },
    {
@@ -2289,8 +3273,8 @@
     "px": 208.82,
     "prePx": 200.76,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.47,
+    "closePx": 201.57,
     "earn": false
    },
    {
@@ -2305,8 +3289,8 @@
     "px": 2.07,
     "prePx": 1.99,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.38,
+    "closePx": 2,
     "earn": false
    },
    {
@@ -2321,8 +3305,8 @@
     "px": 3.9,
     "prePx": 3.75,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 78.21,
+    "closePx": 6.95,
     "earn": false
    },
    {
@@ -2337,8 +3321,8 @@
     "px": 11.44,
     "prePx": 11,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.32,
+    "closePx": 11.06,
     "earn": false
    },
    {
@@ -2353,8 +3337,8 @@
     "px": 0.68,
     "prePx": 0.7,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.11,
+    "closePx": 0.63,
     "earn": false
    },
    {
@@ -2369,8 +3353,8 @@
     "px": 278.66,
     "prePx": 268,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.19,
+    "closePx": 266.98,
     "earn": false
    },
    {
@@ -2385,8 +3369,8 @@
     "px": 0.64,
     "prePx": 0.61,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.41,
+    "closePx": 0.59,
     "earn": false
    },
    {
@@ -2401,8 +3385,8 @@
     "px": 4.45,
     "prePx": 4.62,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 1.8,
+    "closePx": 4.53,
     "earn": false
    },
    {
@@ -2417,8 +3401,8 @@
     "px": 7.91,
     "prePx": 7.61,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.13,
+    "closePx": 7.9,
     "earn": false
    },
    {
@@ -2433,8 +3417,8 @@
     "px": 8.62,
     "prePx": 8.29,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.68,
+    "closePx": 8.13,
     "earn": false
    },
    {
@@ -2449,8 +3433,8 @@
     "px": 384.01,
     "prePx": 370,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.65,
+    "closePx": 362.3,
     "earn": false
    },
    {
@@ -2465,24 +3449,24 @@
     "px": 105.36,
     "prePx": 101.39,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.72,
+    "closePx": 98.28,
     "earn": false
    },
    {
     "sym": "MEC",
     "name": "Mayville Engineering",
     "sec": "工业",
-    "ind": "",
-    "zh": "",
+    "ind": "金属加工",
+    "zh": "Mayville Engineering Company, Inc. 及其子公司在美国从事售后零部件的生产、设计、原型制作和模具制造、制造、铝挤压、涂层和组装。它为原始设备制造商提供工程部件",
     "track": "其它",
     "mcap": 318253104,
     "mv": -3.77,
     "px": 12.47,
     "prePx": 12,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.7,
+    "closePx": 11.26,
     "earn": false
    },
    {
@@ -2497,8 +3481,8 @@
     "px": 6.58,
     "prePx": 6.33,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.42,
+    "closePx": 5.96,
     "earn": false
    },
    {
@@ -2513,8 +3497,8 @@
     "px": 3.2,
     "prePx": 3.08,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.41,
+    "closePx": 3.15,
     "earn": false
    },
    {
@@ -2529,8 +3513,8 @@
     "px": 141.67,
     "prePx": 146.97,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 3.78,
+    "closePx": 147.02,
     "earn": false
    },
    {
@@ -2545,8 +3529,8 @@
     "px": 3.22,
     "prePx": 3.1,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.52,
+    "closePx": 3.01,
     "earn": false
    },
    {
@@ -2561,8 +3545,8 @@
     "px": 7,
     "prePx": 6.74,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.86,
+    "closePx": 6.8,
     "earn": false
    },
    {
@@ -2577,8 +3561,8 @@
     "px": 358.41,
     "prePx": 345.18,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.91,
+    "closePx": 340.8,
     "earn": false
    },
    {
@@ -2593,8 +3577,8 @@
     "px": 1.08,
     "prePx": 1.04,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.56,
+    "closePx": 1.02,
     "earn": false
    },
    {
@@ -2609,8 +3593,8 @@
     "px": 9.99,
     "prePx": 9.62,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.4,
+    "closePx": 9.65,
     "earn": false
    },
    {
@@ -2625,8 +3609,8 @@
     "px": 1.36,
     "prePx": 1.31,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.09,
+    "closePx": 1.25,
     "earn": false
    },
    {
@@ -2641,8 +3625,8 @@
     "px": 16.62,
     "prePx": 17.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.78,
+    "closePx": 16.75,
     "earn": false
    },
    {
@@ -2657,8 +3641,8 @@
     "px": 314.64,
     "prePx": 303.1,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.75,
+    "closePx": 302.85,
     "earn": false
    },
    {
@@ -2673,8 +3657,8 @@
     "px": 59.13,
     "prePx": 56.96,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.28,
+    "closePx": 56.6,
     "earn": false
    },
    {
@@ -2689,24 +3673,24 @@
     "px": 9.86,
     "prePx": 9.5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.91,
+    "closePx": 9.08,
     "earn": false
    },
    {
     "sym": "ATEN",
     "name": "A10 Networks",
     "sec": "通信服务",
-    "ind": "",
-    "zh": "",
+    "ind": "软件 - 基础设施",
+    "zh": "A10 Networks, Inc. 在美国、美洲其他地区、日本、亚太地区其他地区、欧洲、中东和非洲提供安全应用程序和网络基础设施解决方案。该公司提供安全产品，例如Web应用程序保护平台ThreatX； A10防御",
     "track": "其它",
     "mcap": 2714980139,
     "mv": 3.63,
     "px": 35.21,
     "prePx": 36.49,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 4.12,
+    "closePx": 36.66,
     "earn": false
    },
    {
@@ -2721,8 +3705,8 @@
     "px": 30.66,
     "prePx": 29.55,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.02,
+    "closePx": 29.12,
     "earn": false
    },
    {
@@ -2737,8 +3721,8 @@
     "px": 38.19,
     "prePx": 36.81,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 1.79,
+    "closePx": 38.88,
     "earn": false
    },
    {
@@ -2753,8 +3737,8 @@
     "px": 80.88,
     "prePx": 77.96,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.08,
+    "closePx": 75.96,
     "earn": false
    },
    {
@@ -2769,24 +3753,24 @@
     "px": 16.08,
     "prePx": 15.5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -14.55,
+    "closePx": 13.74,
     "earn": false
    },
    {
     "sym": "SYRE",
     "name": "Spyre Therapeutics",
     "sec": "医疗",
-    "ind": "",
-    "zh": "",
+    "ind": "生物技术",
+    "zh": "Spyre Therapeutics, Inc. 是一家临床阶段生物技术公司，专注于为炎症性肠病 (IBD) 和风湿性疾病患者开发治疗方法。公司开发的SPY001是一种人源化单克隆免疫球蛋白G1抗体，处于2期临床设计阶段",
     "track": "其它",
     "mcap": 9822662701,
     "mv": 3.61,
     "px": 103.45,
     "prePx": 107.18,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.39,
+    "closePx": 102.01,
     "earn": false
    },
    {
@@ -2801,8 +3785,8 @@
     "px": 324.61,
     "prePx": 336.35,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.25,
+    "closePx": 320.56,
     "earn": false
    },
    {
@@ -2817,8 +3801,8 @@
     "px": 4.73,
     "prePx": 4.9,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.63,
+    "closePx": 4.7,
     "earn": false
    },
    {
@@ -2833,8 +3817,8 @@
     "px": 4.48,
     "prePx": 4.31,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.6,
+    "closePx": 4.05,
     "earn": false
    },
    {
@@ -2849,8 +3833,8 @@
     "px": 1.12,
     "prePx": 1.08,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.04,
+    "closePx": 1.03,
     "earn": false
    },
    {
@@ -2865,8 +3849,8 @@
     "px": 3.08,
     "prePx": 3.19,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.6,
+    "closePx": 3,
     "earn": false
    },
    {
@@ -2881,8 +3865,8 @@
     "px": 1.41,
     "prePx": 1.36,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.26,
+    "closePx": 1.35,
     "earn": false
    },
    {
@@ -2897,8 +3881,8 @@
     "px": 0.83,
     "prePx": 0.85,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.59,
+    "closePx": 0.78,
     "earn": false
    },
    {
@@ -2913,8 +3897,8 @@
     "px": 9.85,
     "prePx": 10.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.51,
+    "closePx": 9.8,
     "earn": false
    },
    {
@@ -2929,8 +3913,8 @@
     "px": 36.95,
     "prePx": 35.64,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.82,
+    "closePx": 35.17,
     "earn": false
    },
    {
@@ -2945,8 +3929,8 @@
     "px": 3.14,
     "prePx": 3.03,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.71,
+    "closePx": 2.83,
     "earn": false
    },
    {
@@ -2961,8 +3945,8 @@
     "px": 2.31,
     "prePx": 2.23,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.66,
+    "closePx": 2.11,
     "earn": false
    },
    {
@@ -2977,8 +3961,8 @@
     "px": 1183.17,
     "prePx": 1141,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.76,
+    "closePx": 1138.7,
     "earn": false
    },
    {
@@ -2993,8 +3977,8 @@
     "px": 60.39,
     "prePx": 58.29,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.7,
+    "closePx": 58.76,
     "earn": false
    },
    {
@@ -3009,8 +3993,8 @@
     "px": 38.59,
     "prePx": 37.25,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.7,
+    "closePx": 36.39,
     "earn": false
    },
    {
@@ -3025,8 +4009,8 @@
     "px": 20.5,
     "prePx": 19.76,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.41,
+    "closePx": 18.98,
     "earn": false
    },
    {
@@ -3041,8 +4025,8 @@
     "px": 88.4,
     "prePx": 85.3,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.21,
+    "closePx": 83.79,
     "earn": false
    },
    {
@@ -3057,8 +4041,8 @@
     "px": 73.98,
     "prePx": 71.42,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.99,
+    "closePx": 69.55,
     "earn": false
    },
    {
@@ -3073,8 +4057,8 @@
     "px": 4.34,
     "prePx": 4.19,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.22,
+    "closePx": 4.07,
     "earn": false
    },
    {
@@ -3089,8 +4073,8 @@
     "px": 1.4,
     "prePx": 1.45,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.86,
+    "closePx": 1.36,
     "earn": false
    },
    {
@@ -3105,8 +4089,8 @@
     "px": 1.74,
     "prePx": 1.68,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.05,
+    "closePx": 1.6,
     "earn": false
    },
    {
@@ -3121,8 +4105,8 @@
     "px": 46.22,
     "prePx": 44.6,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.87,
+    "closePx": 43.97,
     "earn": false
    },
    {
@@ -3137,8 +4121,8 @@
     "px": 3.22,
     "prePx": 3.11,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.14,
+    "closePx": 2.99,
     "earn": false
    },
    {
@@ -3153,8 +4137,8 @@
     "px": 196.5,
     "prePx": 189.81,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.09,
+    "closePx": 190.42,
     "earn": false
    },
    {
@@ -3169,24 +4153,24 @@
     "px": 4.41,
     "prePx": 4.26,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.59,
+    "closePx": 4.34,
     "earn": false
    },
    {
     "sym": "NWL",
     "name": "Newell Brands",
     "sec": "工业",
-    "ind": "",
-    "zh": "",
+    "ind": "家居及个人产品",
+    "zh": "Newell Brands Inc. 在全球范围内从事消费品和商业产品的设计、制造、采购和分销。该公司分为三个业务部门：家庭和商业解决方案、学习和发展以及户外和娱乐。商业解决方案部门提供通信",
     "track": "其它",
     "mcap": 2751960000,
     "mv": 3.39,
     "px": 6.47,
     "prePx": 6.69,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.62,
+    "closePx": 6.51,
     "earn": false
    },
    {
@@ -3201,8 +4185,8 @@
     "px": 2.36,
     "prePx": 2.28,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.05,
+    "closePx": 2.17,
     "earn": false
    },
    {
@@ -3217,8 +4201,8 @@
     "px": 144.29,
     "prePx": 139.42,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.02,
+    "closePx": 137.04,
     "earn": false
    },
    {
@@ -3233,8 +4217,8 @@
     "px": 26.27,
     "prePx": 27.15,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -10.28,
+    "closePx": 23.57,
     "earn": false
    },
    {
@@ -3249,8 +4233,8 @@
     "px": 2.39,
     "prePx": 2.31,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -9.21,
+    "closePx": 2.17,
     "earn": false
    },
    {
@@ -3265,8 +4249,8 @@
     "px": 196.05,
     "prePx": 189.25,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.47,
+    "closePx": 191.2,
     "earn": false
    },
    {
@@ -3281,8 +4265,8 @@
     "px": 3.6,
     "prePx": 3.48,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.67,
+    "closePx": 3.54,
     "earn": false
    },
    {
@@ -3297,8 +4281,8 @@
     "px": 11.16,
     "prePx": 10.79,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.78,
+    "closePx": 10.85,
     "earn": false
    },
    {
@@ -3313,8 +4297,8 @@
     "px": 5.45,
     "prePx": 5.63,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.37,
+    "closePx": 5.47,
     "earn": false
    },
    {
@@ -3329,8 +4313,8 @@
     "px": 321.6,
     "prePx": 311.02,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.97,
+    "closePx": 312.06,
     "earn": false
    },
    {
@@ -3345,8 +4329,8 @@
     "px": 115.47,
     "prePx": 111.66,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.35,
+    "closePx": 110.45,
     "earn": false
    },
    {
@@ -3361,8 +4345,8 @@
     "px": 301.53,
     "prePx": 291.65,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.34,
+    "closePx": 282.42,
     "earn": false
    },
    {
@@ -3377,8 +4361,8 @@
     "px": 178.85,
     "prePx": 173.01,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.08,
+    "closePx": 169.76,
     "earn": false
    },
    {
@@ -3393,8 +4377,8 @@
     "px": 7.65,
     "prePx": 7.4,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.44,
+    "closePx": 7.54,
     "earn": false
    },
    {
@@ -3409,8 +4393,8 @@
     "px": 145.65,
     "prePx": 140.9,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.76,
+    "closePx": 140.18,
     "earn": false
    },
    {
@@ -3425,8 +4409,8 @@
     "px": 1339.74,
     "prePx": 1296.01,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.42,
+    "closePx": 1307.28,
     "earn": false
    },
    {
@@ -3441,24 +4425,24 @@
     "px": 188.18,
     "prePx": 182.1,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.68,
+    "closePx": 177.5,
     "earn": false
    },
    {
     "sym": "CRH",
     "name": "CRH",
     "sec": "工业",
-    "ind": "",
-    "zh": "",
+    "ind": "建筑材料",
+    "zh": "CRH plc 及其子公司在爱尔兰、美国、英国、欧洲其他地区和国际上提供建筑材料解决方案。该公司通过三个部门运营：美洲材料解决方案部门、美洲建筑解决方案部门和国际解决方案部门。康帕",
     "track": "其它",
     "mcap": 63895413634,
     "mv": 3.21,
     "px": 96.07,
     "prePx": 99.15,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.52,
+    "closePx": 93.65,
     "earn": false
    },
    {
@@ -3473,8 +4457,8 @@
     "px": 2.8,
     "prePx": 2.89,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.71,
+    "closePx": 2.78,
     "earn": false
    },
    {
@@ -3489,8 +4473,8 @@
     "px": 22.73,
     "prePx": 22,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.55,
+    "closePx": 22.15,
     "earn": false
    },
    {
@@ -3505,24 +4489,24 @@
     "px": 5.01,
     "prePx": 4.85,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.19,
+    "closePx": 4.75,
     "earn": false
    },
    {
     "sym": "CRL",
     "name": "Charles River Laboratories International",
     "sec": "医疗",
-    "ind": "",
-    "zh": "",
+    "ind": "诊断与研究",
+    "zh": "Charles River Laboratories International, Inc. 在美国、欧洲、加拿大、亚太地区和国际上提供药物发现、非临床开发和安全测试服务。研究模型和服务部门生产和销售啮齿动物以及专门饲养",
     "track": "其它",
     "mcap": 17408176174,
     "mv": -3.17,
     "px": 363.49,
     "prePx": 351.78,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.36,
+    "closePx": 344,
     "earn": false
    },
    {
@@ -3537,8 +4521,8 @@
     "px": 7.59,
     "prePx": 7.83,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.19,
+    "closePx": 7.12,
     "earn": false
    },
    {
@@ -3553,8 +4537,8 @@
     "px": 37.96,
     "prePx": 36.76,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.71,
+    "closePx": 36.55,
     "earn": false
    },
    {
@@ -3569,8 +4553,8 @@
     "px": 226.35,
     "prePx": 219.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.81,
+    "closePx": 219.99,
     "earn": false
    },
    {
@@ -3585,8 +4569,8 @@
     "px": 18.63,
     "prePx": 18.04,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.85,
+    "closePx": 17.54,
     "earn": false
    },
    {
@@ -3601,8 +4585,8 @@
     "px": 2.23,
     "prePx": 2.3,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 3.14,
+    "closePx": 2.3,
     "earn": false
    },
    {
@@ -3617,8 +4601,8 @@
     "px": 131.01,
     "prePx": 126.95,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 9.17,
+    "closePx": 143.02,
     "earn": false
    },
    {
@@ -3633,8 +4617,8 @@
     "px": 4.21,
     "prePx": 4.08,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -15.32,
+    "closePx": 3.56,
     "earn": false
    },
    {
@@ -3649,40 +4633,40 @@
     "px": 8.1,
     "prePx": 8.35,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.78,
+    "closePx": 7.47,
     "earn": false
    },
    {
     "sym": "MBC",
     "name": "MasterBrand",
     "sec": "可选消费",
-    "ind": "",
-    "zh": "",
+    "ind": "家具、固定装置和电器",
+    "zh": "MasterBrand, Inc. 在美国、加拿大和墨西哥从事住宅橱柜的制造和销售。该公司提供一系列住宅橱柜产品，例如用于厨房、浴室和家庭其他部分的库存橱柜、半定制橱柜和高级橱柜。它出售其",
     "track": "其它",
     "mcap": 1385136947,
     "mv": -3.09,
     "px": 6.8,
     "prePx": 6.59,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5,
+    "closePx": 6.46,
     "earn": false
    },
    {
     "sym": "OEC",
     "name": "Orion S.A. Common Shares",
     "sec": "工业",
-    "ind": "",
-    "zh": "",
+    "ind": "特种化学品",
+    "zh": "Orion S.A. 及其子公司从事炭黑产品的制造和销售。该公司分为两个部门：特种炭黑和橡胶炭黑。它提供用于涂料和印刷应用的后处理特种炭黑等级，以及高",
     "track": "其它",
     "mcap": 146393790,
     "mv": 3.09,
     "px": 2.58,
     "prePx": 2.67,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 5.43,
+    "closePx": 2.72,
     "earn": false
    },
    {
@@ -3697,8 +4681,8 @@
     "px": 9.08,
     "prePx": 8.8,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -10.79,
+    "closePx": 8.1,
     "earn": false
    },
    {
@@ -3713,8 +4697,8 @@
     "px": 3.26,
     "prePx": 3.16,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -13.19,
+    "closePx": 2.83,
     "earn": false
    },
    {
@@ -3729,8 +4713,8 @@
     "px": 5.56,
     "prePx": 5.39,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.47,
+    "closePx": 5.2,
     "earn": false
    },
    {
@@ -3745,8 +4729,8 @@
     "px": 3.76,
     "prePx": 3.88,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 2.13,
+    "closePx": 3.84,
     "earn": false
    },
    {
@@ -3761,8 +4745,8 @@
     "px": 4.29,
     "prePx": 4.16,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.97,
+    "closePx": 3.9,
     "earn": false
    },
    {
@@ -3777,8 +4761,8 @@
     "px": 1.32,
     "prePx": 1.28,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -12.5,
+    "closePx": 1.16,
     "earn": false
    },
    {
@@ -3793,8 +4777,8 @@
     "px": 221.64,
     "prePx": 214.95,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.71,
+    "closePx": 211.2,
     "earn": false
    },
    {
@@ -3809,8 +4793,8 @@
     "px": 11.92,
     "prePx": 11.56,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.29,
+    "closePx": 11.17,
     "earn": false
    },
    {
@@ -3825,8 +4809,8 @@
     "px": 2.65,
     "prePx": 2.57,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -29.06,
+    "closePx": 1.88,
     "earn": false
    },
    {
@@ -3841,8 +4825,8 @@
     "px": 24.27,
     "prePx": 25,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 2.02,
+    "closePx": 24.76,
     "earn": false
    },
    {
@@ -3857,8 +4841,8 @@
     "px": 2.67,
     "prePx": 2.75,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.12,
+    "closePx": 2.64,
     "earn": false
    }
   ]
@@ -57233,8 +58217,8 @@
     "sym": "ATEN",
     "name": "A10 Networks",
     "sec": "通信服务",
-    "ind": "",
-    "zh": "",
+    "ind": "软件 - 基础设施",
+    "zh": "A10 Networks, Inc. 在美国、美洲其他地区、日本、亚太地区其他地区、欧洲、中东和非洲提供安全应用程序和网络基础设施解决方案。该公司提供安全产品，例如Web应用程序保护平台ThreatX； A10防御",
     "track": "其它",
     "mcap": 2188925633,
     "mv": 3.1,
