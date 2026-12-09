@@ -783,5 +783,20 @@
  "2026-12-07|time-after-hours": {
   "at": "2026-12-08T13:49:36.407Z",
   "symbols": []
+ },
+ "2026-12-09|time-pre-market": {
+  "at": "2026-12-09T14:21:22.064Z",
+  "symbols": [
+   "CHWY",
+   "CPB",
+   "PLAB",
+   "CGNT",
+   "JILL",
+   "PPIH"
+  ]
+ },
+ "2026-12-08|time-after-hours": {
+  "at": "2026-12-09T14:21:24.088Z",
+  "symbols": []
  }
 }
