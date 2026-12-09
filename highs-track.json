@@ -1566,9 +1566,9 @@
   "track": "其它",
   "firstD": "2026-11-24",
   "firstPx": 19.92,
-  "lastD": "2026-12-04",
-  "lastPx": 20.01,
-  "n": 4,
+  "lastD": "2026-12-08",
+  "lastPx": 20.06,
+  "n": 5,
   "everAth": false
  },
  "BANF": {
@@ -1818,9 +1818,9 @@
   "track": "其它",
   "firstD": "2026-11-25",
   "firstPx": 152.84,
-  "lastD": "2026-12-07",
-  "lastPx": 159,
-  "n": 5,
+  "lastD": "2026-12-08",
+  "lastPx": 157.53,
+  "n": 6,
   "everAth": false
  },
  "OMC": {
@@ -2454,9 +2454,9 @@
   "track": "其它",
   "firstD": "2026-12-01",
   "firstPx": 19.41,
-  "lastD": "2026-12-07",
-  "lastPx": 19.45,
-  "n": 4,
+  "lastD": "2026-12-08",
+  "lastPx": 20.32,
+  "n": 5,
   "everAth": false
  },
  "TRNS": {
@@ -3502,5 +3502,29 @@
   "lastPx": 254.49,
   "n": 1,
   "everAth": true
+ },
+ "ATEN": {
+  "sym": "ATEN",
+  "name": "A10 Networks",
+  "sec": "通信服务",
+  "track": "其它",
+  "firstD": "2026-12-08",
+  "firstPx": 40.22,
+  "lastD": "2026-12-08",
+  "lastPx": 40.22,
+  "n": 1,
+  "everAth": true
+ },
+ "EML": {
+  "sym": "EML",
+  "name": "Eastern (The)",
+  "sec": "可选消费",
+  "track": "其它",
+  "firstD": "2026-12-08",
+  "firstPx": 34,
+  "lastD": "2026-12-08",
+  "lastPx": 34,
+  "n": 1,
+  "everAth": false
  }
 }

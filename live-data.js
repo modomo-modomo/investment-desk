@@ -1,6 +1,6 @@
 window.WIND_LIVE = {
  "meta": {
-  "syncedAt": "2026-12-09T00:24:51.753Z",
+  "syncedAt": "2026-12-09T00:56:05.150Z",
   "source": "Yahoo Finance",
   "stockDate": "20261208",
   "indexDate": "20261208",
@@ -18,7 +18,7 @@ window.WIND_LIVE = {
    "ytd": -16.75,
    "mcap": 1441570881536,
    "pre": null,
-   "post": -0.92
+   "post": -0.78
   },
   "META.O": {
    "name": "脸书(META PLATFORMS)",
@@ -31,7 +31,7 @@ window.WIND_LIVE = {
    "ytd": 1.57,
    "mcap": 1688703991808,
    "pre": null,
-   "post": -0.7
+   "post": -0.71
   },
   "IREN.O": {
    "name": "IREN",
@@ -44,7 +44,7 @@ window.WIND_LIVE = {
    "ytd": -68.74,
    "mcap": 5665170944,
    "pre": null,
-   "post": -0.94
+   "post": -0.72
   },
   "NBIS.O": {
    "name": "NEBIUS",
@@ -57,7 +57,7 @@ window.WIND_LIVE = {
    "ytd": 2.87,
    "mcap": 27103725568,
    "pre": null,
-   "post": -0.58
+   "post": -0.71
   },
   "CRWV.O": {
    "name": "COREWEAVE",
@@ -70,7 +70,7 @@ window.WIND_LIVE = {
    "ytd": -43.43,
    "mcap": 24953360384,
    "pre": null,
-   "post": -0.42
+   "post": -0.6
   },
   "BE.N": {
    "name": "BLOOM ENERGY",
@@ -83,7 +83,7 @@ window.WIND_LIVE = {
    "ytd": 91.25,
    "mcap": 55802249216,
    "pre": null,
-   "post": -1.2
+   "post": -1.29
   },
   "AMD.O": {
    "name": "超威半导体(AMD)",
@@ -96,7 +96,7 @@ window.WIND_LIVE = {
    "ytd": 87.48,
    "mcap": 693406269440,
    "pre": null,
-   "post": -0.09
+   "post": -0.47
   },
   "TSM.N": {
    "name": "台积电(TAIWAN SEMICONDUCTOR MANUFACTURING)",
@@ -109,7 +109,7 @@ window.WIND_LIVE = {
    "ytd": 5.64,
    "mcap": 1751160848384,
    "pre": null,
-   "post": 0.14
+   "post": 0
   },
   "TER.O": {
    "name": "泰瑞达(TERADYNE)",
@@ -148,7 +148,7 @@ window.WIND_LIVE = {
    "ytd": 91.82,
    "mcap": 134755491840,
    "pre": null,
-   "post": -2.93
+   "post": -2.64
   },
   "RBRK.N": {
    "name": "RUBRIK",
@@ -200,7 +200,7 @@ window.WIND_LIVE = {
    "ytd": -16.05,
    "mcap": 1835141300224,
    "pre": null,
-   "post": -0.67
+   "post": -0.84
   },
   "2105.HK": {
    "name": "来凯医药(LAEKNA)",
@@ -252,7 +252,7 @@ window.WIND_LIVE = {
    "ytd": 36.64,
    "mcap": 1268307584,
    "pre": null,
-   "post": 1.49
+   "post": 0.22
   },
   "LLY.N": {
    "name": "礼来(ELI LILLY)",
@@ -265,7 +265,7 @@ window.WIND_LIVE = {
    "ytd": 31.82,
    "mcap": 1268509966336,
    "pre": null,
-   "post": -0.01
+   "post": -0.06
   },
   "688825.SH": {
    "name": "长鑫科技(CXMT)",
@@ -343,7 +343,7 @@ window.WIND_LIVE = {
    "ytd": -39.78,
    "mcap": 62476083200,
    "pre": null,
-   "post": -0.66
+   "post": -0.7
   },
   "SOFI.O": {
    "name": "SOFI TECHNOLOGIES",
@@ -356,7 +356,7 @@ window.WIND_LIVE = {
    "ytd": -52.37,
    "mcap": 16975752192,
    "pre": null,
-   "post": -0.31
+   "post": -0.23
   },
   "ABCL.O": {
    "name": "ABCELLERA BIOLOGICS",
@@ -369,7 +369,7 @@ window.WIND_LIVE = {
    "ytd": 229.15,
    "mcap": 3687515904,
    "pre": null,
-   "post": -0.4
+   "post": 0.05
   },
   "TWST.O": {
    "name": "TWIST BIOSCIENCE",
@@ -395,7 +395,7 @@ window.WIND_LIVE = {
    "ytd": 731.76,
    "mcap": 103858102272,
    "pre": null,
-   "post": -1.04
+   "post": -1.24
   },
   "LITE.O": {
    "name": "LUMENTUM",
@@ -408,7 +408,7 @@ window.WIND_LIVE = {
    "ytd": 44.32,
    "mcap": 50531442688,
    "pre": null,
-   "post": -0.95
+   "post": -0.81
   },
   "AEHR.O": {
    "name": "AEHR TEST SYSTEMS",
@@ -421,7 +421,7 @@ window.WIND_LIVE = {
    "ytd": 95.35,
    "mcap": 1419686528,
    "pre": null,
-   "post": -2.28
+   "post": -0.12
   },
   "FROG.O": {
    "name": "JFROG",
@@ -628,21 +628,21 @@ window.WIND_LIVE = {
   "N225.GI": {
    "name": "日经225",
    "date": "20261208",
-   "level": 59146.84,
+   "level": 59550.21,
    "prev": 59623.36,
-   "chg": -0.8,
-   "d5": -2,
-   "d20": 2.98,
+   "chg": -0.12,
+   "d5": -1.33,
+   "d20": 3.68,
    "amount": null
   },
   "KS11.GI": {
    "name": "韩国综合指数",
    "date": "20261208",
-   "level": 5244.51,
+   "level": 5294.46,
    "prev": 5223.94,
-   "chg": 0.39,
-   "d5": -0.76,
-   "d20": 4.5,
+   "chg": 1.35,
+   "d5": 0.19,
+   "d20": 5.49,
    "amount": null
   },
   "GDAXI.GI": {
@@ -834,7 +834,7 @@ window.WIND_LIVE = {
    "unit": "1973年3月=100",
    "date": "20261208",
    "value": 104.744,
-   "d1": 0.1,
+   "d1": -0.15,
    "d5": 0.02,
    "d20": 2.39,
    "dbp1": null,
