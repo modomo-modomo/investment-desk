@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-09",
+  "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+  "kind": "presser",
+  "title": "Chairman Warsh's Press Conference (2026-12-09)",
+  "cnTitle": "12 月议息会议记者会",
+  "speaker": "沃什",
+  "en": "Kevin Warsh",
+  "role": "主席",
+  "venue": "",
+  "decision": null,
+  "topics": [
+   "市场",
+   "通胀",
+   "就业",
+   "利率"
+  ],
+  "snip": "但我们确实监控美元的外汇价值及其对产出、<b>就业</b>和通货膨胀的影响；尽管对某些公司和某些部门来说，紧缩政策非常严重，但我很难将总体金融状况描述为紧张",
+  "snipEn": "But we do monitor the foreign - exchange value of the dollar and its implications for output, for employment, and for inflation. ／ And while the tightening has been substantial for some firms and some sectors, I would be hard - pressed to characterize overall financial conditions as tight.",
+  "tone": "偏鹰",
+  "read": "偏鹰：明确通胀仍高于目标，政策需要保持限制性；强调 AI/生产率是供给端变量，属结构性而非周期信号。",
+  "impact": "短端利率与美元有上行压力，2Y 最敏感；成长股与长久期资产估值受压制，AI 基建 / Neocloud 的融资成本抬升",
+  "isNew": true
+ },
+ {
   "date": "2026-11-16",
   "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
   "title": "Opening Remarks",
@@ -86,35 +110,6 @@
   "snipEn": "Innovation is the conference theme, and I believe that the public and the markets—in their collective wisdom—understand that innovations in the conduct of policy at the Fed will help deliver price stability alongside full employment. Next, I'll present some of the key principles that I believe should guide the conduct of monetary policy. I'm not alone in noticing that forward guidance in 2021, to cite one exampl…",
   "tone": "偏鹰",
   "read": "偏鹰：明确通胀仍高于目标，政策需要保持限制性；强调 AI/生产率是供给端变量，属结构性而非周期信号。",
-  "impact": "短端利率与美元有上行压力，2Y 最敏感；成长股与长久期资产估值受压制，AI 基建 / Neocloud 的融资成本抬升",
-  "isNew": false
- },
- {
-  "date": "2026-07-29",
-  "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260729.pdf",
-  "kind": "presser",
-  "title": "Chairman Warsh's Press Conference (2026-07-29)",
-  "cnTitle": "7 月议息会议记者会 · 维持不变 → 3.50–3.75%",
-  "speaker": "沃什",
-  "en": "Kevin Warsh",
-  "role": "主席",
-  "venue": "维持不变 → 3.50–3.75%",
-  "decision": {
-   "act": "维持不变",
-   "bp": 0,
-   "range": "3.50–3.75%",
-   "label": "维持不变 → 3.50–3.75%"
-  },
-  "topics": [
-   "市场",
-   "通胀",
-   "就业",
-   "利率"
-  ],
-  "snip": "我认为，金融市场上的一些人、一些家庭和企业有一种错误的印象，认为中央银行家喜欢我，我们设定了 2% 的<b>通胀</b>目标……；我倾向于认为，在接下来的几个月里，我们将完善这一观点并做出更好的判断，并且我们也将让市场价格试图帮助提供信息",
-  "snipEn": "I think there was a misimpression  by some in financial markets, by some households and businesses  that central bankers like me  we set a 2 percent inflation target… ／ I tend to think, in the coming months, we’re going to refine that view and have a better judgment, and we’re going to have market prices trying to help inform it, too.",
-  "tone": "偏鹰",
-  "read": "偏鹰：明确通胀仍高于目标，政策需要保持限制性；把关税纳入通胀评估，供给端冲击可能延长紧缩时间。",
   "impact": "短端利率与美元有上行压力，2Y 最敏感；成长股与长久期资产估值受压制，AI 基建 / Neocloud 的融资成本抬升",
   "isNew": false
  }

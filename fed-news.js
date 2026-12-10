@@ -1,6 +1,6 @@
 window.FED_DATA = {
  "meta": {
-  "syncedAt": "2026-12-09T14:25:22.238Z",
+  "syncedAt": "2026-12-10T00:35:18.085Z",
   "board": [
    {
     "zh": "沃什",
@@ -38,43 +38,48 @@ window.FED_DATA = {
     "title": "理事"
    }
   ],
-  "probsSrc": "自算：EFFR 3.89%（纽约联储 2026-12-08）+ 30 天联邦基金期货 ZQZ26.CBT 及后续月份（Yahoo 行情）。算法同 CME FedWatch；CME 官网已封禁脚本抓取，故不引用其数字",
+  "probsSrc": "自算：EFFR 3.89%（纽约联储 2026-12-08）+ 30 天联邦基金期货 ZQF27.CBT 及后续月份（Yahoo 行情）。算法同 CME FedWatch；CME 官网已封禁脚本抓取，故不引用其数字",
   "note": "讲话摘要与解读为规则生成（关键句抽取 + 鹰鸽计数），非人工判断；原话以联储官网为准。含议息会议记者会（只取主席发言）。"
  },
  "probs": {
-  "meeting": "2026 年 12 月 8-9 日",
-  "decision": "12-10 03:00（北京时间，决议公布）",
-  "nextDate": "2026-12-09",
+  "meeting": "2027 年 1 月 26-27 日",
+  "decision": "01-28 03:00（北京时间，决议公布）",
+  "nextDate": "2027-01-27",
   "probs": [
    {
     "label": "加息 25bp",
-    "p": 99.5,
+    "p": 24,
+    "color": "#d2373a"
+   },
+   {
+    "label": "加息 50bp",
+    "p": 76,
     "color": "#d2373a"
    }
   ],
-  "impliedAfter": 4.141,
-  "impliedMoveBp": 25.1,
+  "impliedAfter": 4.33,
+  "impliedMoveBp": 44,
   "effr": 3.89,
   "target": "3.75–4%",
   "effrDate": "2026-12-08",
-  "futPx": 4.069999999999993,
-  "futSym": "ZQZ26.CBT",
-  "futAt": "2026-12-09 22:14",
+  "futPx": 4.165000000000006,
+  "futSym": "ZQF27.CBT",
+  "futAt": "2026-12-10 08:24",
   "path": [
    {
-    "d": "2027-01-27",
-    "implied": 4.32
-   },
-   {
     "d": "2027-03-17",
-    "implied": 4.492
+    "implied": 4.511
    },
    {
     "d": "2027-04-28",
-    "implied": 4.575
+    "implied": 4.605
+   },
+   {
+    "d": "2027-06-09",
+    "implied": 4.707
    }
   ],
-  "src": "自算：EFFR 3.89%（纽约联储 2026-12-08）+ 30 天联邦基金期货 ZQZ26.CBT 及后续月份（Yahoo 行情）。算法同 CME FedWatch；CME 官网已封禁脚本抓取，故不引用其数字"
+  "src": "自算：EFFR 3.89%（纽约联储 2026-12-08）+ 30 天联邦基金期货 ZQF27.CBT 及后续月份（Yahoo 行情）。算法同 CME FedWatch；CME 官网已封禁脚本抓取，故不引用其数字"
  },
  "predict": {
   "tone": "继续收紧",
@@ -89,9 +94,33 @@ window.FED_DATA = {
    "利率": 3
   },
   "agree": true,
-  "text": "最近一次记者会（2026-10-28）已维持不变 → 3.75–4.00%，近 200 天主席表态 偏鹰 4 / 中性 1 / 偏鸽 0 → 方向指向<b>继续收紧</b>；期货自算 2026 年 12 月 8-9 日最可能为<b>加息 25bp 99.5%</b>，<b>与表态同向</b>（口径一致，可作为基准情形）。"
+  "text": "最近一次记者会（2026-10-28）已维持不变 → 3.75–4.00%，近 200 天主席表态 偏鹰 4 / 中性 1 / 偏鸽 0 → 方向指向<b>继续收紧</b>；期货自算 2027 年 1 月 26-27 日最可能为<b>加息 25bp 24%</b>，<b>与表态同向</b>（口径一致，可作为基准情形）。"
  },
  "speeches": [
+  {
+   "date": "2026-12-09",
+   "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+   "kind": "presser",
+   "title": "Chairman Warsh's Press Conference (2026-12-09)",
+   "cnTitle": "12 月议息会议记者会",
+   "speaker": "沃什",
+   "en": "Kevin Warsh",
+   "role": "主席",
+   "venue": "",
+   "decision": null,
+   "topics": [
+    "市场",
+    "通胀",
+    "就业",
+    "利率"
+   ],
+   "snip": "但我们确实监控美元的外汇价值及其对产出、<b>就业</b>和通货膨胀的影响；尽管对某些公司和某些部门来说，紧缩政策非常严重，但我很难将总体金融状况描述为紧张",
+   "snipEn": "But we do monitor the foreign - exchange value of the dollar and its implications for output, for employment, and for inflation. ／ And while the tightening has been substantial for some firms and some sectors, I would be hard - pressed to characterize overall financial conditions as tight.",
+   "tone": "偏鹰",
+   "read": "偏鹰：明确通胀仍高于目标，政策需要保持限制性；强调 AI/生产率是供给端变量，属结构性而非周期信号。",
+   "impact": "短端利率与美元有上行压力，2Y 最敏感；成长股与长久期资产估值受压制，AI 基建 / Neocloud 的融资成本抬升",
+   "isNew": true
+  },
   {
    "date": "2026-11-16",
    "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
@@ -179,35 +208,6 @@ window.FED_DATA = {
    "snipEn": "Innovation is the conference theme, and I believe that the public and the markets—in their collective wisdom—understand that innovations in the conduct of policy at the Fed will help deliver price stability alongside full employment. Next, I'll present some of the key principles that I believe should guide the conduct of monetary policy. I'm not alone in noticing that forward guidance in 2021, to cite one exampl…",
    "tone": "偏鹰",
    "read": "偏鹰：明确通胀仍高于目标，政策需要保持限制性；强调 AI/生产率是供给端变量，属结构性而非周期信号。",
-   "impact": "短端利率与美元有上行压力，2Y 最敏感；成长股与长久期资产估值受压制，AI 基建 / Neocloud 的融资成本抬升",
-   "isNew": false
-  },
-  {
-   "date": "2026-07-29",
-   "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260729.pdf",
-   "kind": "presser",
-   "title": "Chairman Warsh's Press Conference (2026-07-29)",
-   "cnTitle": "7 月议息会议记者会 · 维持不变 → 3.50–3.75%",
-   "speaker": "沃什",
-   "en": "Kevin Warsh",
-   "role": "主席",
-   "venue": "维持不变 → 3.50–3.75%",
-   "decision": {
-    "act": "维持不变",
-    "bp": 0,
-    "range": "3.50–3.75%",
-    "label": "维持不变 → 3.50–3.75%"
-   },
-   "topics": [
-    "市场",
-    "通胀",
-    "就业",
-    "利率"
-   ],
-   "snip": "我认为，金融市场上的一些人、一些家庭和企业有一种错误的印象，认为中央银行家喜欢我，我们设定了 2% 的<b>通胀</b>目标……；我倾向于认为，在接下来的几个月里，我们将完善这一观点并做出更好的判断，并且我们也将让市场价格试图帮助提供信息",
-   "snipEn": "I think there was a misimpression  by some in financial markets, by some households and businesses  that central bankers like me  we set a 2 percent inflation target… ／ I tend to think, in the coming months, we’re going to refine that view and have a better judgment, and we’re going to have market prices trying to help inform it, too.",
-   "tone": "偏鹰",
-   "read": "偏鹰：明确通胀仍高于目标，政策需要保持限制性；把关税纳入通胀评估，供给端冲击可能延长紧缩时间。",
    "impact": "短端利率与美元有上行压力，2Y 最敏感；成长股与长久期资产估值受压制，AI 基建 / Neocloud 的融资成本抬升",
    "isNew": false
   }
