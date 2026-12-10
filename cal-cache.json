@@ -798,5 +798,27 @@
  "2026-12-08|time-after-hours": {
   "at": "2026-12-09T14:21:24.088Z",
   "symbols": []
+ },
+ "2026-12-10|time-pre-market": {
+  "at": "2026-12-10T14:27:55.662Z",
+  "symbols": [
+   "CIEN",
+   "BIRK",
+   "UEC",
+   "IMPP",
+   "LOVE",
+   "LEE",
+   "HOFT",
+   "DLTH",
+   "VRA",
+   "RENT",
+   "COE",
+   "LITB",
+   "LIVE"
+  ]
+ },
+ "2026-12-09|time-after-hours": {
+  "at": "2026-12-10T14:27:56.693Z",
+  "symbols": []
  }
 }
