@@ -1,6 +1,6 @@
 window.YF_DATA = {
  "meta": {
-  "syncedAt": "2026-12-10T00:34:20.182Z",
+  "syncedAt": "2026-12-10T00:53:00.371Z",
   "source": "Yahoo Finance / Nasdaq",
   "preDate": "2026-12-09",
   "postDate": "2026-12-08"
@@ -359,12 +359,12 @@ window.YF_DATA = {
     "price": 26.38,
     "prevClose": 20.57,
     "preChg": null,
-    "postChg": -0.22744503411674666,
+    "postChg": -0.34078847611827,
     "dayChg": 28.245,
     "prePx": null,
-    "postPx": 26.32,
+    "postPx": 26.29,
     "mv": 28.245,
-    "gap": 17.67,
+    "gap": null,
     "closeChg": 28.245,
     "marketState": "POST",
     "ind": "网络零售",
@@ -403,7 +403,7 @@ window.YF_DATA = {
     "prePx": null,
     "postPx": 13.54,
     "mv": -25.1807,
-    "gap": -21.11,
+    "gap": null,
     "closeChg": -25.1807,
     "marketState": "POST",
     "ind": "服装零售",
@@ -437,21 +437,21 @@ window.YF_DATA = {
     "price": 19.5,
     "prevClose": 25.3,
     "preChg": null,
-    "postChg": 0.9235897435897478,
+    "postChg": 1.025641025641022,
     "dayChg": -22.924898,
     "prePx": null,
-    "postPx": 19.68,
+    "postPx": 19.7,
     "mv": -22.924898,
-    "gap": -21.82,
+    "gap": null,
     "closeChg": -22.924898,
     "marketState": "POST",
     "ind": "半导体设备",
     "zh": "Photronics, Inc. 及其子公司在美国、台湾、中国、韩国、欧洲和国际上从事光掩模产品的制造和销售并提供服务。它提供用于制造集成电路和平板显示器（FPD）的光掩模"
    }
   ],
-  "preTotal": 6,
+  "preTotal": 5,
   "preHit": 3,
-  "preCached": true,
+  "preCached": false,
   "post": [],
   "postTotal": 0,
   "postHit": 0,
@@ -3214,8 +3214,8 @@ window.YF_DATA = {
     "d20": 11.8,
     "ytd": 27.15,
     "hi52": 37.56,
-    "hiDay": 38.04,
-    "mcap": 136153260032
+    "hiDay": 38.03,
+    "mcap": 136141438976
    },
    {
     "d": "2026-12-08",
@@ -3342,7 +3342,7 @@ window.YF_DATA = {
     "d20": 18.7,
     "ytd": null,
     "hi52": 291.98,
-    "hiDay": 294.2,
+    "hiDay": 293.74,
     "mcap": 2799732736
    },
    {
@@ -3503,7 +3503,7 @@ window.YF_DATA = {
     "ytd": 11.68,
     "hi52": 15.71,
     "hiDay": 15.76,
-    "mcap": 13072294912
+    "mcap": 13071964160
    },
    {
     "d": "2026-12-08",
@@ -3566,7 +3566,7 @@ window.YF_DATA = {
     "d20": 6.31,
     "ytd": 26.34,
     "hi52": 105.79,
-    "hiDay": 105.84,
+    "hiDay": 105.83,
     "mcap": 6236491264
    },
    {
@@ -3646,7 +3646,7 @@ window.YF_DATA = {
     "d20": 4.42,
     "ytd": 23.72,
     "hi52": 48.07,
-    "hiDay": 48.11,
+    "hiDay": 48.1,
     "mcap": 13591406592
    },
    {
@@ -3678,7 +3678,7 @@ window.YF_DATA = {
     "d20": 16.39,
     "ytd": 53.23,
     "hi52": 31.82,
-    "hiDay": 32.55,
+    "hiDay": 32.54,
     "mcap": 3924714240
    },
    {
@@ -7390,8 +7390,7 @@ window.YF_DATA = {
     "ytd": 89.53,
     "hi52": 370.35,
     "hiDay": 389,
-    "type": "52w",
-    "track": "AI应用"
+    "type": "52w"
    },
    {
     "d": "2026-12-03",
@@ -7454,8 +7453,7 @@ window.YF_DATA = {
     "ytd": 168.5,
     "hi52": 235,
     "hiDay": 244.99,
-    "type": "52w",
-    "track": "AI应用"
+    "type": "52w"
    },
    {
     "d": "2026-12-03",
@@ -16739,9 +16737,9 @@ window.YF_DATA = {
    },
    {
     "d": "2026-12-08",
-    "n": 47,
+    "n": 45,
     "w": 32,
-    "a": 15,
+    "a": 13,
     "sec": {
      "k": "科技",
      "v": 14
@@ -16991,27 +16989,27 @@ window.YF_DATA = {
   "logTotal": 910,
   "weekly": {
    "byMkt": {
-    "US": 399
+    "US": 397
    },
    "bySec": {
     "医疗": 83,
     "金融": 38,
     "房地产": 21,
-    "可选消费": 109,
+    "可选消费": 108,
     "科技": 82,
     "必需消费": 15,
     "通信服务": 5,
     "工业": 20,
     "能源": 9,
     "公用事业": 9,
-    "Miscellaneous": 3,
     "网安": 3,
+    "Miscellaneous": 2,
     "原材料": 1,
     "网络/网安": 1
    },
    "byTrack": {
     "生物医药": 82,
-    "其它": 294,
+    "其它": 292,
     "AI应用": 8,
     "网安": 13,
     "金融科技": 1,
@@ -17019,36 +17017,36 @@ window.YF_DATA = {
    },
    "byType": {
     "52w": 226,
-    "ath": 173
+    "ath": 171
    },
-   "total": 399,
+   "total": 397,
    "days": 6,
    "window": 7
   },
   "monthly": {
    "byMkt": {
-    "US": 910
+    "US": 908
    },
    "bySec": {
     "医疗": 215,
     "金融": 119,
     "房地产": 36,
-    "可选消费": 264,
+    "可选消费": 263,
     "科技": 145,
     "必需消费": 29,
     "通信服务": 8,
     "工业": 38,
     "能源": 14,
     "公用事业": 22,
-    "Miscellaneous": 13,
     "网安": 3,
+    "Miscellaneous": 12,
     "原材料": 1,
     "网络/网安": 1,
     "平台": 2
    },
    "byTrack": {
     "生物医药": 209,
-    "其它": 675,
+    "其它": 673,
     "AI应用": 8,
     "网安": 14,
     "金融科技": 1,
@@ -17057,9 +17055,9 @@ window.YF_DATA = {
    },
    "byType": {
     "52w": 531,
-    "ath": 379
+    "ath": 377
    },
-   "total": 910,
+   "total": 908,
    "days": 19,
    "window": 30
   },
@@ -22467,7 +22465,7 @@ window.YF_DATA = {
   ]
  },
  "earnBeat": {
-  "updatedAt": "2026-12-10T00:34:20.182Z",
+  "updatedAt": "2026-12-10T00:53:00.371Z",
   "quarters": [
    {
     "q": "2026Q4",
@@ -22494,7 +22492,7 @@ window.YF_DATA = {
       "desc": "Chewy, Inc. 及其子公司在美国从事电子商务业务。它提供宠物食品和零食、宠物用品和宠物药物以及其他宠物保健产品以及宠物服务。该公司通过其零售网站和移动应用程序为客户提供服务",
       "guide": null,
       "q": "2026Q4",
-      "addedAt": "2026-12-10T00:34:20.178Z",
+      "addedAt": "2026-12-10T00:53:00.357Z",
       "zhDone": true,
       "isNew": true
      },

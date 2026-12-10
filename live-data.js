@@ -1,6 +1,6 @@
 window.WIND_LIVE = {
  "meta": {
-  "syncedAt": "2026-12-10T00:31:47.457Z",
+  "syncedAt": "2026-12-10T00:46:50.155Z",
   "source": "Yahoo Finance",
   "stockDate": "20261209",
   "indexDate": "20261209",
@@ -18,7 +18,7 @@ window.WIND_LIVE = {
    "ytd": -20.33,
    "mcap": 1379591520256,
    "pre": null,
-   "post": 1.23
+   "post": 1.07
   },
   "META.O": {
    "name": "脸书(META PLATFORMS)",
@@ -31,7 +31,7 @@ window.WIND_LIVE = {
    "ytd": 0.12,
    "mcap": 1664547553280,
    "pre": null,
-   "post": 0.2
+   "post": 0.19
   },
   "IREN.O": {
    "name": "IREN",
@@ -44,7 +44,7 @@ window.WIND_LIVE = {
    "ytd": -66.53,
    "mcap": 6064067072,
    "pre": null,
-   "post": 1.17
+   "post": 1.05
   },
   "NBIS.O": {
    "name": "NEBIUS",
@@ -57,7 +57,7 @@ window.WIND_LIVE = {
    "ytd": 11.3,
    "mcap": 29322459136,
    "pre": null,
-   "post": 1.99
+   "post": 1.64
   },
   "CRWV.O": {
    "name": "COREWEAVE",
@@ -70,7 +70,7 @@ window.WIND_LIVE = {
    "ytd": -40.82,
    "mcap": 26104539136,
    "pre": null,
-   "post": 2.09
+   "post": 1.9
   },
   "BE.N": {
    "name": "BLOOM ENERGY",
@@ -83,7 +83,7 @@ window.WIND_LIVE = {
    "ytd": 96.16,
    "mcap": 57236180992,
    "pre": null,
-   "post": 2.18
+   "post": 2.07
   },
   "AMD.O": {
    "name": "超威半导体(AMD)",
@@ -96,7 +96,7 @@ window.WIND_LIVE = {
    "ytd": 95.93,
    "mcap": 724670480384,
    "pre": null,
-   "post": 1.08
+   "post": 0.95
   },
   "TSM.N": {
    "name": "台积电(TAIWAN SEMICONDUCTOR MANUFACTURING)",
@@ -109,7 +109,7 @@ window.WIND_LIVE = {
    "ytd": 6.83,
    "mcap": 1770817454080,
    "pre": null,
-   "post": 1.35
+   "post": 0.61
   },
   "TER.O": {
    "name": "泰瑞达(TERADYNE)",
@@ -122,7 +122,7 @@ window.WIND_LIVE = {
    "ytd": 10.17,
    "mcap": 35699486720,
    "pre": null,
-   "post": 2.44
+   "post": 1.89
   },
   "ONTO.N": {
    "name": "ONTO INNOVATION",
@@ -135,7 +135,7 @@ window.WIND_LIVE = {
    "ytd": 8.76,
    "mcap": 8854812672,
    "pre": null,
-   "post": 3.6
+   "post": 2.03
   },
   "NET.N": {
    "name": "CLOUDFLARE",
@@ -148,7 +148,7 @@ window.WIND_LIVE = {
    "ytd": 78.35,
    "mcap": 125293936640,
    "pre": null,
-   "post": 0.97
+   "post": 0.47
   },
   "RBRK.N": {
    "name": "RUBRIK",
@@ -161,7 +161,7 @@ window.WIND_LIVE = {
    "ytd": 45.18,
    "mcap": 22919168000,
    "pre": null,
-   "post": 1.84
+   "post": 1.31
   },
   "OKTA.O": {
    "name": "OKTA",
@@ -265,7 +265,7 @@ window.WIND_LIVE = {
    "ytd": 30.3,
    "mcap": 1253892816896,
    "pre": null,
-   "post": -0.01
+   "post": -0.04
   },
   "688825.SH": {
    "name": "长鑫科技(CXMT)",
@@ -343,7 +343,7 @@ window.WIND_LIVE = {
    "ytd": -35.47,
    "mcap": 66951524352,
    "pre": null,
-   "post": 1.01
+   "post": 0.23
   },
   "SOFI.O": {
    "name": "SOFI TECHNOLOGIES",
@@ -382,7 +382,7 @@ window.WIND_LIVE = {
    "ytd": 241.19,
    "mcap": 7534427136,
    "pre": null,
-   "post": 0.15
+   "post": -2.38
   },
   "MRNA.O": {
    "name": "MODERNA",
@@ -395,7 +395,7 @@ window.WIND_LIVE = {
    "ytd": 711.28,
    "mcap": 101300903936,
    "pre": null,
-   "post": -0.52
+   "post": -0.1
   },
   "LITE.O": {
    "name": "LUMENTUM",
@@ -408,7 +408,7 @@ window.WIND_LIVE = {
    "ytd": 50.89,
    "mcap": 52834844672,
    "pre": null,
-   "post": 2.08
+   "post": 1.61
   },
   "AEHR.O": {
    "name": "AEHR TEST SYSTEMS",
@@ -628,21 +628,21 @@ window.WIND_LIVE = {
   "N225.GI": {
    "name": "日经225",
    "date": "20261209",
-   "level": 60327.54,
+   "level": 60234.21,
    "prev": 60012.33,
-   "chg": 0.53,
-   "d5": -0.5,
-   "d20": 2.64,
+   "chg": 0.37,
+   "d5": -0.66,
+   "d20": 2.48,
    "amount": null
   },
   "KS11.GI": {
    "name": "韩国综合指数",
    "date": "20261209",
-   "level": 5439.62,
+   "level": 5380.81,
    "prev": 5328.41,
-   "chg": 2.09,
-   "d5": 1.7,
-   "d20": 3.83,
+   "chg": 0.98,
+   "d5": 0.6,
+   "d20": 2.7,
    "amount": null
   },
   "GDAXI.GI": {
