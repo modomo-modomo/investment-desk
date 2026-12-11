@@ -1,6 +1,6 @@
 window.YF_DATA = {
  "meta": {
-  "syncedAt": "2026-12-11T00:34:09.842Z",
+  "syncedAt": "2026-12-11T01:03:25.032Z",
   "source": "Yahoo Finance / Nasdaq",
   "preDate": "2026-12-10",
   "postDate": "2026-12-09"

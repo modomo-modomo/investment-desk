@@ -1,6 +1,6 @@
 window.WIND_LIVE = {
  "meta": {
-  "syncedAt": "2026-12-11T00:32:11.959Z",
+  "syncedAt": "2026-12-11T00:56:17.224Z",
   "source": "Yahoo Finance",
   "stockDate": "20261210",
   "indexDate": "20261210",
