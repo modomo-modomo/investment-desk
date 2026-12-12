@@ -1,6 +1,6 @@
 window.WIND_LIVE = {
  "meta": {
-  "syncedAt": "2026-12-12T00:25:42.203Z",
+  "syncedAt": "2026-12-12T07:04:56.835Z",
   "source": "Yahoo Finance",
   "stockDate": "20261211",
   "indexDate": "20261211",
@@ -18,7 +18,7 @@ window.WIND_LIVE = {
    "ytd": -20.29,
    "mcap": 1380184621056,
    "pre": null,
-   "post": 0.39
+   "post": 0.68
   },
   "META.O": {
    "name": "脸书(META PLATFORMS)",
@@ -31,7 +31,7 @@ window.WIND_LIVE = {
    "ytd": 5.68,
    "mcap": 1757006921728,
    "pre": null,
-   "post": 0.13
+   "post": 0.31
   },
   "IREN.O": {
    "name": "IREN",
@@ -44,7 +44,7 @@ window.WIND_LIVE = {
    "ytd": -71.76,
    "mcap": 5117750272,
    "pre": null,
-   "post": 1.24
+   "post": 1.66
   },
   "NBIS.O": {
    "name": "NEBIUS",
@@ -57,7 +57,7 @@ window.WIND_LIVE = {
    "ytd": -6.29,
    "mcap": 24688744448,
    "pre": null,
-   "post": 0.78
+   "post": 1.01
   },
   "CRWV.O": {
    "name": "COREWEAVE",
@@ -70,7 +70,7 @@ window.WIND_LIVE = {
    "ytd": -48.63,
    "mcap": 22947373056,
    "pre": null,
-   "post": 0.96
+   "post": 1.3
   },
   "BE.N": {
    "name": "BLOOM ENERGY",
@@ -83,7 +83,7 @@ window.WIND_LIVE = {
    "ytd": 78.28,
    "mcap": 52017840128,
    "pre": null,
-   "post": 0.18
+   "post": 0.57
   },
   "AMD.O": {
    "name": "超威半导体(AMD)",
@@ -96,7 +96,7 @@ window.WIND_LIVE = {
    "ytd": 88.07,
    "mcap": 695590977536,
    "pre": null,
-   "post": -0.07
+   "post": 0.34
   },
   "TSM.N": {
    "name": "台积电(TAIWAN SEMICONDUCTOR MANUFACTURING)",
@@ -109,7 +109,7 @@ window.WIND_LIVE = {
    "ytd": 3.55,
    "mcap": 1716567015424,
    "pre": null,
-   "post": 0.08
+   "post": 0.3
   },
   "TER.O": {
    "name": "泰瑞达(TERADYNE)",
@@ -148,7 +148,7 @@ window.WIND_LIVE = {
    "ytd": 57.86,
    "mcap": 110897315840,
    "pre": null,
-   "post": 0.69
+   "post": 0.76
   },
   "RBRK.N": {
    "name": "RUBRIK",
@@ -161,7 +161,7 @@ window.WIND_LIVE = {
    "ytd": 38.13,
    "mcap": 21806364672,
    "pre": null,
-   "post": 0.06
+   "post": 0
   },
   "OKTA.O": {
    "name": "OKTA",
@@ -174,7 +174,7 @@ window.WIND_LIVE = {
    "ytd": 133.74,
    "mcap": 34205605888,
    "pre": null,
-   "post": 0
+   "post": 0.08
   },
   "CHKP.O": {
    "name": "CHECK POINT SOFTWARE TECHNOLOGIES",
@@ -200,7 +200,7 @@ window.WIND_LIVE = {
    "ytd": -10.06,
    "mcap": 1965994803200,
    "pre": null,
-   "post": -0.58
+   "post": -0.14
   },
   "2105.HK": {
    "name": "来凯医药(LAEKNA)",
@@ -265,7 +265,7 @@ window.WIND_LIVE = {
    "ytd": 27.26,
    "mcap": 1224649736192,
    "pre": null,
-   "post": 0.01
+   "post": 0.02
   },
   "688825.SH": {
    "name": "长鑫科技(CXMT)",
@@ -343,7 +343,7 @@ window.WIND_LIVE = {
    "ytd": -41.73,
    "mcap": 60449976320,
    "pre": null,
-   "post": 0.74
+   "post": 1
   },
   "SOFI.O": {
    "name": "SOFI TECHNOLOGIES",
@@ -356,7 +356,7 @@ window.WIND_LIVE = {
    "ytd": -53.61,
    "mcap": 16534486016,
    "pre": null,
-   "post": 0.31
+   "post": 0.55
   },
   "ABCL.O": {
    "name": "ABCELLERA BIOLOGICS",
@@ -369,7 +369,7 @@ window.WIND_LIVE = {
    "ytd": 206.71,
    "mcap": 3436020224,
    "pre": null,
-   "post": 1.4
+   "post": 0.95
   },
   "TWST.O": {
    "name": "TWIST BIOSCIENCE",
@@ -382,7 +382,7 @@ window.WIND_LIVE = {
    "ytd": 203.92,
    "mcap": 6711510016,
    "pre": null,
-   "post": -0.04
+   "post": 1.56
   },
   "MRNA.O": {
    "name": "MODERNA",
@@ -395,7 +395,7 @@ window.WIND_LIVE = {
    "ytd": 661.86,
    "mcap": 95130435584,
    "pre": null,
-   "post": -0.17
+   "post": 0.32
   },
   "LITE.O": {
    "name": "LUMENTUM",
@@ -408,7 +408,7 @@ window.WIND_LIVE = {
    "ytd": 48.86,
    "mcap": 52123877376,
    "pre": null,
-   "post": 0.21
+   "post": 0.39
   },
   "AEHR.O": {
    "name": "AEHR TEST SYSTEMS",
@@ -421,7 +421,7 @@ window.WIND_LIVE = {
    "ytd": 102.08,
    "mcap": 1468550784,
    "pre": null,
-   "post": 0.4
+   "post": 0.49
   },
   "FROG.O": {
    "name": "JFROG",
@@ -631,8 +631,8 @@ window.WIND_LIVE = {
    "level": 57564.61,
    "prev": 59814.04,
    "chg": -3.76,
-   "d5": -6.57,
-   "d20": -4.79,
+   "d5": -3.97,
+   "d20": -6.01,
    "amount": null
   },
   "KS11.GI": {
@@ -641,8 +641,8 @@ window.WIND_LIVE = {
    "level": 5064.32,
    "prev": 5351.09,
    "chg": -5.36,
-   "d5": -8.23,
-   "d20": -5.79,
+   "d5": -3.38,
+   "d20": -5.21,
    "amount": null
   },
   "GDAXI.GI": {
@@ -651,8 +651,8 @@ window.WIND_LIVE = {
    "level": 25315.6,
    "prev": 25605.05,
    "chg": -1.13,
-   "d5": -1.93,
-   "d20": -5.05,
+   "d5": -2.32,
+   "d20": -5.44,
    "amount": null
   },
   "FTSE.GI": {
@@ -661,8 +661,8 @@ window.WIND_LIVE = {
    "level": 10790.92,
    "prev": 10877.3,
    "chg": -0.79,
-   "d5": -1.24,
-   "d20": -0.41,
+   "d5": -1.69,
+   "d20": -0.66,
    "amount": null
   },
   "SX5E.DF": {
@@ -671,8 +671,148 @@ window.WIND_LIVE = {
    "level": 6075.43,
    "prev": 6120.96,
    "chg": -0.74,
-   "d5": -2.34,
-   "d20": -4.97,
+   "d5": -2.03,
+   "d20": -5.06,
+   "amount": null
+  },
+  "HSI.HI": {
+   "name": "恒生指数",
+   "date": "20261211",
+   "level": 22227.41,
+   "prev": 22424.43,
+   "chg": -0.88,
+   "d5": -0.2,
+   "d20": -7.42,
+   "amount": null
+  },
+  "HSTECH.HI": {
+   "name": "恒生科技指数",
+   "date": "20261211",
+   "level": 3560.25,
+   "prev": 3549.1,
+   "chg": 0.31,
+   "d5": 2.63,
+   "d20": -9.45,
+   "amount": null
+  },
+  "HSHCI.HI": {
+   "name": "恒生医疗保健",
+   "date": "20261211",
+   "level": 3522.55,
+   "prev": 3549.18,
+   "chg": -0.75,
+   "d5": 1.04,
+   "d20": -3.88,
+   "amount": null
+  },
+  "HSHKI.HI": {
+   "name": "恒生港股通",
+   "date": "20261211",
+   "level": 3213.07,
+   "prev": 3244.06,
+   "chg": -0.96,
+   "d5": 0.04,
+   "d20": -7.81,
+   "amount": null
+  },
+  "HSSCHKY.HI": {
+   "name": "恒生港股通高股息率",
+   "date": "20261211",
+   "level": 2627.45,
+   "prev": 2639.21,
+   "chg": -0.45,
+   "d5": 0.07,
+   "d20": -4.09,
+   "amount": null
+  },
+  "000001.SH": {
+   "name": "上证指数",
+   "date": "20261211",
+   "level": 3629.1,
+   "prev": 3652.71,
+   "chg": -0.65,
+   "d5": 0.29,
+   "d20": -0.73,
+   "amount": null
+  },
+  "000688.SH": {
+   "name": "科创50",
+   "date": "20261211",
+   "level": 1347.97,
+   "prev": 1387.14,
+   "chg": -2.82,
+   "d5": -0.96,
+   "d20": 2.91,
+   "amount": null
+  },
+  "000698.SH": {
+   "name": "科创100",
+   "date": "20261211",
+   "level": 1387.77,
+   "prev": 1417.02,
+   "chg": -2.06,
+   "d5": -1.21,
+   "d20": -5.65,
+   "amount": null
+  },
+  "399006.SZ": {
+   "name": "创业板指",
+   "date": "20261211",
+   "level": 2316.96,
+   "prev": 2339.31,
+   "chg": -0.96,
+   "d5": -1.58,
+   "d20": -7.67,
+   "amount": null
+  },
+  "000300.SH": {
+   "name": "沪深300",
+   "date": "20261211",
+   "level": 3989.75,
+   "prev": 4016.95,
+   "chg": -0.68,
+   "d5": -0.4,
+   "d20": -1.34,
+   "amount": null
+  },
+  "000905.SH": {
+   "name": "中证500",
+   "date": "20261211",
+   "level": 6486.88,
+   "prev": 6561.45,
+   "chg": -1.14,
+   "d5": 1.12,
+   "d20": -1.78,
+   "amount": null
+  },
+  "000852.SH": {
+   "name": "中证1000",
+   "date": "20261211",
+   "level": 6135.91,
+   "prev": 6188.1,
+   "chg": -0.84,
+   "d5": 1.09,
+   "d20": -6.15,
+   "amount": null
+  },
+  "932000.SH": {
+   "name": "中证2000",
+   "date": "20261211",
+   "level": 2597.74,
+   "prev": 2596.35,
+   "chg": 0.05,
+   "d5": 2.52,
+   "d20": -7.26,
+   "amount": null
+  },
+  "BSE50.BJ": {
+   "name": "北证50",
+   "date": "20261211",
+   "level": 810.76,
+   "prev": 823.76,
+   "chg": -1.58,
+   "d5": -2.21,
+   "d20": -10.72,
    "amount": null
   }
  },
@@ -693,10 +833,10 @@ window.WIND_LIVE = {
    "name": "美元指数",
    "unit": "1973年3月=100",
    "date": "20261211",
-   "value": 105.67,
-   "d1": 0.17,
-   "d5": 0.73,
-   "d20": 2.68,
+   "value": 105.493,
+   "d1": -0.17,
+   "d5": 0.57,
+   "d20": 2.51,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -705,10 +845,10 @@ window.WIND_LIVE = {
    "name": "COMEX黄金(近月)",
    "unit": "美元/金衡盎司",
    "date": "20261211",
-   "value": 3745.8,
-   "d1": -0.2,
-   "d5": -0.99,
-   "d20": -6.37,
+   "value": 3743.7,
+   "d1": -0.06,
+   "d5": -1.05,
+   "d20": -6.42,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -717,10 +857,10 @@ window.WIND_LIVE = {
    "name": "COMEX白银(近月)",
    "unit": "美元/金衡盎司",
    "date": "20261211",
-   "value": 44.323,
-   "d1": 1,
-   "d5": -2.98,
-   "d20": -14.57,
+   "value": 43.682,
+   "d1": 0.9,
+   "d5": -4.38,
+   "d20": -15.8,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -729,10 +869,10 @@ window.WIND_LIVE = {
    "name": "COMEX铜(近月，折美元/吨)",
    "unit": "美元/吨",
    "date": "20261211",
-   "value": 12240.06,
-   "d1": 1.16,
-   "d5": -0.47,
-   "d20": -11.51,
+   "value": 12046.06,
+   "d1": 1.39,
+   "d5": -2.04,
+   "d20": -12.92,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -741,10 +881,10 @@ window.WIND_LIVE = {
    "name": "WTI原油(近月)",
    "unit": "美元/桶",
    "date": "20261211",
-   "value": 81.91,
-   "d1": 6.45,
-   "d5": -1.49,
-   "d20": -5.34,
+   "value": 77.2,
+   "d1": -5.75,
+   "d5": -7.16,
+   "d20": -10.78,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -753,10 +893,10 @@ window.WIND_LIVE = {
    "name": "布伦特原油(近月)",
    "unit": "美元/桶",
    "date": "20261211",
-   "value": 88.17,
-   "d1": 6.56,
-   "d5": -3.78,
-   "d20": -4.95,
+   "value": 83.04,
+   "d1": -2.04,
+   "d5": -9.37,
+   "d20": -10.48,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
