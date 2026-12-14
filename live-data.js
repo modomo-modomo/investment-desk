@@ -1,10 +1,10 @@
 window.WIND_LIVE = {
  "meta": {
-  "syncedAt": "2026-12-12T07:04:56.835Z",
+  "syncedAt": "2026-12-14T00:39:38.621Z",
   "source": "Yahoo Finance",
   "stockDate": "20261211",
-  "indexDate": "20261211",
-  "crossDate": "20261211"
+  "indexDate": "20261213",
+  "crossDate": "20261213"
  },
  "stocks": {
   "TSLA.O": {
@@ -627,22 +627,22 @@ window.WIND_LIVE = {
   },
   "N225.GI": {
    "name": "日经225",
-   "date": "20261211",
-   "level": 57564.61,
-   "prev": 59814.04,
-   "chg": -3.76,
-   "d5": -3.97,
-   "d20": -6.01,
+   "date": "20261213",
+   "level": 58682.7,
+   "prev": 57564.61,
+   "chg": 1.94,
+   "d5": -1.58,
+   "d20": -3.51,
    "amount": null
   },
   "KS11.GI": {
    "name": "韩国综合指数",
-   "date": "20261211",
-   "level": 5064.32,
-   "prev": 5351.09,
-   "chg": -5.36,
-   "d5": -3.38,
-   "d20": -5.21,
+   "date": "20261213",
+   "level": 5157.8,
+   "prev": 5064.32,
+   "chg": 1.85,
+   "d5": -1.27,
+   "d20": -2.51,
    "amount": null
   },
   "GDAXI.GI": {
@@ -832,11 +832,11 @@ window.WIND_LIVE = {
   "DXY": {
    "name": "美元指数",
    "unit": "1973年3月=100",
-   "date": "20261211",
-   "value": 105.493,
-   "d1": -0.17,
-   "d5": 0.57,
-   "d20": 2.51,
+   "date": "20261213",
+   "value": 105.506,
+   "d1": -0.16,
+   "d5": 0.83,
+   "d20": 2.26,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -844,11 +844,11 @@ window.WIND_LIVE = {
   "GOLD": {
    "name": "COMEX黄金(近月)",
    "unit": "美元/金衡盎司",
-   "date": "20261211",
+   "date": "20261213",
    "value": 3743.7,
    "d1": -0.06,
-   "d5": -1.05,
-   "d20": -6.42,
+   "d5": -1.09,
+   "d20": -3.64,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -856,11 +856,11 @@ window.WIND_LIVE = {
   "SILVER": {
    "name": "COMEX白银(近月)",
    "unit": "美元/金衡盎司",
-   "date": "20261211",
+   "date": "20261213",
    "value": 43.682,
    "d1": 0.9,
-   "d5": -4.38,
-   "d20": -15.8,
+   "d5": -2.13,
+   "d20": -12.59,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -868,11 +868,11 @@ window.WIND_LIVE = {
   "COPPER": {
    "name": "COMEX铜(近月，折美元/吨)",
    "unit": "美元/吨",
-   "date": "20261211",
+   "date": "20261213",
    "value": 12046.06,
    "d1": 1.39,
-   "d5": -2.04,
-   "d20": -12.92,
+   "d5": -0.09,
+   "d20": -11.62,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -880,11 +880,11 @@ window.WIND_LIVE = {
   "WTI": {
    "name": "WTI原油(近月)",
    "unit": "美元/桶",
-   "date": "20261211",
+   "date": "20261213",
    "value": 77.2,
    "d1": -5.75,
-   "d5": -7.16,
-   "d20": -10.78,
+   "d5": -5.38,
+   "d20": -13,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -892,11 +892,11 @@ window.WIND_LIVE = {
   "BRENT": {
    "name": "布伦特原油(近月)",
    "unit": "美元/桶",
-   "date": "20261211",
+   "date": "20261213",
    "value": 83.04,
    "d1": -2.04,
-   "d5": -9.37,
-   "d20": -10.48,
+   "d5": -7.62,
+   "d20": -13.34,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
