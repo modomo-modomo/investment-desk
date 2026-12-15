@@ -1,6 +1,6 @@
 window.FED_DATA = {
  "meta": {
-  "syncedAt": "2026-12-14T14:34:09.865Z",
+  "syncedAt": "2026-12-15T16:57:52.318Z",
   "board": [
    {
     "zh": "沃什",
@@ -38,7 +38,7 @@ window.FED_DATA = {
     "title": "理事"
    }
   ],
-  "probsSrc": "自算：EFFR 4.14%（纽约联储 2026-12-11）+ 30 天联邦基金期货 ZQF27.CBT 及后续月份（Yahoo 行情）。算法同 CME FedWatch；CME 官网已封禁脚本抓取，故不引用其数字",
+  "probsSrc": "自算：EFFR 4.14%（纽约联储 2026-12-14）+ 30 天联邦基金期货 ZQF27.CBT 及后续月份（Yahoo 行情）。算法同 CME FedWatch；CME 官网已封禁脚本抓取，故不引用其数字",
   "note": "讲话摘要与解读为规则生成（关键句抽取 + 鹰鸽计数），非人工判断；原话以联储官网为准。含议息会议记者会（只取主席发言）。"
  },
  "probs": {
@@ -61,25 +61,25 @@ window.FED_DATA = {
   "impliedMoveBp": 21,
   "effr": 4.14,
   "target": "4–4.25%",
-  "effrDate": "2026-12-11",
-  "futPx": 4.159999999999997,
+  "effrDate": "2026-12-14",
+  "futPx": 4.165000000000006,
   "futSym": "ZQF27.CBT",
-  "futAt": "2026-12-14 22:20",
+  "futAt": "2026-12-16 00:45",
   "path": [
    {
     "d": "2027-03-17",
-    "implied": 4.507
+    "implied": 4.517
    },
    {
     "d": "2027-04-28",
-    "implied": 4.585
+    "implied": 4.595
    },
    {
     "d": "2027-06-09",
-    "implied": 4.664
+    "implied": 4.666
    }
   ],
-  "src": "自算：EFFR 4.14%（纽约联储 2026-12-11）+ 30 天联邦基金期货 ZQF27.CBT 及后续月份（Yahoo 行情）。算法同 CME FedWatch；CME 官网已封禁脚本抓取，故不引用其数字"
+  "src": "自算：EFFR 4.14%（纽约联储 2026-12-14）+ 30 天联邦基金期货 ZQF27.CBT 及后续月份（Yahoo 行情）。算法同 CME FedWatch；CME 官网已封禁脚本抓取，故不引用其数字"
  },
  "predict": {
   "tone": "继续收紧",
