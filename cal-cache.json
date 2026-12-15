@@ -840,5 +840,26 @@
  "2026-12-11|time-after-hours": {
   "at": "2026-12-14T14:30:38.710Z",
   "symbols": []
+ },
+ "2026-12-15|time-pre-market": {
+  "at": "2026-12-15T06:17:26.082Z",
+  "symbols": [
+   "EH",
+   "VNCE",
+   "OGI"
+  ]
+ },
+ "2026-12-14|time-after-hours": {
+  "at": "2026-12-15T06:17:29.157Z",
+  "symbols": [
+   "ORCL",
+   "ABVX",
+   "KMTS",
+   "PLAY",
+   "ELVA",
+   "CSBR",
+   "HYFT",
+   "ARKR"
+  ]
  }
 }
