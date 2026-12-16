@@ -1,6 +1,446 @@
 [
  {
   "date": "2026-12-16",
+  "session": "post",
+  "ts": "2026-12-16T21:21:01.077Z",
+  "state": "POST",
+  "rows": [
+   {
+    "sym": "MLKN",
+    "name": "MillerKnoll",
+    "sec": "可选消费",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 1143452593,
+    "mv": -17.28,
+    "px": 16.55,
+    "prePx": null,
+    "postPx": 13.69,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "TARA",
+    "name": "Protara Therapeutics",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "Protara Therapeutics, Inc. 是一家临床阶段的生物制药公司，致力于推进癌症和罕见疾病治疗的变革性疗法。该公司的主导项目是 TARA-002，这是一种研究性细胞疗法，目前正处于治疗非 M 细胞疗法的",
+    "track": "其它",
+    "mcap": 156388692,
+    "mv": -13.46,
+    "px": 2.6,
+    "prePx": null,
+    "postPx": 2.25,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ECX",
+    "name": "ECARX",
+    "sec": "科技",
+    "ind": "汽车配件",
+    "zh": "ECARX Holdings Inc.通过其子公司在中国和国际上提供汽车计算平台。该公司提供智能座舱、智能驾驶和融合平台，以及片上系统和Cloudpeak软件。它还提供信息娱乐主机、数字",
+    "track": "其它",
+    "mcap": 381059984,
+    "mv": 9.43,
+    "px": 0.76,
+    "prePx": null,
+    "postPx": 0.83,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "KXIN",
+    "name": "Kaixin",
+    "sec": "可选消费",
+    "ind": "汽车和卡车经销商",
+    "zh": "开心控股是一家投资控股公司，在中华人民共和国销售国产和进口汽车。它还通过经销商网络销售新车和二手车，重点关注奥迪、宝马、梅赛德斯-奔驰、路虎、宾利、劳斯莱斯和 P 等汽车品牌。",
+    "track": "其它",
+    "mcap": 148513651,
+    "mv": 9.09,
+    "px": 3.2,
+    "prePx": null,
+    "postPx": 3.48,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "HQ",
+    "name": "Horizon Quantum",
+    "sec": "科技",
+    "ind": "软件 - 基础设施",
+    "zh": "Horizo​​n Quantum Holdings Ltd. 开发编程工具和软件，以简化和自动化量子计算机应用程序的开发过程。该公司提供的编程工具使开发人员能够从用经典语言编写的函数构建可重用的量子电路",
+    "track": "其它",
+    "mcap": 505178669,
+    "mv": -8.79,
+    "px": 9.1,
+    "prePx": null,
+    "postPx": 8.3,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "REED",
+    "name": "Reed's",
+    "sec": "必需消费",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 101506283,
+    "mv": 7.16,
+    "px": 4.33,
+    "prePx": null,
+    "postPx": 4.64,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "BMMX",
+    "name": "Black Mammoth Metals Common Shares",
+    "sec": "科技",
+    "ind": "其他工业金属和采矿",
+    "zh": "Black Mammoth Metals Corporation 是一家自然资源公司，在美国从事资源资产的收购和勘探。它主要勘探黄金和白银。其持有爱达荷州中部布兰科溪矿产 100% 的权益；并持有100%国际",
+    "track": "其它",
+    "mcap": 156767677,
+    "mv": 6.72,
+    "px": 2.86,
+    "prePx": null,
+    "postPx": 2.86,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "MUX",
+    "name": "McEwen",
+    "sec": "原材料",
+    "ind": "其他贵金属和采矿业",
+    "zh": "McEwen Inc. 在美国、加拿大、墨西哥和阿根廷从事金银矿床的勘探、开发、生产和销售。它还勘探铜矿床。公司拥有位于内华达州Gold Bar金矿100%权益；狐狸情结包括",
+    "track": "其它",
+    "mcap": 602458729,
+    "mv": 6.44,
+    "px": 9.43,
+    "prePx": null,
+    "postPx": 10.04,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "RCT",
+    "name": "RedCloud",
+    "sec": "科技",
+    "ind": "软件 - 应用程序",
+    "zh": "RedCloud Holdings plc 主要在阿根廷、英国、巴西、尼日利亚、南非和国际上运营基于云的企业对企业开放商务平台。该公司开发并运营 RedAI 基础设施和相关产品，以促进交易",
+    "track": "其它",
+    "mcap": 162403154,
+    "mv": -6.34,
+    "px": 1.15,
+    "prePx": null,
+    "postPx": 1.08,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "SUPA",
+    "name": "Superplanet",
+    "sec": "科技",
+    "ind": "财务数据和证券交易所",
+    "zh": "Superplanet, Inc. 是一家比特币财务公司。它还涉及广告和媒体激活业务。该公司前身为 Super League Enterprise, Inc.，于 2026 年 12 月更名为 Superplanet, ",
+    "track": "其它",
+    "mcap": 147009173,
+    "mv": 6.23,
+    "px": 2.73,
+    "prePx": null,
+    "postPx": 2.9,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "MXCT",
+    "name": "MaxCyte",
+    "sec": "医疗",
+    "ind": "医疗器械",
+    "zh": "MaxCyte, Inc. 是一家生命科学公司，在美国和国际上发现、开发细胞疗法并将其商业化。该公司的产品包括ExPERT ATx，一种用于中小规模转染的静态电穿孔仪器； ExPERT STx，一种流式电穿孔技术",
+    "track": "其它",
+    "mcap": 140420397,
+    "mv": 5.8,
+    "px": 1.38,
+    "prePx": null,
+    "postPx": 1.46,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "HIVE",
+    "name": "HIVE Digital Technologies Common Shares",
+    "sec": "金融",
+    "ind": "资本市场",
+    "zh": "HIVE Digital Technologies Ltd. 是一家科技公司，在百慕大、巴拉圭、瑞典和加拿大建设和运营由绿色能源供电的数据中心。该公司经营数字货币的开采和销售以及性能计算托管。它还提供基础设施解决方案，例",
+    "track": "其它",
+    "mcap": 377938781,
+    "mv": -5.67,
+    "px": 1.41,
+    "prePx": null,
+    "postPx": 1.33,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "FBYD",
+    "name": "Falcon's Beyond Global",
+    "sec": "可选消费",
+    "ind": "企业集团",
+    "zh": "Falcon's Beyond Global, Inc. 在美国和国际上作为一家娱乐公司运营。它提供创意和咨询服务，包括目的地战略、总体规划、体验和景点设计、数字媒体、互动软件、IP 开发和创意。",
+    "track": "其它",
+    "mcap": 497725621,
+    "mv": -5.27,
+    "px": 5.88,
+    "prePx": null,
+    "postPx": 5.57,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ENGN",
+    "name": "enGene Therapeutics",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "enGene Therapeutics Inc. 通过其子公司 enGene, Inc. 在加拿大作为一家临床阶段生物技术公司运营。该公司开发基因药物来帮助膀胱癌患者。其主要候选产品是 detalimogene vora",
+    "track": "其它",
+    "mcap": 124985429,
+    "mv": -5.26,
+    "px": 1.9,
+    "prePx": null,
+    "postPx": 1.8,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "HUMA",
+    "name": "Humacyte",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "Humacyte, Inc. 及其子公司致力于开发和制造现成的、可植入的、生物工程人体组织，用于治疗多个治疗领域的一系列解剖部位的疾病和病症。该公司利用其专有的",
+    "track": "其它",
+    "mcap": 117925296,
+    "mv": 4.37,
+    "px": 0.39,
+    "prePx": null,
+    "postPx": 0.41,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ASPI",
+    "name": "ASP Isotopes",
+    "sec": "工业",
+    "ind": "特种化学品",
+    "zh": "ASP Isotopes Inc. 是一家处于发展阶段的先进材料公司，在南非、香港和美国从事同位素的生产、分销、营销和销售。它分为两个部门：核燃料部门和专业同位素及相关服务部门。核燃料领域",
+    "track": "其它",
+    "mcap": 429323855,
+    "mv": 4.05,
+    "px": 2.67,
+    "prePx": null,
+    "postPx": 2.78,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "IAM",
+    "name": "Iambic Therapeutics",
+    "sec": "医疗",
+    "ind": "生物技术",
+    "zh": "Iambic Therapeutics, Inc. 是一家生物技术公司，通过其人工智能发现平台开发治疗药物，优化美国和国际上的目标产品概况和候选药物。它提供的产品包括 IAM-1363，一种选择性 HER2 抑制剂； I",
+    "track": "其它",
+    "mcap": 909186560,
+    "mv": 4.04,
+    "px": 18.83,
+    "prePx": null,
+    "postPx": 19.59,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "NCMI",
+    "name": "National CineMedia",
+    "sec": "可选消费",
+    "ind": "广告公司",
+    "zh": "National CineMedia, Inc. 通过其子公司 National CineMedia, LLC 在北美运营影院广告网络。该公司在Noovie（一种在电影屏幕上观看的电影广告和娱乐节目）向国家、地区和当地企",
+    "track": "其它",
+    "mcap": 144412866,
+    "mv": 3.95,
+    "px": 1.47,
+    "prePx": null,
+    "postPx": 1.53,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "OPAL",
+    "name": "OPAL Fuels",
+    "sec": "公用事业",
+    "ind": "工程建筑",
+    "zh": "OPAL Fuels Inc. 及其子公司从事可再生天然气 (RNG) 的生产和分销，用作全美重型和中型卡车车队的车辆燃料。它通过三个部门运营：RNG 燃料部门、加油站服务部门和可再生能源部门",
+    "track": "其它",
+    "mcap": 120776270,
+    "mv": 3.95,
+    "px": 0.68,
+    "prePx": null,
+    "postPx": 0.71,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "TONX",
+    "name": "TON Strategy",
+    "sec": "金融",
+    "ind": "软件 - 应用程序",
+    "zh": "TON Strategy Company 通过其子公司，作为一家基于互动视频的社交商务公司运营。该公司分为三个部门：TON、MARKET.live 和 Go Fund Yourself。该公司提供数字资产金库和 Web3",
+    "track": "其它",
+    "mcap": 105905341,
+    "mv": -3.68,
+    "px": 1.9,
+    "prePx": null,
+    "postPx": 1.83,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "ZETA",
+    "name": "Zeta Global",
+    "sec": "科技",
+    "ind": "软件 - 基础设施",
+    "zh": "Zeta Global Holdings Corp. 运营一个全渠道数据驱动的云平台，为美国和国际企业提供消费者情报和营销自动化软件。该公司运营 Zeta Marketing 平台，该平台是一个单一平台，使企业能够",
+    "track": "其它",
+    "mcap": 8904888909,
+    "mv": 3.5,
+    "px": 34.32,
+    "prePx": null,
+    "postPx": 35.52,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "RR",
+    "name": "Richtech Robotics",
+    "sec": "工业",
+    "ind": "特种工业机械",
+    "zh": "Richtech Robotics Inc. 在美国开发、制造、部署和销售用于服务行业自动化的机器人解决方案。该公司提供商业机器人产品，包括Matradee，一系列餐厅服务机器人，用于公交车、服务、托管、广告和娱乐",
+    "track": "物理AI/机器人",
+    "mcap": 115567338,
+    "mv": 3.47,
+    "px": 0.48,
+    "prePx": null,
+    "postPx": 0.5,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "MRAM",
+    "name": "Everspin Technologies",
+    "sec": "科技",
+    "ind": "半导体",
+    "zh": "Everspin Technologies, Inc. 在美国、日本、香港、德国、新加坡、加拿大和国际上制造和销售磁阻随机存取存储器 (MRAM) 技术。它提供 Toggle MRAM、自旋转移矩 MRAM 和隧道磁阻传",
+    "track": "其它",
+    "mcap": 264723942,
+    "mv": -3.36,
+    "px": 11.59,
+    "prePx": null,
+    "postPx": 11.2,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "SOC",
+    "name": "Sable Offshore",
+    "sec": "能源",
+    "ind": "石油和天然气钻探",
+    "zh": "Sable Offshore Corp. 在美国作为一家独立的石油和天然气公司运营。该公司通过位于加利福尼亚州近海联邦水域的三个平台进行运营。它还拥有并经营 16 个联邦租赁地，占地约 76,000 英亩，以及运输海底管",
+    "track": "其它",
+    "mcap": 115657835,
+    "mv": 3.35,
+    "px": 0.51,
+    "prePx": null,
+    "postPx": 0.52,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "WVE",
+    "name": "Wave Life Sciences",
+    "sec": "医疗",
+    "ind": "",
+    "zh": "",
+    "track": "其它",
+    "mcap": 538435083,
+    "mv": 3.34,
+    "px": 2.67,
+    "prePx": null,
+    "postPx": 2.76,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "RCAT",
+    "name": "Red Cat",
+    "sec": "科技",
+    "ind": "航空航天与国防",
+    "zh": "Red Cat Holdings, Inc. 及其子公司为美国的国防、国家安全和商业应用提供无人机和机器人解决方案。该公司设计和制造小型战术无人机系统（UAS），例如黑寡妇（BLACK WIDOW），一种短程无人机",
+    "track": "其它",
+    "mcap": 283735146,
+    "mv": 3.21,
+    "px": 1.82,
+    "prePx": null,
+    "postPx": 1.88,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   },
+   {
+    "sym": "RNTZ",
+    "name": "Rantizo",
+    "sec": "工业",
+    "ind": "电脑硬件",
+    "zh": "Rantizo 在美国开发和部署基于无人机的精确喷洒、播种和监测应用技术。该公司提供用于农业应用的无人机，包括农作物喷洒、空中播种和田间监测。它还提供基于无人机的溶胶",
+    "track": "其它",
+    "mcap": 210865364,
+    "mv": -3.21,
+    "px": 3.43,
+    "prePx": null,
+    "postPx": 3.32,
+    "closeChg": null,
+    "closePx": null,
+    "earn": false
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
   "session": "pre",
   "ts": "2026-12-16T10:15:30.036Z",
   "state": "PRE",
@@ -17,8 +457,8 @@
     "px": 2.77,
     "prePx": 1.79,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -44.4,
+    "closePx": 1.54,
     "earn": false
    },
    {
@@ -33,24 +473,24 @@
     "px": 4,
     "prePx": 3.09,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -25.09,
+    "closePx": 3,
     "earn": false
    },
    {
     "sym": "SIGA",
     "name": "SIGA Technologies",
     "sec": "医疗",
-    "ind": "",
-    "zh": "",
+    "ind": "Drug Manufacturers - Specialty & Generic",
+    "zh": "SIGA Technologies, Inc., a commercial-stage pharmaceutical company, focuses on the health security market in t",
     "track": "其它",
     "mcap": 195086366,
     "mv": -19.1,
     "px": 2.72,
     "prePx": 2.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.25,
+    "closePx": 2.55,
     "earn": false
    },
    {
@@ -65,8 +505,8 @@
     "px": 4.49,
     "prePx": 5.33,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.01,
+    "closePx": 4.22,
     "earn": false
    },
    {
@@ -81,8 +521,8 @@
     "px": 388.65,
     "prePx": 322.06,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.57,
+    "closePx": 355.35,
     "earn": false
    },
    {
@@ -97,8 +537,8 @@
     "px": 13.14,
     "prePx": 11.3,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.58,
+    "closePx": 12.67,
     "earn": false
    },
    {
@@ -113,8 +553,8 @@
     "px": 1.74,
     "prePx": 1.97,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -14.94,
+    "closePx": 1.48,
     "earn": false
    },
    {
@@ -129,8 +569,8 @@
     "px": 54.3,
     "prePx": 61.1,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 19.61,
+    "closePx": 64.95,
     "earn": false
    },
    {
@@ -145,8 +585,8 @@
     "px": 1.88,
     "prePx": 2.09,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 2.66,
+    "closePx": 1.93,
     "earn": false
    },
    {
@@ -161,8 +601,8 @@
     "px": 87,
     "prePx": 95.33,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 14.17,
+    "closePx": 99.33,
     "earn": false
    },
    {
@@ -177,8 +617,8 @@
     "px": 1,
     "prePx": 0.91,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -24.15,
+    "closePx": 0.76,
     "earn": false
    },
    {
@@ -193,24 +633,24 @@
     "px": 2.57,
     "prePx": 2.78,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.78,
+    "closePx": 2.55,
     "earn": false
    },
    {
     "sym": "ACCO",
     "name": "Acco Brands",
     "sec": "可选消费",
-    "ind": "",
-    "zh": "",
+    "ind": "Business Equipment & Supplies",
+    "zh": "ACCO Brands Corporation designs, manufactures, and markets consumer, school, technology, and office products i",
     "track": "其它",
     "mcap": 421539007,
     "mv": 8.08,
     "px": 4.58,
     "prePx": 4.95,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.22,
+    "closePx": 4.57,
     "earn": false
    },
    {
@@ -225,8 +665,8 @@
     "px": 19.01,
     "prePx": 17.53,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.74,
+    "closePx": 18.68,
     "earn": false
    },
    {
@@ -241,8 +681,8 @@
     "px": 2.32,
     "prePx": 2.49,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -15.52,
+    "closePx": 1.96,
     "earn": false
    },
    {
@@ -257,8 +697,8 @@
     "px": 3.58,
     "prePx": 3.84,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 4.75,
+    "closePx": 3.75,
     "earn": false
    },
    {
@@ -273,8 +713,8 @@
     "px": 1.11,
     "prePx": 1.19,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.31,
+    "closePx": 1.04,
     "earn": false
    },
    {
@@ -289,8 +729,8 @@
     "px": 1.06,
     "prePx": 1.14,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 2.83,
+    "closePx": 1.09,
     "earn": false
    },
    {
@@ -305,8 +745,8 @@
     "px": 2.66,
     "prePx": 2.84,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 11.28,
+    "closePx": 2.96,
     "earn": false
    },
    {
@@ -321,8 +761,8 @@
     "px": 4.99,
     "prePx": 5.33,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 3.01,
+    "closePx": 5.14,
     "earn": false
    },
    {
@@ -337,8 +777,8 @@
     "px": 8.64,
     "prePx": 8.21,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -18.2,
+    "closePx": 7.15,
     "earn": false
    },
    {
@@ -353,8 +793,8 @@
     "px": 9.31,
     "prePx": 9.87,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.04,
+    "closePx": 9.12,
     "earn": false
    },
    {
@@ -369,8 +809,8 @@
     "px": 13.05,
     "prePx": 13.83,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 5.75,
+    "closePx": 13.8,
     "earn": false
    },
    {
@@ -385,8 +825,8 @@
     "px": 4.25,
     "prePx": 4,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.71,
+    "closePx": 4.22,
     "earn": false
    },
    {
@@ -401,8 +841,8 @@
     "px": 22.67,
     "prePx": 24,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 4.06,
+    "closePx": 23.59,
     "earn": false
    },
    {
@@ -417,8 +857,8 @@
     "px": 6.86,
     "prePx": 7.25,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 14.81,
+    "closePx": 7.87,
     "earn": false
    },
    {
@@ -433,8 +873,8 @@
     "px": 2.11,
     "prePx": 2.23,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 9,
+    "closePx": 2.3,
     "earn": false
    },
    {
@@ -449,8 +889,8 @@
     "px": 39.96,
     "prePx": 42.24,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 9.71,
+    "closePx": 43.84,
     "earn": false
    },
    {
@@ -465,8 +905,8 @@
     "px": 3.61,
     "prePx": 3.5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -8.43,
+    "closePx": 3.04,
     "earn": false
    },
    {
@@ -481,8 +921,8 @@
     "px": 4.45,
     "prePx": 4.68,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.46,
+    "closePx": 4.38,
     "earn": false
    },
    {
@@ -497,8 +937,8 @@
     "px": 357.5,
     "prePx": 338.77,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -5.86,
+    "closePx": 336.55,
     "earn": false
    },
    {
@@ -513,8 +953,8 @@
     "px": 5.76,
     "prePx": 6.05,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 8.51,
+    "closePx": 6.25,
     "earn": false
    },
    {
@@ -529,8 +969,8 @@
     "px": 2.6,
     "prePx": 2.47,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0,
+    "closePx": 2.6,
     "earn": false
    },
    {
@@ -545,8 +985,8 @@
     "px": 0.36,
     "prePx": 0.38,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 25.31,
+    "closePx": 0.45,
     "earn": false
    },
    {
@@ -561,8 +1001,8 @@
     "px": 6.38,
     "prePx": 6.68,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 4.08,
+    "closePx": 6.64,
     "earn": false
    },
    {
@@ -577,8 +1017,8 @@
     "px": 6.2,
     "prePx": 6.49,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 2.74,
+    "closePx": 6.37,
     "earn": false
    },
    {
@@ -593,8 +1033,8 @@
     "px": 15.18,
     "prePx": 14.44,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 3.36,
+    "closePx": 15.69,
     "earn": false
    },
    {
@@ -609,8 +1049,8 @@
     "px": 3.95,
     "prePx": 3.77,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.76,
+    "closePx": 3.98,
     "earn": false
    },
    {
@@ -625,8 +1065,8 @@
     "px": 43.07,
     "prePx": 44.99,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 12.03,
+    "closePx": 48.25,
     "earn": false
    },
    {
@@ -641,8 +1081,8 @@
     "px": 1.36,
     "prePx": 1.3,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 1.47,
+    "closePx": 1.38,
     "earn": false
    },
    {
@@ -657,8 +1097,8 @@
     "px": 10.55,
     "prePx": 10.09,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 1.61,
+    "closePx": 10.72,
     "earn": false
    },
    {
@@ -673,8 +1113,8 @@
     "px": 14.3,
     "prePx": 14.9,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.34,
+    "closePx": 13.96,
     "earn": false
    },
    {
@@ -689,8 +1129,8 @@
     "px": 0.65,
     "prePx": 0.68,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.32,
+    "closePx": 0.63,
     "earn": false
    },
    {
@@ -705,8 +1145,8 @@
     "px": 3.5,
     "prePx": 3.64,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 4.29,
+    "closePx": 3.65,
     "earn": false
    },
    {
@@ -721,8 +1161,8 @@
     "px": 0.7,
     "prePx": 0.73,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.06,
+    "closePx": 0.67,
     "earn": false
    },
    {
@@ -737,8 +1177,8 @@
     "px": 108.29,
     "prePx": 112.61,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 11.88,
+    "closePx": 121.16,
     "earn": false
    },
    {
@@ -753,8 +1193,8 @@
     "px": 4.03,
     "prePx": 4.19,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.25,
+    "closePx": 4.04,
     "earn": false
    },
    {
@@ -769,8 +1209,8 @@
     "px": 10.69,
     "prePx": 10.27,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -23.76,
+    "closePx": 8.15,
     "earn": false
    },
    {
@@ -785,8 +1225,8 @@
     "px": 108.97,
     "prePx": 113.18,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 17.11,
+    "closePx": 127.61,
     "earn": false
    },
    {
@@ -801,8 +1241,8 @@
     "px": 187.8,
     "prePx": 195,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 10.44,
+    "closePx": 207.41,
     "earn": false
    },
    {
@@ -817,8 +1257,8 @@
     "px": 84.31,
     "prePx": 87.47,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 9.87,
+    "closePx": 92.63,
     "earn": false
    },
    {
@@ -833,8 +1273,8 @@
     "px": 1.07,
     "prePx": 1.03,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.54,
+    "closePx": 1,
     "earn": false
    },
    {
@@ -849,8 +1289,8 @@
     "px": 12.03,
     "prePx": 12.48,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 5.99,
+    "closePx": 12.75,
     "earn": false
    },
    {
@@ -865,8 +1305,8 @@
     "px": 10.71,
     "prePx": 10.31,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -0.65,
+    "closePx": 10.64,
     "earn": false
    },
    {
@@ -881,8 +1321,8 @@
     "px": 2.15,
     "prePx": 2.23,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.93,
+    "closePx": 2.17,
     "earn": false
    },
    {
@@ -897,8 +1337,8 @@
     "px": 5.19,
     "prePx": 5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -7.32,
+    "closePx": 4.81,
     "earn": false
    },
    {
@@ -913,8 +1353,8 @@
     "px": 1.93,
     "prePx": 2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -3.63,
+    "closePx": 1.86,
     "earn": false
    },
    {
@@ -929,8 +1369,8 @@
     "px": 1.38,
     "prePx": 1.43,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0,
+    "closePx": 1.38,
     "earn": false
    },
    {
@@ -945,8 +1385,8 @@
     "px": 139.23,
     "prePx": 144.23,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 11.5,
+    "closePx": 155.24,
     "earn": false
    },
    {
@@ -961,8 +1401,8 @@
     "px": 132.71,
     "prePx": 137.46,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 6.18,
+    "closePx": 140.91,
     "earn": false
    },
    {
@@ -977,8 +1417,8 @@
     "px": 165.15,
     "prePx": 171,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 6.36,
+    "closePx": 175.66,
     "earn": false
    },
    {
@@ -993,8 +1433,8 @@
     "px": 123.18,
     "prePx": 127.53,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 11.3,
+    "closePx": 137.1,
     "earn": false
    },
    {
@@ -1009,8 +1449,8 @@
     "px": 129.22,
     "prePx": 133.62,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 1.69,
+    "closePx": 131.4,
     "earn": false
    },
    {
@@ -1025,8 +1465,8 @@
     "px": 6.68,
     "prePx": 6.91,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 3.59,
+    "closePx": 6.92,
     "earn": false
    },
    {
@@ -1041,24 +1481,24 @@
     "px": 59.1,
     "prePx": 61.09,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 11.96,
+    "closePx": 66.17,
     "earn": false
    },
    {
     "sym": "NTAP",
     "name": "NetApp",
     "sec": "科技",
-    "ind": "",
-    "zh": "",
+    "ind": "Software - Infrastructure",
+    "zh": "NetApp, Inc. develops enterprise software, systems, and services to transform data infrastructures in the Unit",
     "track": "其它",
     "mcap": 33166438737,
     "mv": 3.36,
     "px": 169.69,
     "prePx": 175.4,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 4.67,
+    "closePx": 177.62,
     "earn": false
    },
    {
@@ -1073,8 +1513,8 @@
     "px": 359.77,
     "prePx": 371.81,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 4.64,
+    "closePx": 376.45,
     "earn": false
    },
    {
@@ -1089,8 +1529,8 @@
     "px": 245.79,
     "prePx": 254,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 13.68,
+    "closePx": 279.42,
     "earn": false
    },
    {
@@ -1105,8 +1545,8 @@
     "px": 35.32,
     "prePx": 36.5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 7.45,
+    "closePx": 37.95,
     "earn": false
    },
    {
@@ -1121,8 +1561,8 @@
     "px": 82.25,
     "prePx": 85,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 11.87,
+    "closePx": 92.01,
     "earn": false
    },
    {
@@ -1137,8 +1577,8 @@
     "px": 510.69,
     "prePx": 527.6,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 11.14,
+    "closePx": 567.56,
     "earn": false
    },
    {
@@ -1153,24 +1593,24 @@
     "px": 101.34,
     "prePx": 104.68,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 14.38,
+    "closePx": 115.91,
     "earn": false
    },
    {
     "sym": "IRDM",
     "name": "Iridium Communications",
     "sec": "可选消费",
-    "ind": "",
-    "zh": "",
+    "ind": "Telecom Services",
+    "zh": "Iridium Communications Inc. provides mobile voice and data communications services and products to businesses,",
     "track": "其它",
     "mcap": 5107284425,
     "mv": 3.29,
     "px": 48.09,
     "prePx": 49.67,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 0.77,
+    "closePx": 48.46,
     "earn": false
    },
    {
@@ -1185,8 +1625,8 @@
     "px": 43.36,
     "prePx": 44.77,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 12.15,
+    "closePx": 48.63,
     "earn": false
    },
    {
@@ -1201,8 +1641,8 @@
     "px": 1.53,
     "prePx": 1.58,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -6.21,
+    "closePx": 1.44,
     "earn": false
    },
    {
@@ -1217,8 +1657,8 @@
     "px": 743.26,
     "prePx": 767.39,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 7.87,
+    "closePx": 801.79,
     "earn": false
    },
    {
@@ -1233,8 +1673,8 @@
     "px": 217.92,
     "prePx": 225,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 9.07,
+    "closePx": 237.69,
     "earn": false
    },
    {
@@ -1249,8 +1689,8 @@
     "px": 313.16,
     "prePx": 323.3,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 11.06,
+    "closePx": 347.8,
     "earn": false
    },
    {
@@ -1265,8 +1705,8 @@
     "px": 3.1,
     "prePx": 3.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 1.45,
+    "closePx": 3.15,
     "earn": false
    },
    {
@@ -1281,24 +1721,24 @@
     "px": 2.19,
     "prePx": 2.12,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -4.57,
+    "closePx": 2.09,
     "earn": false
    },
    {
     "sym": "TRN",
     "name": "Trinity Industries",
     "sec": "工业",
-    "ind": "",
-    "zh": "",
+    "ind": "Railroads",
+    "zh": "Trinity Industries, Inc. provides railcar products and services under the TrinityRail trade name in North Amer",
     "track": "其它",
     "mcap": 2093823276,
     "mv": 3.17,
     "px": 26.79,
     "prePx": 27.64,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -2.99,
+    "closePx": 25.99,
     "earn": false
    },
    {
@@ -1313,8 +1753,8 @@
     "px": 4.74,
     "prePx": 4.89,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": -1.48,
+    "closePx": 4.67,
     "earn": false
    },
    {
@@ -1329,8 +1769,8 @@
     "px": 28.96,
     "prePx": 29.86,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 6.98,
+    "closePx": 30.98,
     "earn": false
    },
    {
@@ -1345,8 +1785,8 @@
     "px": 3.88,
     "prePx": 4,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 8.51,
+    "closePx": 4.21,
     "earn": false
    },
    {
@@ -1361,8 +1801,8 @@
     "px": 18.21,
     "prePx": 18.77,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 5.88,
+    "closePx": 19.28,
     "earn": false
    },
    {
@@ -1377,8 +1817,8 @@
     "px": 41.24,
     "prePx": 42.5,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 14.35,
+    "closePx": 47.16,
     "earn": false
    },
    {
@@ -1393,8 +1833,8 @@
     "px": 72.87,
     "prePx": 75.1,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 4.79,
+    "closePx": 76.36,
     "earn": false
    },
    {
@@ -1409,8 +1849,8 @@
     "px": 157.19,
     "prePx": 161.99,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 8.47,
+    "closePx": 170.5,
     "earn": false
    },
    {
@@ -1425,8 +1865,8 @@
     "px": 255.21,
     "prePx": 262.96,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 3.48,
+    "closePx": 264.09,
     "earn": false
    },
    {
@@ -1441,24 +1881,24 @@
     "px": 1.65,
     "prePx": 1.7,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 5.45,
+    "closePx": 1.74,
     "earn": false
    },
    {
     "sym": "RPAY",
     "name": "Repay",
     "sec": "可选消费",
-    "ind": "",
-    "zh": "",
+    "ind": "Software - Infrastructure",
+    "zh": "Repay Holdings Corporation, a payments technology company, provides integrated payment processing solutions th",
     "track": "其它",
     "mcap": 296567694,
     "mv": -3.03,
     "px": 3.3,
     "prePx": 3.2,
     "postPx": null,
-    "closeChg": null,
-    "closePx": null,
+    "closeChg": 2.42,
+    "closePx": 3.38,
     "earn": false
    }
   ]
@@ -74337,8 +74777,8 @@
     "sym": "NTAP",
     "name": "NetApp",
     "sec": "科技",
-    "ind": "",
-    "zh": "",
+    "ind": "Software - Infrastructure",
+    "zh": "NetApp, Inc. develops enterprise software, systems, and services to transform data infrastructures in the Unit",
     "track": "其它",
     "mcap": 30965456138,
     "mv": 4.1,
