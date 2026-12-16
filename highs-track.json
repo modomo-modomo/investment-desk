@@ -498,9 +498,9 @@
   "track": "生物医药",
   "firstD": "2026-11-12",
   "firstPx": 16.65,
-  "lastD": "2026-12-14",
-  "lastPx": 19.18,
-  "n": 9,
+  "lastD": "2026-12-15",
+  "lastPx": 20.24,
+  "n": 10,
   "everAth": false
  },
  "TRMK": {
@@ -678,9 +678,9 @@
   "track": "其它",
   "firstD": "2026-11-13",
   "firstPx": 50.01,
-  "lastD": "2026-12-14",
-  "lastPx": 51.59,
-  "n": 6,
+  "lastD": "2026-12-15",
+  "lastPx": 52.08,
+  "n": 7,
   "everAth": true
  },
  "MGNI": {
@@ -1134,9 +1134,9 @@
   "track": "其它",
   "firstD": "2026-11-18",
   "firstPx": 2.7,
-  "lastD": "2026-11-24",
-  "lastPx": 2.88,
-  "n": 2,
+  "lastD": "2026-12-15",
+  "lastPx": 2.95,
+  "n": 3,
   "everAth": false
  },
  "SGC": {
@@ -1266,9 +1266,9 @@
   "track": "生物医药",
   "firstD": "2026-11-23",
   "firstPx": 29.29,
-  "lastD": "2026-12-04",
-  "lastPx": 29.53,
-  "n": 5,
+  "lastD": "2026-12-15",
+  "lastPx": 30.3,
+  "n": 6,
   "everAth": false
  },
  "CODI": {
@@ -1506,9 +1506,9 @@
   "track": "其它",
   "firstD": "2026-11-24",
   "firstPx": 59.75,
-  "lastD": "2026-12-14",
-  "lastPx": 62.38,
-  "n": 6,
+  "lastD": "2026-12-15",
+  "lastPx": 61.86,
+  "n": 7,
   "everAth": true
  },
  "JAN": {
@@ -1518,9 +1518,9 @@
   "track": "其它",
   "firstD": "2026-11-24",
   "firstPx": 33.11,
-  "lastD": "2026-12-07",
-  "lastPx": 35.23,
-  "n": 7,
+  "lastD": "2026-12-15",
+  "lastPx": 34.98,
+  "n": 8,
   "everAth": true
  },
  "TGTX": {
@@ -2322,9 +2322,9 @@
   "track": "生物医药",
   "firstD": "2026-11-30",
   "firstPx": 14.43,
-  "lastD": "2026-12-14",
-  "lastPx": 15.58,
-  "n": 4,
+  "lastD": "2026-12-15",
+  "lastPx": 16.71,
+  "n": 5,
   "everAth": true
  },
  "ALEC": {
@@ -2502,9 +2502,9 @@
   "track": "生物医药",
   "firstD": "2026-12-01",
   "firstPx": 11.61,
-  "lastD": "2026-12-14",
-  "lastPx": 13.48,
-  "n": 4,
+  "lastD": "2026-12-15",
+  "lastPx": 13.53,
+  "n": 5,
   "everAth": false
  },
  "TBCH": {
@@ -2622,9 +2622,9 @@
   "track": "其它",
   "firstD": "2026-12-03",
   "firstPx": 121.04,
-  "lastD": "2026-12-04",
-  "lastPx": 126,
-  "n": 2,
+  "lastD": "2026-12-15",
+  "lastPx": 129.22,
+  "n": 3,
   "everAth": true
  },
  "PANW": {
@@ -2970,9 +2970,9 @@
   "track": "生物医药",
   "firstD": "2026-12-03",
   "firstPx": 16.31,
-  "lastD": "2026-12-04",
-  "lastPx": 18.18,
-  "n": 2,
+  "lastD": "2026-12-15",
+  "lastPx": 18.91,
+  "n": 3,
   "everAth": true
  },
  "AOUT": {
@@ -3498,9 +3498,9 @@
   "track": "其它",
   "firstD": "2026-12-07",
   "firstPx": 254.49,
-  "lastD": "2026-12-07",
-  "lastPx": 254.49,
-  "n": 1,
+  "lastD": "2026-12-15",
+  "lastPx": 251.38,
+  "n": 2,
   "everAth": true
  },
  "ATEN": {
@@ -3690,9 +3690,9 @@
   "track": "其它",
   "firstD": "2026-12-10",
   "firstPx": 225.2,
-  "lastD": "2026-12-10",
-  "lastPx": 225.2,
-  "n": 1,
+  "lastD": "2026-12-15",
+  "lastPx": 225.43,
+  "n": 2,
   "everAth": true
  },
  "UNFI": {
@@ -3714,9 +3714,9 @@
   "track": "其它",
   "firstD": "2026-12-10",
   "firstPx": 3.78,
-  "lastD": "2026-12-10",
-  "lastPx": 3.78,
-  "n": 1,
+  "lastD": "2026-12-15",
+  "lastPx": 3.87,
+  "n": 2,
   "everAth": false
  },
  "CPA": {
@@ -3848,6 +3848,30 @@
   "firstPx": 5.47,
   "lastD": "2026-12-14",
   "lastPx": 5.47,
+  "n": 1,
+  "everAth": false
+ },
+ "RLAY": {
+  "sym": "RLAY",
+  "name": "Relay Therapeutics",
+  "sec": "医疗",
+  "track": "生物医药",
+  "firstD": "2026-12-15",
+  "firstPx": 22.81,
+  "lastD": "2026-12-15",
+  "lastPx": 22.81,
+  "n": 1,
+  "everAth": false
+ },
+ "BNED": {
+  "sym": "BNED",
+  "name": "Barnes & Noble Education",
+  "sec": "可选消费",
+  "track": "其它",
+  "firstD": "2026-12-15",
+  "firstPx": 16.81,
+  "lastD": "2026-12-15",
+  "lastPx": 16.81,
   "n": 1,
   "everAth": false
  }
