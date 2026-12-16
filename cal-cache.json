@@ -861,5 +861,23 @@
    "HYFT",
    "ARKR"
   ]
+ },
+ "2026-12-16|time-pre-market": {
+  "at": "2026-12-16T06:05:03.555Z",
+  "symbols": [
+   "JBL",
+   "TTC",
+   "ABM"
+  ]
+ },
+ "2026-12-15|time-after-hours": {
+  "at": "2026-12-16T06:05:04.579Z",
+  "symbols": [
+   "HEI",
+   "HEI.A",
+   "NDSN",
+   "WOR",
+   "GNSS"
+  ]
  }
 }
