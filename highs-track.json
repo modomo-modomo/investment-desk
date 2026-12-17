@@ -678,9 +678,9 @@
   "track": "其它",
   "firstD": "2026-11-13",
   "firstPx": 50.01,
-  "lastD": "2026-12-15",
-  "lastPx": 52.08,
-  "n": 7,
+  "lastD": "2026-12-16",
+  "lastPx": 52.38,
+  "n": 8,
   "everAth": true
  },
  "MGNI": {
@@ -1266,9 +1266,9 @@
   "track": "生物医药",
   "firstD": "2026-11-23",
   "firstPx": 29.29,
-  "lastD": "2026-12-15",
-  "lastPx": 30.3,
-  "n": 6,
+  "lastD": "2026-12-16",
+  "lastPx": 31.18,
+  "n": 7,
   "everAth": false
  },
  "CODI": {
@@ -1326,9 +1326,9 @@
   "track": "其它",
   "firstD": "2026-11-23",
   "firstPx": 267.07,
-  "lastD": "2026-12-10",
-  "lastPx": 291.29,
-  "n": 6,
+  "lastD": "2026-12-16",
+  "lastPx": 302.31,
+  "n": 7,
   "everAth": true
  },
  "PAYO": {
@@ -1614,9 +1614,9 @@
   "track": "生物医药",
   "firstD": "2026-11-24",
   "firstPx": 59.83,
-  "lastD": "2026-12-02",
-  "lastPx": 62.06,
-  "n": 6,
+  "lastD": "2026-12-16",
+  "lastPx": 65.66,
+  "n": 7,
   "everAth": true
  },
  "GRDN": {
@@ -1710,9 +1710,9 @@
   "track": "其它",
   "firstD": "2026-11-24",
   "firstPx": 7.87,
-  "lastD": "2026-12-04",
-  "lastPx": 10,
-  "n": 7,
+  "lastD": "2026-12-16",
+  "lastPx": 10.69,
+  "n": 8,
   "everAth": false
  },
  "PLX": {
@@ -2094,9 +2094,9 @@
   "track": "其它",
   "firstD": "2026-11-27",
   "firstPx": 30.62,
-  "lastD": "2026-12-09",
-  "lastPx": 32.69,
-  "n": 4,
+  "lastD": "2026-12-16",
+  "lastPx": 32.77,
+  "n": 5,
   "everAth": false
  },
  "BATRK": {
@@ -2274,10 +2274,10 @@
   "track": "其它",
   "firstD": "2026-11-30",
   "firstPx": 37.85,
-  "lastD": "2026-12-04",
-  "lastPx": 42.65,
-  "n": 3,
-  "everAth": false
+  "lastD": "2026-12-16",
+  "lastPx": 44.62,
+  "n": 4,
+  "everAth": true
  },
  "GTN": {
   "sym": "GTN",
@@ -2322,9 +2322,9 @@
   "track": "生物医药",
   "firstD": "2026-11-30",
   "firstPx": 14.43,
-  "lastD": "2026-12-15",
-  "lastPx": 16.71,
-  "n": 5,
+  "lastD": "2026-12-16",
+  "lastPx": 17.02,
+  "n": 6,
   "everAth": true
  },
  "ALEC": {
@@ -2622,9 +2622,9 @@
   "track": "其它",
   "firstD": "2026-12-03",
   "firstPx": 121.04,
-  "lastD": "2026-12-15",
-  "lastPx": 129.22,
-  "n": 3,
+  "lastD": "2026-12-16",
+  "lastPx": 131.4,
+  "n": 4,
   "everAth": true
  },
  "PANW": {
@@ -3594,9 +3594,9 @@
   "track": "生物医药",
   "firstD": "2026-12-09",
   "firstPx": 31.41,
-  "lastD": "2026-12-09",
-  "lastPx": 31.41,
-  "n": 1,
+  "lastD": "2026-12-16",
+  "lastPx": 32.33,
+  "n": 2,
   "everAth": false
  },
  "MBX": {
@@ -3678,9 +3678,9 @@
   "track": "其它",
   "firstD": "2026-12-09",
   "firstPx": 7.94,
-  "lastD": "2026-12-09",
-  "lastPx": 7.94,
-  "n": 1,
+  "lastD": "2026-12-16",
+  "lastPx": 7.95,
+  "n": 2,
   "everAth": false
  },
  "SLAB": {
@@ -3822,9 +3822,9 @@
   "track": "其它",
   "firstD": "2026-12-14",
   "firstPx": 25.52,
-  "lastD": "2026-12-14",
-  "lastPx": 25.52,
-  "n": 1,
+  "lastD": "2026-12-16",
+  "lastPx": 26.52,
+  "n": 2,
   "everAth": false
  },
  "PERI": {
@@ -3858,9 +3858,9 @@
   "track": "生物医药",
   "firstD": "2026-12-15",
   "firstPx": 22.81,
-  "lastD": "2026-12-15",
-  "lastPx": 22.81,
-  "n": 1,
+  "lastD": "2026-12-16",
+  "lastPx": 23.56,
+  "n": 2,
   "everAth": false
  },
  "BNED": {
@@ -3870,8 +3870,80 @@
   "track": "其它",
   "firstD": "2026-12-15",
   "firstPx": 16.81,
-  "lastD": "2026-12-15",
-  "lastPx": 16.81,
+  "lastD": "2026-12-16",
+  "lastPx": 16.59,
+  "n": 2,
+  "everAth": false
+ },
+ "LSCC": {
+  "sym": "LSCC",
+  "name": "Lattice Semiconductor",
+  "sec": "科技",
+  "track": "其它",
+  "firstD": "2026-12-16",
+  "firstPx": 170.5,
+  "lastD": "2026-12-16",
+  "lastPx": 170.5,
+  "n": 1,
+  "everAth": true
+ },
+ "ALKS": {
+  "sym": "ALKS",
+  "name": "Alkermes",
+  "sec": "医疗",
+  "track": "生物医药",
+  "firstD": "2026-12-16",
+  "firstPx": 67.91,
+  "lastD": "2026-12-16",
+  "lastPx": 67.91,
+  "n": 1,
+  "everAth": false
+ },
+ "ORKA": {
+  "sym": "ORKA",
+  "name": "Oruka Therapeutics",
+  "sec": "医疗",
+  "track": "生物医药",
+  "firstD": "2026-12-16",
+  "firstPx": 121.75,
+  "lastD": "2026-12-16",
+  "lastPx": 121.75,
+  "n": 1,
+  "everAth": false
+ },
+ "PVLA": {
+  "sym": "PVLA",
+  "name": "Palvella Therapeutics",
+  "sec": "医疗",
+  "track": "生物医药",
+  "firstD": "2026-12-16",
+  "firstPx": 181.2,
+  "lastD": "2026-12-16",
+  "lastPx": 181.2,
+  "n": 1,
+  "everAth": false
+ },
+ "SOR": {
+  "sym": "SOR",
+  "name": "Source Capital Cmn Shs of BI",
+  "sec": "金融",
+  "track": "其它",
+  "firstD": "2026-12-16",
+  "firstPx": 51.5,
+  "lastD": "2026-12-16",
+  "lastPx": 51.5,
+  "n": 1,
+  "everAth": false
+ },
+ "IMMR": {
+  "sym": "IMMR",
+  "name": "Immersion",
+  "sec": "科技",
+  "track": "其它",
+  "firstD": "2026-12-16",
+  "firstPx": 8.05,
+  "lastD": "2026-12-16",
+  "lastPx": 8.05,
   "n": 1,
   "everAth": false
  }

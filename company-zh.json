@@ -12522,39 +12522,57 @@
   "at": "2026-12-16T06:05:23.050Z"
  },
  "SIGA": {
-  "ind": "Drug Manufacturers - Specialty & Generic",
-  "desc": "SIGA Technologies, Inc., a commercial-stage pharmaceutical company, focuses on the health security market in t",
+  "ind": "药品制造商 - 特种药品和非专利药品",
+  "desc": "SIGA Technologies, Inc. 是一家商业阶段的制药公司，专注于美国的健康安全市场。该公司的主导产品是TPOXX，一种抗病毒药物，用于治疗由天花病毒引起的人类天花疾病。 SIGA Technologies",
   "en": "SIGA Technologies, Inc., a commercial-stage pharmaceutical company, focuses on the health security market in the United States. The company's lead product is TP",
-  "at": "2026-12-16T21:20:02.999Z"
+  "at": "2026-12-17T00:50:40.848Z"
  },
  "ACCO": {
-  "ind": "Business Equipment & Supplies",
-  "desc": "ACCO Brands Corporation designs, manufactures, and markets consumer, school, technology, and office products i",
+  "ind": "商业设备及用品",
+  "desc": "ACCO Brands Corporation 在美国、加拿大、巴西、墨西哥、智利、欧洲、中东、澳大利亚、新西兰和亚洲设计、制造和销售消费者、学校、技术和办公产品。它分为两个部门：ACCO Brands Americas",
   "en": "ACCO Brands Corporation designs, manufactures, and markets consumer, school, technology, and office products in the United States, Canada, Brazil, Mexico, Chile",
-  "at": "2026-12-16T21:20:03.706Z"
+  "at": "2026-12-17T00:50:41.613Z"
  },
  "NTAP": {
-  "ind": "Software - Infrastructure",
-  "desc": "NetApp, Inc. develops enterprise software, systems, and services to transform data infrastructures in the Unit",
+  "ind": "软件 - 基础设施",
+  "desc": "NetApp, Inc. 开发企业软件、系统和服务，以改造美国、加拿大、拉丁美洲、欧洲、中东、非洲和亚太地区的数据基础设施。它通过两个部门运营：混合云和公共云。公司提供数据管理服务",
   "en": "NetApp, Inc. develops enterprise software, systems, and services to transform data infrastructures in the United States, Canada, Latin America, Europe, the Midd",
-  "at": "2026-12-16T21:20:04.601Z"
+  "at": "2026-12-17T00:50:42.442Z"
  },
  "IRDM": {
-  "ind": "Telecom Services",
-  "desc": "Iridium Communications Inc. provides mobile voice and data communications services and products to businesses,",
+  "ind": "电信服务",
+  "desc": "Iridium Communications Inc. 向美国、加拿大和国际上的企业、美国和外国政府、非政府组织以及消费者提供移动语音和数据通信服务和产品。该公司提供移动卫星通信",
   "en": "Iridium Communications Inc. provides mobile voice and data communications services and products to businesses, the United States and foreign governments, non-go",
-  "at": "2026-12-16T21:20:05.483Z"
+  "at": "2026-12-17T00:50:43.036Z"
  },
  "TRN": {
-  "ind": "Railroads",
-  "desc": "Trinity Industries, Inc. provides railcar products and services under the TrinityRail trade name in North Amer",
+  "ind": "铁路",
+  "desc": "Trinity Industries, Inc. 在北美以 TrinityRail 商标名提供轨道车产品和服务。该公司分为两个部门：轨道车租赁和服务部门以及铁路产品部门。铁路车租赁和服务集团部门租赁货运和油罐车；奥里吉",
   "en": "Trinity Industries, Inc. provides railcar products and services under the TrinityRail trade name in North America. The company operates in two segments, Railcar",
-  "at": "2026-12-16T21:20:06.237Z"
+  "at": "2026-12-17T00:50:43.485Z"
  },
  "RPAY": {
-  "ind": "Software - Infrastructure",
-  "desc": "Repay Holdings Corporation, a payments technology company, provides integrated payment processing solutions th",
+  "ind": "软件 - 基础设施",
+  "desc": "Repay Holdings Corporation 是一家支付技术公司，提供集成支付处理解决方案，使消费者和企业能够在美国使用电子支付方式进行支付。它通过两个部门运营：消费者支付部门和商业支付部门。 com",
   "en": "Repay Holdings Corporation, a payments technology company, provides integrated payment processing solutions that enables consumers and businesses to make paymen",
-  "at": "2026-12-16T21:20:07.207Z"
+  "at": "2026-12-17T00:50:44.716Z"
+ },
+ "MLKN": {
+  "ind": "家具、固定装置和电器",
+  "desc": "MillerKnoll, Inc. 在全球范围内研究、设计、制造、销售和分销室内家具。它通过北美合同、国际合同和全球零售部门运营。该公司还提供座椅产品、家具系统、其他独立式家具元素",
+  "en": "MillerKnoll, Inc. researches, designs, manufactures, sells, and distributes interior furnishings worldwide. It operates through North America Contract, Internat",
+  "at": "2026-12-17T00:50:38.536Z"
+ },
+ "REED": {
+  "ind": "饮料 - 非酒精类",
+  "desc": "Reed's, Inc. 在美国和亚太地区从事天然饮料的制造和分销。该公司提供芦苇精酿姜汁啤酒；里德真正的姜汁汽水；芦苇可以喝了；芦苇功能性苏打水；飞锅苏打水；还有维吉尔手工制作的苏打水。我",
+  "en": "Reed's, Inc. engages in the manufacture and distribution of natural beverages in the United States and the Asia-Pacific region. The company offers reed's craft ",
+  "at": "2026-12-17T00:50:39.322Z"
+ },
+ "WVE": {
+  "ind": "生物技术",
+  "desc": "Wave Life Sciences, Inc. 是一家临床阶段生物技术公司，专注于释放核糖核酸 (RNA) 药物改变人类健康的潜力。其 RNA 药物平台 PRISM 结合了 RNA 药物模式、化学创新和对人类遗传学的深",
+  "en": "Wave Life Sciences, Inc., a clinical-stage biotechnology company, focuses on unlocking the potential of ribonucleic acid (RNA) medicines to transform human heal",
+  "at": "2026-12-17T00:50:40.114Z"
  }
 }
