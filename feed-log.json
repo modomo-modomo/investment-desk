@@ -1,13 +1,24 @@
 {
  "meta": {
-  "updated": "2026-12-17",
-  "generated": "2026-12-17T18:10:11.030Z",
+  "updated": "2026-12-18",
+  "generated": "2026-12-18T02:37:15.376Z",
   "newWindowDays": 7,
   "symbols": 42,
-  "items": 2992
+  "items": 3008
  },
  "items": {
   "TSLA.O": [
+   {
+    "id": "oos3qd",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+    "url": "https://www.fool.com/investing/2026/12/17/prediction-2027-will-be-tesla-robotaxi-s-breakout-year-here-s-why/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "预测：2027 年将是特斯拉 Robotaxi 的突破年——原因如下",
+    "new": true
+   },
    {
     "id": "cn5wr1",
     "d": "2026-12-17",
@@ -160,6 +171,94 @@
     "url": "https://www.tikr.com/blog/cathie-wood-brad-gerstner-and-6-other-big-funds-bought-tesla-its-27-below-its-high-bargain-or-trap?ref=yahoofinance&tlnk=yf-261217-6phr333g&.tsrc=rss",
     "first": "2026-12-17",
     "zh": "Cathie Wood、Brad Gerstner 和其他 6 家大基金购买了特斯拉。比最高点低 27%。讨价还价还是陷阱？",
+    "new": true
+   },
+   {
+    "id": "yyi23r",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+    "url": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "特斯拉股价 2026 年将下跌 18%。欧洲可能会在 2027 年提供帮助。",
+    "new": true
+   },
+   {
+    "id": "1v82f4",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
+    "url": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "埃隆·马斯克表示，拥有一辆特斯拉或任何汽车很快将成为可选的",
+    "new": true
+   },
+   {
+    "id": "przeu3",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'",
+    "url": "https://finance.yahoo.com/technology/articles/elon-musks-tesla-cybercab-undercuts-223008308.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "YouTuber 戴夫·李 (Dave Lee) 表示，埃隆·马斯克 (Elon Musk) 的 Tesla Cyber​​cab 在奥斯汀的高峰定价期间比 Uber 便宜了近 70%：“迫不及待地想看看……”",
+    "new": true
+   },
+   {
+    "id": "r4kghg",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue",
+    "url": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "马斯克承诺 2027 年“将会更加狂野”。特斯拉的 Robotaxi 现在必须体现在其收入中",
+    "new": true
+   },
+   {
+    "id": "21nun",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+    "url": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Stellantis 计划闲置北美生产工厂。特斯拉、Rivian 或 Lucid 投资者应该担心吗？",
+    "new": true
+   },
+   {
+    "id": "lnhaw",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening",
+    "url": "https://www.tikr.com/blog/musk-tesla-has-superhuman-vision-a-robotaxi-crash-in-round-rock-gives-tesla-bears-an-opening?ref=yahoofinance&tlnk=yf-261217-653fr3g4&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "马斯克：“特斯拉拥有超人的视力。”圆石的机器人出租车事故为特斯拉熊提供了机会",
+    "new": true
+   },
+   {
+    "id": "r68kqs",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
+    "url": "https://www.tikr.com/blog/tesla-rises-4-as-ai-rally-lifts-nasdaq-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261217-m3gj9g9c&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "人工智能涨势带动纳斯达克指数领先美光财报，特斯拉股价上涨 4%",
+    "new": true
+   },
+   {
+    "id": "shaw91",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Tesla, Not Ford and GM, Would Be the Biggest Beneficiary of a U.S. Ban on Chinese Automakers",
+    "url": "https://www.barchart.com/story/news/9333618/tesla-not-ford-and-gm-would-be-the-biggest-beneficiary-of-a-u-s-ban-on-chinese-automakers?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "特斯拉，而不是福特和通用汽车，将成为美国对中国汽车制造商禁令的最大受益者",
     "new": true
    },
    {
@@ -743,7 +842,7 @@
     "url": "https://www.fool.com/investing/2026/12/11/spacex-tesla-didn-t-merge-history-probably-for-the-best/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SpaceX 和特斯拉没有合并。历史告诉我们，这可能是最好的结果。",
-    "new": true
+    "new": false
    },
    {
     "id": "p4q3s",
@@ -754,7 +853,7 @@
     "url": "https://www.trefis.com/stock/vug/articles/634239/vug-etf-is-down-how-bad-have-its-falls-been/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "VUG 下降 16%。过去的跌倒有多严重？",
-    "new": true
+    "new": false
    },
    {
     "id": "8puvcm",
@@ -765,7 +864,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-cuts-uber-lyft-133118122.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "富国银行削减 Uber、Lyft 对 Tesla、Waymo 机器人出租车对美国共享出行的威胁",
-    "new": true
+    "new": false
    },
    {
     "id": "xonugj",
@@ -776,7 +875,7 @@
     "url": "https://finance.yahoo.com/m/2e852494-2bf5-3a97-b148-5cd8818d400b/tesla-stock-is-having-a.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "特斯拉股票经历了糟糕的一周，但在这个水平上值得买入",
-    "new": true
+    "new": false
    },
    {
     "id": "g1cz7d",
@@ -787,7 +886,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-tesla-inc-130004663.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "投资者热衷于搜索特斯拉公司（TSLA）：以下是您需要了解的内容",
-    "new": true
+    "new": false
    },
    {
     "id": "afuadc",
@@ -798,7 +897,7 @@
     "url": "https://247wallst.com/investing/2026/12/11/musk-calls-off-spacex-tesla-merger-and-spacex-unlocks-102b-while-tesla-faces-china-pressure/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "马斯克取消 SpaceX 与特斯拉的合并，SpaceX 解锁 102B 美元，而特斯拉面临中国压力",
-    "new": true
+    "new": false
    },
    {
     "id": "ero8cq",
@@ -809,7 +908,7 @@
     "url": "https://247wallst.com/investing/2026/12/11/tesla-stock-is-down-18-in-a-week-and-cybercab-couldnt-stop-the-slide/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "特斯拉股价一周下跌 18%，Cyber​​cab 无法阻止跌势",
-    "new": true
+    "new": false
    },
    {
     "id": "uay3qa",
@@ -820,7 +919,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/uber-stock-nears-two-year-low-as-wells-fargo-warns-of-waymo-tesla-competition-downgrades-lyft/cN58eKQR9y9?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "富国银行警告 Waymo 和特斯拉竞争，Uber 股价接近两年低点 — 下调 Lyft 评级",
-    "new": true
+    "new": false
    },
    {
     "id": "ky6sad",
@@ -831,7 +930,7 @@
     "url": "https://investorshub.advfn.com/market-news/article/41664/teslas-driver-assistance-technology-receives-52-support-in-european-survey-ahead-of-potential-eu-approval-vote?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "在欧盟潜在的批准投票之前，特斯拉的驾驶辅助技术在欧洲调查中获得了 52% 的支持",
-    "new": true
+    "new": false
    },
    {
     "id": "h4epe6",
@@ -842,7 +941,7 @@
     "url": "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "华尔街对 SpaceX 与特斯拉合并的失败感到震惊，但证券律师却不以为意",
-    "new": true
+    "new": false
    },
    {
     "id": "tt4h30",
@@ -853,7 +952,7 @@
     "url": "https://www.tikr.com/blog/forget-spacex-tesla-energy-wins-from-colossus-3s-potential-4-billion-megapack-order?ref=yahoofinance&tlnk=yf-261211-5gg9qx68&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "忘记 SpaceX：特斯拉能源从 Colossus 3 潜在的 40 亿美元 Megapack 订单中获胜",
-    "new": true
+    "new": false
    },
    {
     "id": "b5g6e1",
@@ -864,7 +963,7 @@
     "url": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "埃隆·马斯克正在为擎天柱保留特斯拉最好的芯片。这是获胜的供应商。",
-    "new": true
+    "new": false
    },
    {
     "id": "djxb5i",
@@ -1139,7 +1238,7 @@
     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64063555/musk-tesla-payday-spacex-merger?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "埃隆·马斯克还能赚到他 1 万亿美元的特斯拉发薪日吗？这是预测市场的说法",
-    "new": true
+    "new": false
    },
    {
     "id": "hjjzm3",
@@ -1150,7 +1249,7 @@
     "url": "https://www.thestreet.com/automotive/rivians-50-monthly-bet-sends-a-strong-message-to-tesla?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Rivian 每月 50 美元的赌注向特斯拉发出了强烈的信息",
-    "new": true
+    "new": false
    },
    {
     "id": "15hyx7",
@@ -1161,7 +1260,7 @@
     "url": "https://finance.yahoo.com/m/06db142e-ba07-399a-a500-ceef96335f0e/tesla-stock-extends-losing.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "尽管有电池存储的帮助，特斯拉股票仍继续下跌",
-    "new": true
+    "new": false
    },
    {
     "id": "w92n3l",
@@ -1172,7 +1271,7 @@
     "url": "https://www.fool.com/investing/2026/12/10/spacex-and-tesla-just-scrapped-their-merger-why-i-wouldnt-buy-either-stock-right-now/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SpaceX 和特斯拉刚刚取消合并。为什么我现在不会购买任何一支股票。",
-    "new": true
+    "new": false
    },
    {
     "id": "dzj8yd",
@@ -1183,7 +1282,7 @@
     "url": "https://www.tikr.com/blog/tesla-turned-1000-into-33859-in-10-years-even-after-falling-16-since-last-december?ref=yahoofinance&tlnk=yf-261210-pchg3rmj&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "特斯拉在 10 年内将 1,000 美元变成了 28,738 美元，尽管自去年 12 月以来已下跌 30%",
-    "new": true
+    "new": false
    },
    {
     "id": "r07ssm",
@@ -1194,7 +1293,7 @@
     "url": "https://www.tikr.com/blog/musk-says-tesla-is-building-optimus-in-our-image-to-the-robots-we-are-the-gods?ref=yahoofinance&tlnk=yf-261210-54v3m82g&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "马斯克表示，特斯拉正在“按照我们的形象”打造擎天柱。对于机器人来说，“我们就是神”",
-    "new": true
+    "new": false
    },
    {
     "id": "nvrwx0",
@@ -1205,7 +1304,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SpaceX 合并失败后 StoneX 重申买入 特斯拉股价上涨 3.15%",
-    "new": true
+    "new": false
    },
    {
     "id": "dv82c7",
@@ -1216,7 +1315,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "埃隆·马斯克 (Elon Musk) 的兄弟将最后 375,000 美元的苹果股票兑现，换成了特斯拉，而银行却威胁要拿下两家公司",
-    "new": true
+    "new": false
    },
    {
     "id": "b9nkm5",
@@ -1227,7 +1326,7 @@
     "url": "https://finance.yahoo.com/video/rivian-takes-aim-tesla-self-192141353.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Rivian 瞄准特斯拉，推动自动驾驶",
-    "new": true
+    "new": false
    },
    {
     "id": "wbrdz7",
@@ -1238,7 +1337,7 @@
     "url": "https://www.tikr.com/blog/musk-says-tesla-plans-a-driverless-model-y-for-six-or-seven-with-no-steering-wheel-cybercab-seats-two?ref=yahoofinance&tlnk=yf-261210-hj86pr7c&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "马斯克表示，特斯拉计划推出一款可容纳 6 人或 7 人的无人驾驶 Model Y，没有方向盘。 Cyber​​cab 座位 2",
-    "new": true
+    "new": false
    },
    {
     "id": "iuqkit",
@@ -1249,7 +1348,7 @@
     "url": "https://www.tikr.com/blog/teslas-robotaxi-says-miami-cybercab-rides-start-dec-10-its-first-cybercab-city-outside-texas-should-worry-uber?ref=yahoofinance&tlnk=yf-261210-7xr4c3f2&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "特斯拉的 Robotaxi 称迈阿密“网约车出行”将于 12 月 10 日开始。该公司在德克萨斯州以外的第一个网约车城市应该让 Uber 担心",
-    "new": true
+    "new": false
    },
    {
     "id": "o992xz",
@@ -1260,7 +1359,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/tesla-matthews-international-end-dispute-over-dry-battery-electrode-technology-tsla-matw-stock/cN5NBzFR9Ud?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "特斯拉与马修斯国际结束干电池电极技术纠纷 – MATW 股价上涨 20%",
-    "new": true
+    "new": false
    },
    {
     "id": "r404ea",
@@ -1668,108 +1767,20 @@
     "first": "2026-12-09",
     "zh": "为什么 SpaceX 的股价今天上涨（提示：与特斯拉相关）",
     "new": false
-   },
-   {
-    "id": "35fg0s",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Tesla’s China Business Was “at the Epicenter” of the SpaceX Deal’s Collapse, per William Blair. Gary Black Disagrees",
-    "url": "https://www.tikr.com/blog/teslas-china-business-was-at-the-epicenter-of-the-spacex-deals-collapse-per-william-blair-gary-black-disagrees?ref=yahoofinance&tlnk=yf-261208-vmffc5g5&.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "威廉·布莱尔 (William Blair) 表示，特斯拉的中国业务正处于 SpaceX 交易失败的“震中”。加里·布莱克不同意",
-    "new": false
-   },
-   {
-    "id": "or31t9",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia’s Maguire Says",
-    "url": "https://stocktwits.com/news-articles/markets/equity/tesla-space-x-merger-fallout-an-arithmetic-problem-sequoia-s-maguire-says/cN5KcpeR9Hy?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "红杉资本的马奎尔表示，特斯拉与 SpaceX 的合并后果是一个算术问题",
-    "new": false
-   },
-   {
-    "id": "syjmpv",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Tesla Is Selling a $29,990 Robotaxi With a $299 Monthly Fee. Here's the Math That Matters for Shareholders.",
-    "url": "https://www.fool.com/investing/2026/12/08/tesla-is-selling-a-29990-robotaxi-with-a-299-monthly-fee-heres-the-math-that-matters-for-shareholders/?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Tesla 正在销售价值 29,999 美元的 Robotaxi，月费为 299 美元。这是对股东来说重要的数学。",
-    "new": false
-   },
-   {
-    "id": "5jhbym",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
-    "url": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow%27s.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "今日股市：道琼斯指数涨幅超过 300 点；网络安全公司展翅高飞",
-    "new": false
-   },
-   {
-    "id": "glyirg",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "SpaceX’s 180-Day Lockup Ends: $102 Billion of Stock Can Trade Tomorrow, Days After Tesla Merger Talks Died",
-    "url": "https://www.tikr.com/blog/spacexs-180-day-lockup-ends-102-billion-of-stock-can-trade-tomorrow-days-after-tesla-merger-talks-died?ref=yahoofinance&tlnk=yf-261208-q72qh6gm&.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "SpaceX 180 天禁售期结束：特斯拉合并谈判结束几天后，价值 1020 亿美元的股票明天可以交易",
-    "new": false
-   },
-   {
-    "id": "83ysx4",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
-    "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-micron%2C-spacex%2C.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Nvidia、Micron、SpaceX、Tesla、Charter、Toll Brothers 以及更多解释当今市场的股票",
-    "new": false
-   },
-   {
-    "id": "ry1z1g",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-    "url": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes-as.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "当太空部队利用 SpaceX 和火箭实验室执行任务时，马斯克开玩笑说合并。 ARK 购买 SPCX 股票。",
-    "new": false
-   },
-   {
-    "id": "9qqlsy",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-talks-collapse-210820615.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "特斯拉与 SpaceX 合并谈判破裂——丹·艾夫斯仍预计在某个时候达成交易",
-    "new": false
-   },
-   {
-    "id": "yq4fzz",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "The Tesla-SpaceX Merger Is Delayed, Not Dead. What It Means for Both Stocks.",
-    "url": "https://finance.yahoo.com/m/650d98de-fcd2-3f6e-8f1d-83dccd226d0c/the-tesla-spacex-merger-is.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "特斯拉与 SpaceX 的合并是被推迟了，但并没有结束。这对两只股票意味着什么。",
-    "new": false
    }
   ],
   "META.O": [
+   {
+    "id": "k1fmdv",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/saas-apocalypse-real-joseph-carlson-013007986.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "“SaaS 末日是真实的”：Joseph Carlson 抛弃 Salesforce、Intuit，收购价值 186,000 美元的 Meta",
+    "new": true
+   },
    {
     "id": "n4vvq9",
     "d": "2026-12-17",
@@ -1966,6 +1977,116 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/cummins-cmi-slipped-earnings-miss-142550929.html?.tsrc=rss",
     "first": "2026-12-17",
     "zh": "尽管提高了全年指引，康明斯 (CMI) 仍因盈利未达预期而下滑",
+    "new": true
+   },
+   {
+    "id": "1tzvoq",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
+    "url": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Meta 的 Alexandr Wang 推出了受沙丘启发的 Muse Video 2，为事情增添了色彩",
+    "new": true
+   },
+   {
+    "id": "sljdqf",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Return on Invested Capital “Moves to the Forefront” in 2027, per Eric Sheridan. Meta and Microsoft Have to Show It",
+    "url": "https://www.tikr.com/blog/return-on-invested-capital-moves-to-the-forefront-in-2027-per-eric-sheridan-meta-and-microsoft-have-to-show-it?ref=yahoofinance&tlnk=yf-261217-p824mpcc&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "埃里克·谢里丹 (Eric Sheridan) 表示，2027 年投资资本回报率将“跻身前列”。 Meta 和微软必须展示这一点",
+    "new": true
+   },
+   {
+    "id": "4veidr",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Meta Quest Expands 3D Film Offerings Via NBCU Partnership",
+    "url": "https://www.mediapost.com/publications/article/420190/meta-quest-expands-3d-film-offerings-via-nbcu-part.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Meta Quest 通过 NBCU 合作扩大 3D 电影产品",
+    "new": true
+   },
+   {
+    "id": "ysz9wz",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Meta Reportedly Plans To Float Enterprise Version Of Muse AI In First Half Of 2027",
+    "url": "https://stocktwits.com/news-articles/markets/equity/meta-plans-to-float-enterprise-version-of-muse-ai-in-first-half-of-2027/cNdctgORa2D?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "据报道，Meta 计划于 2027 年上半年推出 Muse AI 企业版",
+    "new": true
+   },
+   {
+    "id": "tup42g",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Market Chatter: Meta Platforms to Launch Enterprise Version of Muse Assistant in H1 2027",
+    "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-platforms-launch-201842842.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "市场热议：Meta 平台将于 2027 年上半年推出 Muse Assistant 企业版",
+    "new": true
+   },
+   {
+    "id": "4y71t7",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Meta Has 55 Buy Ratings and Just One Sell, and It’s Up 10% in a Month. Here’s What Wall Street Expects",
+    "url": "https://247wallst.com/investing/2026/12/17/meta-has-55-buy-ratings-and-just-one-sell-and-its-up-10-in-a-month-heres-what-wall-street-expects/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Meta 有 55 个买入评级，只有一个卖出评级，一个月内上涨了 10%。这是华尔街的期望",
+    "new": true
+   },
+   {
+    "id": "erie3n",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Meta Will Give Employees Monthly AI Token Budgets Starting in January",
+    "url": "https://247wallst.com/investing/2026/12/17/meta-will-give-employees-monthly-ai-token-budgets-starting-in-january/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Meta 将从一月份开始为员工提供每月 AI 代币预算",
+    "new": true
+   },
+   {
+    "id": "rynfk4",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Opinion: Nvidia Has “the Best Chip in the World” at 9.6x Forward Earnings, per David Katz. Time to Buy?",
+    "url": "https://www.tikr.com/blog/opinion-nvidia-has-the-best-chip-in-the-world-at-9-6x-forward-earnings-per-david-katz-time-to-buy?ref=yahoofinance&tlnk=yf-261217-hwf5m5h2&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "观点：根据 David Katz 的说法，Nvidia 拥有“世界上最好的芯片”，远期收益为 9.6 倍。是时候购买了吗？",
+    "new": true
+   },
+   {
+    "id": "1t8yv8",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ftc-doj-tighten-antitrust-oversight-225350075.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "联邦贸易委员会和司法部加强对反向收购雇佣交易的反垄断监管",
+    "new": true
+   },
+   {
+    "id": "4tcexh",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Embecta to Participate at the J.P. Morgan 2027 Healthcare Conference",
+    "url": "https://finance.yahoo.com/healthcare/articles/embecta-participate-j-p-morgan-220000398.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Embecta 将参加摩根大通 2027 年医疗保健会议",
     "new": true
    },
    {
@@ -2571,7 +2692,7 @@
     "url": "https://finance.yahoo.com/video/why-meta-win-ai-agent-120000739.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "为什么 Meta 将赢得人工智能代理竞赛",
-    "new": true
+    "new": false
    },
    {
     "id": "p4q3s",
@@ -2582,7 +2703,7 @@
     "url": "https://www.trefis.com/stock/vug/articles/634239/vug-etf-is-down-how-bad-have-its-falls-been/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "VUG 下降 16%。过去的跌倒有多严重？",
-    "new": true
+    "new": false
    },
    {
     "id": "jizs1c",
@@ -2593,7 +2714,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-meta-platforms-130005159.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "投资者热衷搜索 Meta Platforms, Inc. (META)：以下是您需要了解的内容",
-    "new": true
+    "new": false
    },
    {
     "id": "oqz1xw",
@@ -2604,7 +2725,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-top-internet-picks-2027-125142320.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "这些是摩根大通 2027 年的最佳互联网选择",
-    "new": true
+    "new": false
    },
    {
     "id": "kofbsy",
@@ -2615,7 +2736,7 @@
     "url": "https://247wallst.com/investing/2026/12/11/meta-is-closing-whatsapp-to-outside-ai-assistants-who-loses-and-what-meta-gains/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Meta 正在向外部 AI 助手关闭 WhatsApp。谁失去了什么，元获得了什么。",
-    "new": true
+    "new": false
    },
    {
     "id": "x2w4kj",
@@ -2626,7 +2747,7 @@
     "url": "https://www.tikr.com/blog/oracles-valuation-is-too-cheap-to-ignore-says-truist-its-credit-swaps-disagree?ref=yahoofinance&tlnk=yf-261211-76rghmp8&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Truist 表示，甲骨文的“估值太便宜，不容忽视”。其信用互换不同意",
-    "new": true
+    "new": false
    },
    {
     "id": "mtm2ov",
@@ -2637,7 +2758,7 @@
     "url": "https://www.tikr.com/blog/jim-cramer-hyperscalers-use-broadcom-and-marvell-so-they-dont-have-to-buy-expensive-chips-from-nvidia?ref=yahoofinance&tlnk=yf-261211-6j2rh9fg&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Jim Cramer：超大规模企业使用 Broadcom 和 Marvell，因此他们“不必从 Nvidia 购买昂贵的芯片”",
-    "new": true
+    "new": false
    },
    {
     "id": "5wvot3",
@@ -2648,7 +2769,7 @@
     "url": "https://investorshub.advfn.com/market-news/article/41666/anthropic-raises-ai-risk-assessments-and-delays-next-advanced-model-as-ceo-questions-industry-safety-approaches?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "由于首席执行官质疑行业安全方法，Anthropic 提高了人工智能风险评估并推迟了下一个高级模型",
-    "new": true
+    "new": false
    },
    {
     "id": "zapf2v",
@@ -2659,7 +2780,7 @@
     "url": "https://www.tikr.com/blog/chatgpts-token-cost-per-user-is-about-2-a-year-down-from-300-per-emad-mostaque-ai-margins-win?ref=yahoofinance&tlnk=yf-261211-pqwwj4m3&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "根据 Emad Mostaque 的说法，ChatGPT 每用户的代币成本从每年 300 美元下降到“约 2 美元”。人工智能利润获胜",
-    "new": true
+    "new": false
    },
    {
     "id": "i7fqdn",
@@ -2670,7 +2791,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-bears-will-rule-in-nvidia-led-category-5-hurricane-of-ai-trade-flags-msft-amzn-meta-googl-stock-as-winners/cN58av9R9yk?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "丹·艾夫斯 (Dan Ives) 表示，空头将在 Nvidia 主导的人工智能贸易“5 类飓风”中占据主导地位，并将 MSFT、AMZN、META、GOOGL 股票视为赢家",
-    "new": true
+    "new": false
    },
    {
     "id": "saod9g",
@@ -2681,7 +2802,7 @@
     "url": "https://247wallst.com/investing/2026/12/11/after-a-70-crash-leopold-aschenbrenners-5-6-stake-makes-nebius-a-buy-under-95/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "股价暴跌 70% 后，利奥波德·阿申布伦纳 (Leopold Aschenbrenner) 持有 5.6% 的股份，使 Nebius 的买入价低于 95 美元",
-    "new": true
+    "new": false
    },
    {
     "id": "uy4i7m",
@@ -2692,7 +2813,7 @@
     "url": "https://finance.yahoo.com/m/87915f0e-0f3a-3dda-a9fa-4d882dd7b085/can-meta-bring-back-the-buzz.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Meta 能否重振 Muse AI 的热潮？扎克伯格的目光扩张",
-    "new": true
+    "new": false
    },
    {
     "id": "em21gr",
@@ -2945,7 +3066,7 @@
     "url": "https://www.fool.com/investing/2026/12/10/meta-s-2-for-1-stock-split-arrives-in-january-is-it-a-buy-before-2026-is-over/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Meta 的 2 换 1 股票分割将于一月份实施。是在 2026 年结束之前买入吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "bzbogj",
@@ -2956,7 +3077,7 @@
     "url": "https://finance.yahoo.com/video/googles-smart-glasses-worthy-rival-214053598.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "谷歌新款智能眼镜可与 Meta 雷朋眼镜媲美",
-    "new": true
+    "new": false
    },
    {
     "id": "jispyr",
@@ -2967,7 +3088,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-rise-2-12-200631687.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "尽管欧盟法院败诉且英国 WhatsApp 人工智能调查出现新进展，Meta 股票仍上涨 2.12%",
-    "new": true
+    "new": false
    },
    {
     "id": "rcq6s1",
@@ -2978,7 +3099,7 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/metas-muse-ember-1-1-183500417.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Meta 的 Muse Ember 1.1 在 DualEntry 会计 AI 基准上与 OpenAI 的 GPT-6.1 Sol 相匹配，每次运行费用为 64 美分",
-    "new": true
+    "new": false
    },
    {
     "id": "d5gjht",
@@ -2989,7 +3110,7 @@
     "url": "https://www.thestreet.com/investing/stocks/elon-musk-stark-signal-meta-stock-investors?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "埃隆·马斯克向 Meta 股票投资者发出严厉信号",
-    "new": true
+    "new": false
    },
    {
     "id": "qqicab",
@@ -3000,7 +3121,7 @@
     "url": "https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Meta Lab 开设美国商城体验店",
-    "new": true
+    "new": false
    },
    {
     "id": "2mns6f",
@@ -3011,7 +3132,7 @@
     "url": "https://www.proactiveinvestors.com/companies/news/1103349/meta-s-muse-ai-app-gains-momentum-after-eu-expansion-jefferies-says-1103349.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "杰富瑞表示，Meta 的 Muse AI 应用在欧盟扩张后势头强劲",
-    "new": true
+    "new": false
    },
    {
     "id": "a4xbov",
@@ -3022,7 +3143,7 @@
     "url": "https://www.tikr.com/blog/musk-credits-meta-with-niagara-falls-levels-of-free-cash-flow-can-it-fund-its-ai-build-without-debt?ref=yahoofinance&tlnk=yf-261210-qpqf8rcm&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "马斯克将“尼亚加拉自由现金流水平下降”归功于 Meta。它可以在没有债务的情况下为其人工智能建设提供资金吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "fm3vfu",
@@ -3033,7 +3154,7 @@
     "url": "https://www.tikr.com/blog/open-source-models-went-from-10-of-tokens-to-80-of-tokens-per-a-top-investor-bad-news-for-anthropic?ref=yahoofinance&tlnk=yf-261210-f9c43qq4&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "据一位顶级投资者称，开源模型“从占代币的 10% 上升到占代币的 80%”。人类的坏消息",
-    "new": true
+    "new": false
    },
    {
     "id": "7frzos",
@@ -3044,7 +3165,7 @@
     "url": "https://finance.yahoo.com/media-advertising/articles/wedbush-sees-major-upside-applovin-201000547.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "尽管存在风险，韦德布什认为 AppLovin 股票仍将大幅上涨",
-    "new": true
+    "new": false
    },
    {
     "id": "y8sodm",
@@ -3055,7 +3176,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/dow-sinks-over-1-200-points-as-ai-trade-unravels-rate-hike-concerns-hurt-sentiment-musk-says-debt-crisis-already-here/cN5NJMnR9Ub?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "随着人工智能贸易的解体，道琼斯指数下跌超过 1,200 点，加息担忧损害了市场情绪——马斯克称债务危机“已经到来”",
-    "new": true
+    "new": false
    },
    {
     "id": "ifz8i5",
@@ -3066,7 +3187,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia 作为董事会问题：Vinson & Elkins 合伙人 Zach Swartz 在纳斯达克现场直播",
-    "new": true
+    "new": false
    },
    {
     "id": "u5lk4i",
@@ -3407,127 +3528,6 @@
     "url": "https://www.tikr.com/blog/jim-chanos-coreweave-spends-approximately-4-to-add-a-dollar-of-revenue-cheaper-loans-dont-fix-that?ref=yahoofinance&tlnk=yf-261208-q8wmvxj3&.tsrc=rss",
     "first": "2026-12-08",
     "zh": "Jim Chanos：CoreWeave 花费“大约 4 美元”来增加一美元的收入。更便宜的贷款并不能解决这个问题",
-    "new": false
-   },
-   {
-    "id": "8q54u4",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/15-internet-stocks-9t-market-120607988.html?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "15 只互联网股票，市值 9T 美元：Stifel 表示现在应该购买的 4 只首选股票",
-    "new": false
-   },
-   {
-    "id": "mukk7w",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
-    "url": "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Meta 的 Muse Ember 1.1 与 Anthropic 的 Haiku 和 OpenAI 的 GPT-6 相比如何",
-    "new": false
-   },
-   {
-    "id": "m1c1t2",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "“Do You Really Need an iPhone Anymore?” Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
-    "url": "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "“你真的还需要 iPhone 吗？” M.G. 问道西格勒。苹果正在考虑为人工智能代理建立应用程序商店",
-    "new": false
-   },
-   {
-    "id": "zexpe0",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "AppLovin Soars 10% on Stifel Top-Pick Call as CEO Touts Model Update: “A New Period of Prosperity”",
-    "url": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity?ref=yahoofinance&tlnk=yf-261208-c7fpwp95&.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "AppLovin 在 Stifel 首选电话中飙升 10%，首席执行官吹捧模型更新：“繁荣的新时期”",
-    "new": false
-   },
-   {
-    "id": "zba7rr",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Meta Stocks Climb 3.98% as Muse AI Agent Launches Across the European Union",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-climb-3-98-183714757.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Muse AI Agent 在欧盟推出，Meta 股价上涨 3.98%",
-    "new": false
-   },
-   {
-    "id": "ausjsf",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock",
-    "url": "https://247wallst.com/investing/2026/12/08/meta-wants-10-of-amd-that-alone-is-a-compelling-reason-to-buy-the-stock/?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Meta想要持有AMD 10%的股份。仅此一点就是购买股票的令人信服的理由",
-    "new": false
-   },
-   {
-    "id": "z3okxl",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Citi Sees 39% Upside In META Stock As Muse Reaches 36 Markets — Calls AI Agent Key Share Catalyst",
-    "url": "https://stocktwits.com/news-articles/markets/equity/citi-sees-39-upside-in-meta-stock-as-muse-reaches-36-markets-calls-ai-agent-key-share-catalyst/cN50weOR9Hq?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "随着 Muse 进入 36 个市场，花旗预计 META 股票将上涨 39% — 称 AI 代理为关键份额催化剂",
-    "new": false
-   },
-   {
-    "id": "k6iv7o",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Amdocs Limited Files Fiscal 2026 Annual Report",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/amdocs-limited-files-fiscal-2026-211500071.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Amdocs Limited 提交 2026 财年年度报告",
-    "new": false
-   },
-   {
-    "id": "areca5",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
-    "url": "https://finance.yahoo.com/technology/ai/articles/intellicheck-appoints-former-google-privacy-210500996.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Intellicheck 任命前 Google 隐私和数据保护主管 Rob Leathern 为董事会成员",
-    "new": false
-   },
-   {
-    "id": "e5zgmr",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagrees",
-    "url": "https://www.tikr.com/blog/stifels-550-target-says-applovins-selloff-went-too-far-a-short-seller-disagrees?ref=yahoofinance&tlnk=yf-261208-942jvjp9&.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Stifel 的 550 美元目标表明 AppLovin 的抛售太过分了。卖空者不同意",
-    "new": false
-   },
-   {
-    "id": "o022b1",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Sector Update: Tech Stocks Mixed Tuesday Afternoon",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-tuesday-182725780.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "行业动态：周二下午科技股涨跌互现",
     "new": false
    }
   ],
@@ -3871,7 +3871,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-iren-in-focus-broadcom-says-it-won-t-pursue-standalone-neocloud-deals-unless-top-5-chip-customers-are-behind-demand/cN5FxuNR9UY?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "CRWV、NBIS、IREN 成为焦点：博通表示，除非前 5 名芯片客户满足需求，否则不会寻求独立的 Neocloud 交易",
-    "new": true
+    "new": false
    },
    {
     "id": "x7535",
@@ -3882,7 +3882,7 @@
     "url": "https://www.tikr.com/blog/jim-cramer-neoclouds-are-the-most-endangered-in-ai-coreweave-and-nebius-have-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261210-g8498vv9&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Jim Cramer：Neoclouds 是人工智能领域“最濒危的”。 CoreWeave 和 Nebius 无处可藏",
-    "new": true
+    "new": false
    },
    {
     "id": "kb8qku",
@@ -3893,7 +3893,7 @@
     "url": "https://www.tikr.com/blog/ai-could-see-a-lot-of-failure-in-the-sector-probably-up-to-coreweave-without-systemic-damage-per-cnbcs-peterson?ref=yahoofinance&tlnk=yf-261211-w84w26cp&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "据 CNBC 的 Peterson 报道，人工智能可能会看到“该领域的很多失败，可能是 CoreWeave 造成的”，而不会造成系统性损害",
-    "new": true
+    "new": false
    },
    {
     "id": "x6xpsl",
@@ -3904,7 +3904,7 @@
     "url": "https://www.tikr.com/blog/debt-funded-ai-build-out-is-much-more-sensitive-to-interest-rate-hikes-per-diane-swonk-oracle-and-coreweave-feel-it-first?ref=yahoofinance&tlnk=yf-261211-mq6qx35v&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Diane Swonk 表示，债务资助的人工智能建设“对利率上涨更加敏感”。 Oracle 和 CoreWeave 首先感受一下",
-    "new": true
+    "new": false
    },
    {
     "id": "ofebmv",
@@ -3915,7 +3915,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-taking-another-031637118.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "应用数字公司 (APLD) 再次遭受打击。这是发生的事情",
-    "new": true
+    "new": false
    },
    {
     "id": "70pq83",
@@ -4113,7 +4113,7 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia 警告 Neocloud 风险，CoreWeave、Nebius 和 Iren 股价下跌",
-    "new": true
+    "new": false
    },
    {
     "id": "19ro7s",
@@ -4124,7 +4124,7 @@
     "url": "https://www.barchart.com/story/news/9229272/a-228-payout-for-iren-stock-is-a-more-plausible-outcome-than-you-might-think?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "IREN 股票 228% 的派息比您想象的更合理",
-    "new": true
+    "new": false
    },
    {
     "id": "xrp51p",
@@ -4135,7 +4135,7 @@
     "url": "https://www.thestreet.com/investing/stocks/nvidia-sends-warning-on-coreweave-stock-after-bank-of-america-nod?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "美国银行点头后 Nvidia 对 CoreWeave 股票发出警告",
-    "new": true
+    "new": false
    },
    {
     "id": "1su7eo",
@@ -5743,7 +5743,7 @@
     "url": "https://247wallst.com/investing/2026/12/11/after-a-70-crash-leopold-aschenbrenners-5-6-stake-makes-nebius-a-buy-under-95/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "股价暴跌 70% 后，利奥波德·阿申布伦纳 (Leopold Aschenbrenner) 持有 5.6% 的股份，使 Nebius 的买入价低于 95 美元",
-    "new": true
+    "new": false
    },
    {
     "id": "x7535",
@@ -5754,7 +5754,7 @@
     "url": "https://www.tikr.com/blog/jim-cramer-neoclouds-are-the-most-endangered-in-ai-coreweave-and-nebius-have-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261210-g8498vv9&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Jim Cramer：Neoclouds 是人工智能领域“最濒危的”。 CoreWeave 和 Nebius 无处可藏",
-    "new": true
+    "new": false
    },
    {
     "id": "uwy2h9",
@@ -5765,7 +5765,7 @@
     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-stabilizes-as-chip-sector-attempts-rebound-141557916.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "随着芯片行业试图反弹，英伟达股价企稳",
-    "new": true
+    "new": false
    },
    {
     "id": "jm478t",
@@ -5776,7 +5776,7 @@
     "url": "https://www.trefis.com/stock/ant/articles/633672/anthropic-stock-at-116-as-its-44-6-billion-builder-pauses-buy-or-sell/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Anthropic 的股价为 116 美元，其 446 亿美元的建造商暂停了运营。买还是卖？",
-    "new": true
+    "new": false
    },
    {
     "id": "kb8qku",
@@ -5787,7 +5787,7 @@
     "url": "https://www.tikr.com/blog/ai-could-see-a-lot-of-failure-in-the-sector-probably-up-to-coreweave-without-systemic-damage-per-cnbcs-peterson?ref=yahoofinance&tlnk=yf-261211-w84w26cp&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "据 CNBC 的 Peterson 报道，人工智能可能会看到“该领域的很多失败，可能是 CoreWeave 造成的”，而不会造成系统性损害",
-    "new": true
+    "new": false
    },
    {
     "id": "e3ozci",
@@ -5798,7 +5798,7 @@
     "url": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "对于焦虑的人工智能行业来说，美联储加息可能是最糟糕的时刻",
-    "new": true
+    "new": false
    },
    {
     "id": "pxgwto",
@@ -6018,7 +6018,7 @@
     "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nscale 开始在数据中心“管理缩减” Anthropic 承诺投入 45B 美元",
-    "new": true
+    "new": false
    },
    {
     "id": "hq0ptn",
@@ -6029,7 +6029,7 @@
     "url": "https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Vertiv 股价下跌 8%，Nebius 股价下跌，因 Nvidia 警告人工智能数据中心建设者延迟",
-    "new": true
+    "new": false
    },
    {
     "id": "5gzy73",
@@ -6040,7 +6040,7 @@
     "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia、Broadcom、Anthropic、Nebius、Ciena 以及更多解释当今市场的股票",
-    "new": true
+    "new": false
    },
    {
     "id": "3h62t5",
@@ -6051,7 +6051,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-stock-may-210853629.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nebius Group (NBIS) 股价因新的人工智能合作伙伴扩张而显得合理",
-    "new": true
+    "new": false
    },
    {
     "id": "rbbf7t",
@@ -6062,7 +6062,7 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia 警告 Neocloud 风险，CoreWeave、Nebius 和 Iren 股价下跌",
-    "new": true
+    "new": false
    },
    {
     "id": "82fsql",
@@ -6073,7 +6073,7 @@
     "url": "https://blockspace.media/podcast/elons-warning-for-neoclouds-nebius-pa-data-center-delay-strategys-strc-blunder/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Elon 对 Neoclouds 的警告、Nebius 的 PA 数据中心延迟、Strategy 的 STRC 错误",
-    "new": true
+    "new": false
    },
    {
     "id": "hvdd3r",
@@ -6084,7 +6084,7 @@
     "url": "https://www.fool.com/investing/2026/12/10/elon-musk-just-warned-that-ai-data-center-money-is-running-out-are-nebius-and-coreweave-stocks-in-trouble/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "埃隆·马斯克 (Elon Musk) 刚刚警告称，人工智能数据中心的资金即将耗尽。 Nebius 和 CoreWeave 股票有麻烦吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "cwvano",
@@ -6095,7 +6095,7 @@
     "url": "https://247wallst.com/investing/2026/12/10/nebius-drops-7-and-is-down-34-in-a-month-as-nscales-paused-west-virginia-data-center-puts-ai-cloud-funding-in-focus/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nebius 股价下跌 7%，一个月内下跌 34%，因 Nscale 暂停的西弗吉尼亚数据中心将人工智能云资金聚焦",
-    "new": true
+    "new": false
    },
    {
     "id": "1yzlm",
@@ -6106,7 +6106,7 @@
     "url": "https://www.tikr.com/blog/nebius-sinks-7-as-nvidia-flags-neocloud-financing-delays-cramer-says-the-winnowing-out-is-beginning?ref=yahoofinance&tlnk=yf-261210-w6fr7w9q&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia 表示 Neocloud 融资延迟，Nebius 股价下跌 7%：Cramer 表示“筛选已经开始”",
-    "new": true
+    "new": false
    },
    {
     "id": "7c940x",
@@ -6117,7 +6117,7 @@
     "url": "https://www.tikr.com/blog/nebius-ir-head-on-nvidia-theres-no-guarantees-backstop-revenue-share-nvidias-10-q-can-check-that?ref=yahoofinance&tlnk=yf-261210-c9jg34f5&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nebius 的 IR 主管对 Nvidia 表示：“没有任何保证、支持、收入分成。” Nvidia 的 10-Q 可以检查这一点",
-    "new": true
+    "new": false
    },
    {
     "id": "xrp51p",
@@ -6128,7 +6128,7 @@
     "url": "https://www.thestreet.com/investing/stocks/nvidia-sends-warning-on-coreweave-stock-after-bank-of-america-nod?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "美国银行点头后 Nvidia 对 CoreWeave 股票发出警告",
-    "new": true
+    "new": false
    },
    {
     "id": "q7csvc",
@@ -6139,7 +6139,7 @@
     "url": "https://www.tikr.com/blog/michael-dells-stake-in-dell-has-lost-62-billion-since-september-he-had-already-halved-his-class-c-shares?ref=yahoofinance&tlnk=yf-261210-8h223p29&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "自 9 月份以来，迈克尔·戴尔 (Michael Dell) 持有的戴尔股份已损失 620 亿美元。他已经将 C 类股票减半",
-    "new": true
+    "new": false
    },
    {
     "id": "gayxdq",
@@ -7178,6 +7178,39 @@
     "new": true
    },
    {
+    "id": "reh8gx",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "The AI trade is back as funding fears ease",
+    "url": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "随着资金担忧缓解，人工智能行业卷土重来",
+    "new": true
+   },
+   {
+    "id": "sq2gf9",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "For Friday: Triple Witching Volume, Anthropic Joins Nasdaq-100",
+    "url": "https://finance.yahoo.com/m/3185c580-004d-3c2a-b636-1ad99819878a/for-friday%3A-triple-witching.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "周五：三重巫术成交量，Anthropic 加入纳斯达克 100 指数",
+    "new": true
+   },
+   {
+    "id": "gusw9f",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Nvidia to 'Gamma': The Forces Driving the S&P 500's 3% Rally",
+    "url": "https://finance.yahoo.com/m/0eb15c44-8d49-3ce2-b754-b5f30d1c903a/nvidia-to-%27gamma%27%3A-the-forces.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Nvidia 到“Gamma”：推动标准普尔 500 指数上涨 3% 的力量",
+    "new": true
+   },
+   {
     "id": "9qe70g",
     "d": "2026-12-16",
     "type": "news",
@@ -7692,7 +7725,7 @@
     "url": "https://www.fool.com/investing/2026/12/11/is-coreweave-a-comeback-candidate-for-2027/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "CoreWeave 是 2027 年卷土重来的候选者吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "wtlpp4",
@@ -7703,7 +7736,7 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-crwv-45-billion-data-121827274.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "CoreWeave (CRWV) 和 450 亿美元的数据中心暂停了人工智能融资",
-    "new": true
+    "new": false
    },
    {
     "id": "kb8qku",
@@ -7714,7 +7747,7 @@
     "url": "https://www.tikr.com/blog/ai-could-see-a-lot-of-failure-in-the-sector-probably-up-to-coreweave-without-systemic-damage-per-cnbcs-peterson?ref=yahoofinance&tlnk=yf-261211-w84w26cp&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "据 CNBC 的 Peterson 报道，人工智能可能会看到“该领域的很多失败，可能是 CoreWeave 造成的”，而不会造成系统性损害",
-    "new": true
+    "new": false
    },
    {
     "id": "1t997w",
@@ -7725,7 +7758,7 @@
     "url": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "由于建筑商暂停，CoreWeave 股价下跌 6%。下一个是谁？",
-    "new": true
+    "new": false
    },
    {
     "id": "x6xpsl",
@@ -7736,7 +7769,7 @@
     "url": "https://www.tikr.com/blog/debt-funded-ai-build-out-is-much-more-sensitive-to-interest-rate-hikes-per-diane-swonk-oracle-and-coreweave-feel-it-first?ref=yahoofinance&tlnk=yf-261211-mq6qx35v&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Diane Swonk 表示，债务资助的人工智能建设“对利率上涨更加敏感”。 Oracle 和 CoreWeave 首先感受一下",
-    "new": true
+    "new": false
    },
    {
     "id": "bw0ns6",
@@ -7747,7 +7780,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-iren-in-focus-broadcom-says-it-won-t-pursue-standalone-neocloud-deals-unless-top-5-chip-customers-are-behind-demand/cN5FxuNR9UY?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "CRWV、NBIS、IREN 成为焦点：博通表示，除非前 5 名芯片客户满足需求，否则不会寻求独立的 Neocloud 交易",
-    "new": true
+    "new": false
    },
    {
     "id": "x7535",
@@ -7758,7 +7791,7 @@
     "url": "https://www.tikr.com/blog/jim-cramer-neoclouds-are-the-most-endangered-in-ai-coreweave-and-nebius-have-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261210-g8498vv9&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Jim Cramer：Neoclouds 是人工智能领域“最濒危的”。 CoreWeave 和 Nebius 无处可藏",
-    "new": true
+    "new": false
    },
    {
     "id": "8e9n4y",
@@ -7769,7 +7802,7 @@
     "url": "https://www.tikr.com/blog/99-upside-for-nvidia-cantor-fitzgerald-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261210-pmqmmcfw&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "NVIDIA 的上涨空间高达 99%？康托·菲茨杰拉德 (Cantor Fitzgerald) 是这么认为的，原因如下",
-    "new": true
+    "new": false
    },
    {
     "id": "jm478t",
@@ -7780,7 +7813,7 @@
     "url": "https://www.trefis.com/stock/ant/articles/633672/anthropic-stock-at-116-as-its-44-6-billion-builder-pauses-buy-or-sell/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Anthropic 的股价为 116 美元，其 446 亿美元的建造商暂停了运营。买还是卖？",
-    "new": true
+    "new": false
    },
    {
     "id": "saod9g",
@@ -7791,7 +7824,7 @@
     "url": "https://247wallst.com/investing/2026/12/11/after-a-70-crash-leopold-aschenbrenners-5-6-stake-makes-nebius-a-buy-under-95/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "股价暴跌 70% 后，利奥波德·阿申布伦纳 (Leopold Aschenbrenner) 持有 5.6% 的股份，使 Nebius 的买入价低于 95 美元",
-    "new": true
+    "new": false
    },
    {
     "id": "e3ozci",
@@ -7802,7 +7835,7 @@
     "url": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "对于焦虑的人工智能行业来说，美联储加息可能是最糟糕的时刻",
-    "new": true
+    "new": false
    },
    {
     "id": "af4bkw",
@@ -8077,7 +8110,7 @@
     "url": "https://www.thestreet.com/investing/stocks/nvidia-sends-warning-on-coreweave-stock-after-bank-of-america-nod?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "美国银行点头后 Nvidia 对 CoreWeave 股票发出警告",
-    "new": true
+    "new": false
    },
    {
     "id": "la7sbv",
@@ -8088,7 +8121,7 @@
     "url": "https://www.tikr.com/blog/riot-platforms-falls-5-mara-down-7-as-bitcoin-slips-below-50000-after-hawkish-fed?ref=yahoofinance&tlnk=yf-261210-vqhf9qj6&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "鹰派美联储施压后比特币跌破 50,000 美元，Riot 平台下跌 5%，MARA 下跌 7%",
-    "new": true
+    "new": false
    },
    {
     "id": "rbbf7t",
@@ -8099,7 +8132,7 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia 警告 Neocloud 风险，CoreWeave、Nebius 和 Iren 股价下跌",
-    "new": true
+    "new": false
    },
    {
     "id": "db274t",
@@ -8110,7 +8143,7 @@
     "url": "https://www.tikr.com/blog/coreweave-sinks-5-as-nvidia-flags-neocloud-financing-delays-cramer-calls-neoclouds-the-most-endangered?ref=yahoofinance&tlnk=yf-261210-7r2gjfwf&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia 表示 Neocloud 融资延迟，CoreWeave 股价下跌 5%：Cramer 称 Neoclouds“最濒危”",
-    "new": true
+    "new": false
    },
    {
     "id": "hvdd3r",
@@ -8121,7 +8154,7 @@
     "url": "https://www.fool.com/investing/2026/12/10/elon-musk-just-warned-that-ai-data-center-money-is-running-out-are-nebius-and-coreweave-stocks-in-trouble/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "埃隆·马斯克 (Elon Musk) 刚刚警告称，人工智能数据中心的资金即将耗尽。 Nebius 和 CoreWeave 股票有麻烦吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "53nljs",
@@ -8132,7 +8165,7 @@
     "url": "https://www.tikr.com/blog/musk-says-the-data-center-debt-crisis-is-already-here-thats-bad-news-for-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261210-422p45hf&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "马斯克表示数据中心债务危机“已经到来”。这对 CoreWeave 和 Nebius 来说是个坏消息",
-    "new": true
+    "new": false
    },
    {
     "id": "hq0ptn",
@@ -8143,7 +8176,7 @@
     "url": "https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Vertiv 股价下跌 8%，Nebius 股价下跌，因 Nvidia 警告人工智能数据中心建设者延迟",
-    "new": true
+    "new": false
    },
    {
     "id": "7sjqky",
@@ -8154,7 +8187,7 @@
     "url": "https://www.telegraph.co.uk/business/2026/12/10/us-stocks-tumble-as-investors-bet-on-rate-rises/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "投资者押注加息 美股暴跌",
-    "new": true
+    "new": false
    },
    {
     "id": "qi5age",
@@ -8165,7 +8198,7 @@
     "url": "https://finance.yahoo.com/m/877e4681-6d26-3c99-8f6a-5f2a8e87c601/nscale%E2%80%99s-data-center-pause.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nscale 数据中心的暂停加剧了人工智能的痛苦",
-    "new": true
+    "new": false
    },
    {
     "id": "5gzy73",
@@ -8176,7 +8209,7 @@
     "url": "https://finance.yahoo.com/m/e827d167-42d3-3bfd-b671-dd0fa6a8ae01/nvidia%2C-broadcom%2C-anthropic%2C.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia、Broadcom、Anthropic、Nebius、Ciena 以及更多解释当今市场的股票",
-    "new": true
+    "new": false
    },
    {
     "id": "sjfi1w",
@@ -8187,7 +8220,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-gains-bull-183000875.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia 股票 (NVDA) 在 Canaccord 中获得新牛市，因近期抛售后“风险/回报呈正向倾斜”",
-    "new": true
+    "new": false
    },
    {
     "id": "jstgky",
@@ -8198,7 +8231,7 @@
     "url": "https://247wallst.com/investing/2026/12/10/anthropic-is-up-24-since-its-first-day-of-trading-last-month-what-will-it-take-to-get-ant-stock-to-rosenblatts-145-target/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "自上个月首日交易以来，Anthropic 上涨了 24%。怎样才能让 ANT 股票达到 Rosenblatt 的 145 美元目标？",
-    "new": true
+    "new": false
    },
    {
     "id": "gayxdq",
@@ -8782,39 +8815,6 @@
     "first": "2026-12-08",
     "zh": "尽管 43 亿美元贷款订单高达 100 亿美元，CRWV 仍下跌 4%",
     "new": false
-   },
-   {
-    "id": "gjljyq",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "CoreWeave, Nebius, IREN Slide as AI Cloud Spending Forecast Slashed by $515B: Bloomberg",
-    "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63928036/coreweave-nebius-iren-ai-spending?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "AI 云支出预测大幅削减 515B 美元，CoreWeave、Nebius、IREN 业绩下滑：彭博社",
-    "new": false
-   },
-   {
-    "id": "q6ebhy",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Is CoreWeave Stock a Buy at Under $50?",
-    "url": "https://www.fool.com/investing/2026/12/07/is-coreweave-stock-a-buy-at-under-50/?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "CoreWeave 股票是否值得在 50 美元以下买入？",
-    "new": false
-   },
-   {
-    "id": "ttnbix",
-    "d": "2026-12-06",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build",
-    "url": "https://www.tikr.com/blog/applied-digital-is-existentially-tied-to-coreweave-warns-ed-zitron-it-needs-10-billion-for-the-meta-build?ref=yahoofinance&tlnk=yf-261206-3c9ghxqq&.tsrc=rss",
-    "first": "2026-12-07",
-    "zh": "Ed Zitron 警告说，Applied Digital 与 CoreWeave 存在“紧密联系”。元构建需要 100 亿美元",
-    "new": false
    }
   ],
   "BE.N": [
@@ -8882,6 +8882,17 @@
     "url": "https://finance.yahoo.com/technology/article/oracle-stock-rises-on-openai-data-center-gas-pipeline-approval-173437038.html?.tsrc=rss",
     "first": "2026-12-17",
     "zh": "OpenAI 数据中心天然气管道获得批准，甲骨文股价上涨",
+    "new": true
+   },
+   {
+    "id": "cl031g",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Bloom Energy Is Up 146% This Year and Jumped Another 11% Today. Can BE Stock Hit $250 by the End of 2027?",
+    "url": "https://247wallst.com/investing/2026/12/17/bloom-energy-is-up-146-this-year-and-jumped-another-11-today-can-be-stock-hit-250-by-the-end-of-2027/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Bloom Energy 今年上涨了 146%，今天又上涨了 11%。到 2027 年底，BE 股价能否达到 250 美元？",
     "new": true
    },
    {
@@ -9091,7 +9102,7 @@
     "url": "https://247wallst.com/investing/2026/12/11/bloom-energy-stock-is-up-over-83-heres-the-next-price-target/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Bloom Energy 股价上涨超过 83%。这是下一个价格目标",
-    "new": true
+    "new": false
    },
    {
     "id": "6ocx1t",
@@ -9102,7 +9113,7 @@
     "url": "https://www.trefis.com/stock/be/articles/633976/how-risky-is-bloom-energy-stock-in-a-sell-off/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "布鲁姆能源股票遭遇抛售的风险有多大？",
-    "new": true
+    "new": false
    },
    {
     "id": "p96ib8",
@@ -9135,7 +9146,7 @@
     "url": "https://finance.yahoo.com/energy/articles/bloom-energy-survey-finds-more-232355394.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Bloom Energy (BE) 调查发现超过一半的公司寻求现场供电",
-    "new": true
+    "new": false
    },
    {
     "id": "kprvkf",
@@ -9146,7 +9157,7 @@
     "url": "https://www.fool.com/investing/2026/12/10/2-customers-made-up-69-of-bloom-energys-revenue-last-quarter-is-that-a-warning-sign-or-a-moat/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "2 客户占 Bloom Energy 上季度收入的 69%。这是警告信号还是护城河？",
-    "new": true
+    "new": false
    },
    {
     "id": "8pmyhi",
@@ -9157,7 +9168,7 @@
     "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia 警告 AI 构建者面临“土地和电力安全”问题，Bloom Energy 股价下跌 7%",
-    "new": true
+    "new": false
    },
    {
     "id": "ehqv92",
@@ -9168,7 +9179,7 @@
     "url": "https://247wallst.com/investing/2026/12/10/bloom-energy-slides-6-as-the-ai-trade-unravels-but-the-fuel-cell-maker-has-still-more-than-doubled-this-year/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "随着人工智能贸易的解体，Bloom Energy 股价下跌 6%，但这家燃料电池制造商今年的股价仍增长了一倍多",
-    "new": true
+    "new": false
    },
    {
     "id": "wp6ap0",
@@ -9179,7 +9190,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stocks-fall-3-185721506.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Bloom Energy 股票下跌 3.42%，交易三倍 GuruFocus 公允价值",
-    "new": true
+    "new": false
    },
    {
     "id": "esbouy",
@@ -9190,7 +9201,7 @@
     "url": "https://www.tikr.com/blog/spacex-sees-line-of-sight-to-10gw-bloom-energy-has-4-3-gigawatts-riding-on-it?ref=yahoofinance&tlnk=yf-261210-8699qcfw&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SpaceX 看到了 10GW 的“视线”。 Bloom Energy 拥有 4.3 吉瓦的发电量",
-    "new": true
+    "new": false
    },
    {
     "id": "4bnq4c",
@@ -9201,7 +9212,7 @@
     "url": "https://www.barchart.com/story/news/9227417/how-is-bloom-energy-s-stock-performance-compared-to-other-hydrogen-stocks?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "与其他氢能股票相比，Bloom Energy 的股票表现如何？",
-    "new": true
+    "new": false
    },
    {
     "id": "3w9rkt",
@@ -9212,7 +9223,7 @@
     "url": "https://finance.yahoo.com/energy/articles/more-half-u-commercial-industrial-140000208.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "布鲁姆能源调查发现，随着电网限制加剧，超过一半的美国商业和工业企业正在寻求现场供电",
-    "new": true
+    "new": false
    },
    {
     "id": "gtgd8a",
@@ -9223,7 +9234,7 @@
     "url": "https://www.tikr.com/blog/bloom-energy-sinks-14-in-a-week-on-ai-funding-fears-buy-the-dip-before-oracle-reports?ref=yahoofinance&tlnk=yf-261210-p4g9wr5r&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "由于人工智能融资担忧，Bloom Energy 一周内股价下跌 14%。在甲骨文发布报告之前逢低买入？",
-    "new": true
+    "new": false
    },
    {
     "id": "srse0v",
@@ -10566,20 +10577,31 @@
     "first": "2026-11-24",
     "zh": "为什么布鲁姆能源股票今天上涨",
     "new": false
-   },
-   {
-    "id": "5nqhit",
-    "d": "2026-11-23",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Semiconductor Stocks like Micron, Marvell, and Bloom Energy See Massive Gains as Jensen Huang Returns to NVIDIA",
-    "url": "https://247wallst.com/videos/semiconductor-stocks-like-micron-marvell-and-bloom-energy-see-massive-gains-as-jensen-huang-returns-to-nvidia/?.tsrc=rss",
-    "first": "2026-11-24",
-    "zh": "随着黄仁勋 (Jensen Huang) 回归 NVIDIA，美光 (Micron)、Marvell 和 Bloom Energy 等半导体股票大幅上涨",
-    "new": false
    }
   ],
   "AMD.O": [
+   {
+    "id": "g05xrt",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Advanced Micro Devices (AMD) Owns No Fabs. That Is Why It Holds More Cash Than Debt",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-owns-013855631.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Advanced Micro Devices (AMD) 不拥有任何晶圆厂。这就是为什么它持有的现金多于债务",
+    "new": true
+   },
+   {
+    "id": "5mioxs",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "人工智能强劲反弹后，美光盈利未能给人留下深刻印象，纳斯达克期货下跌——NVDA、MU、MRNA、GOOG成为焦点",
+    "new": true
+   },
    {
     "id": "9mvum2",
     "d": "2026-12-17",
@@ -10710,6 +10732,116 @@
     "url": "https://www.tikr.com/blog/oracle-promises-free-cash-flow-of-30-billion-plus-in-fiscal-2029-can-it-get-there?ref=yahoofinance&tlnk=yf-261217-9vcvgvr2&.tsrc=rss",
     "first": "2026-12-17",
     "zh": "甲骨文承诺 2029 财年自由现金流达到“300 亿美元以上”。它能实现吗？",
+    "new": true
+   },
+   {
+    "id": "ts6l7e",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Could Nvidia be 'dead money' for a while?",
+    "url": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "英伟达会暂时“死钱”吗？",
+    "new": true
+   },
+   {
+    "id": "7zwr2z",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+    "url": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Cloudflare 首席执行官 Thomas Seifert 刚刚为英特尔、AMD 和 Arm 带来了好消息",
+    "new": true
+   },
+   {
+    "id": "vgy8at",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "NVDA vs AMD: valuation comparison after NVDA’s 37% pullback",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "NVDA vs AMD：NVDA 回调 37% 后的估值比较",
+    "new": true
+   },
+   {
+    "id": "1onmt0",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Advanced Micro Devices (AMD) Stock Still Looks Undervalued Despite Its 235% Run",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-stock-201025102.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Advanced Micro Devices (AMD) 股票尽管上涨了 235%，但看起来仍然被低估",
+    "new": true
+   },
+   {
+    "id": "29jw3c",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang",
+    "url": "https://nypost.com/2026/12/17/business/dow-soars-1000-points-as-investors-rush-back-to-ai-tech-trade-following-lutnicks-defense-of-jensen-huang/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "卢特尼克为黄仁勋辩护后，投资者纷纷重返人工智能和科技行业，道指飙升 1,000 点",
+    "new": true
+   },
+   {
+    "id": "vz69du",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Pathway Software Makes the Core Math Behind AI Over 20% Faster on Chips Already in Data Centers",
+    "url": "https://finance.yahoo.com/technology/ai/articles/pathway-software-makes-core-math-140000634.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Pathway Software 在数据中心的芯片上使 AI 背后的核心数学速度提高了 20% 以上",
+    "new": true
+   },
+   {
+    "id": "8ow98y",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "2 Undervalued AI Stocks That Could Explode by 2027",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/2-undervalued-ai-stocks-could-190000806.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "2 只被低估的人工智能股票，到 2027 年可能会爆发",
+    "new": true
+   },
+   {
+    "id": "epwchu",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "IAT Reinsurance, Tied to Billionaire Peter Kellogg, Has 19% of Its $203 Million Stock Portfolio in Amgen",
+    "url": "https://247wallst.com/investing/2026/12/17/iat-reinsurance-tied-to-billionaire-peter-kellogg-has-19-of-its-203-million-stock-portfolio-in-amgen/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "IAT Reinsurance 与亿万富翁 Peter Kellogg 相关，其 2.03 亿美元股票投资组合中的 19% 属于安进 (Amgen)",
+    "new": true
+   },
+   {
+    "id": "sprzml",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
+    "url": "https://www.tikr.com/blog/openai-owes-about-750-billion-in-computing-contracts-per-kara-swisher-oracle-holders-are-first-in-line?ref=yahoofinance&tlnk=yf-261217-p8p63g3m&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Kara Swisher 表示，OpenAI 在计算合同方面“欠下约 7500 亿美元”。甲骨文持有者排在第一位",
+    "new": true
+   },
+   {
+    "id": "rynfk4",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Opinion: Nvidia Has “the Best Chip in the World” at 9.6x Forward Earnings, per David Katz. Time to Buy?",
+    "url": "https://www.tikr.com/blog/opinion-nvidia-has-the-best-chip-in-the-world-at-9-6x-forward-earnings-per-david-katz-time-to-buy?ref=yahoofinance&tlnk=yf-261217-hwf5m5h2&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "观点：根据 David Katz 的说法，Nvidia 拥有“世界上最好的芯片”，远期收益为 9.6 倍。是时候购买了吗？",
     "new": true
    },
    {
@@ -11260,7 +11392,7 @@
     "url": "https://www.trefis.com/stock/amd/articles/634057/own-amd-or-nvidia-both-valuations-roughly-halved/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "拥有 AMD 还是 Nvidia？两者估值均大致减半",
-    "new": true
+    "new": false
    },
    {
     "id": "dhoz19",
@@ -11271,7 +11403,7 @@
     "url": "https://www.fool.com/investing/2026/12/11/prediction-this-will-be-amd-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "预测：这将是 2027 年底 AMD 的股价",
-    "new": true
+    "new": false
    },
    {
     "id": "c92asb",
@@ -11282,7 +11414,7 @@
     "url": "https://investorshub.advfn.com/market-news/article/41703/nasdaq-futures-edge-higher-as-technology-stocks-stabilise-and-brent-crude-falls-below-85?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "科技股企稳且布伦特原油跌破 85 美元，纳斯达克期货小幅走高",
-    "new": true
+    "new": false
    },
    {
     "id": "rpwbly",
@@ -11293,7 +11425,7 @@
     "url": "https://www.trefis.com/stock/soxx/articles/634233/soxx-etf-fell-hard-what-happened-after-past-drops/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SOXX ETF 大幅下跌。过去的下降之后发生了什么？",
-    "new": true
+    "new": false
    },
    {
     "id": "5tp2vy",
@@ -11304,7 +11436,7 @@
     "url": "https://www.tikr.com/blog/1000-in-intel-10-years-ago-is-worth-1734-today-1000-in-the-sp-500-3324?ref=yahoofinance&tlnk=yf-261211-jjvrwpwf&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "10 年前 1,000 美元的英特尔现在价值 1,579 美元。标准普尔 500 指数中的 1,000 美元？ $3,324",
-    "new": true
+    "new": false
    },
    {
     "id": "lfmu29",
@@ -11315,7 +11447,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "社交热议：周五盘前，Wallstreetbets 股票涨跌互现；美光技术进步，GameStop 衰落",
-    "new": true
+    "new": false
    },
    {
     "id": "kx5kft",
@@ -11326,7 +11458,7 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/schneider-electric-enxtpa-su-deepens-032254487.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "施耐德电气 (ENXTPA:SU) 与两家全球合作伙伴深化人工智能基础设施建设",
-    "new": true
+    "new": false
    },
    {
     "id": "s6egs2",
@@ -11557,7 +11689,7 @@
     "url": "https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720?ref=yahoofinance&tlnk=yf-261210-cp6c7v9j&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "由于对 AI 支出的担忧，AMD 一周内下跌 17%。花旗仍看到 720 美元",
-    "new": true
+    "new": false
    },
    {
     "id": "aqoi2w",
@@ -11568,7 +11700,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214503062.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Advanced Micro Devices (AMD) 的跌幅比一般市场更大：主要见解",
-    "new": true
+    "new": false
    },
    {
     "id": "slkiw",
@@ -11579,7 +11711,7 @@
     "url": "https://www.tikr.com/blog/amd-sinks-7-on-ai-financing-fears-after-nscale-pauses-anthropics-45-billion-data-center?ref=yahoofinance&tlnk=yf-261210-q5j25p2g&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nscale 暂停 Anthropic 价值 450 亿美元的数据中心后，AMD 因人工智能融资担忧而股价下跌 7%",
-    "new": true
+    "new": false
    },
    {
     "id": "wkypac",
@@ -11590,7 +11722,7 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-may-overlooking-critical-201308446.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "华尔街可能忽视了人工智能的一个关键瓶颈",
-    "new": true
+    "new": false
    },
    {
     "id": "u2l6hv",
@@ -11601,7 +11733,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-0-5-200919112.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Broadcom 270% 的定制芯片增长测试商用 GPU 案例，AMD 股价上涨 0.5%",
-    "new": true
+    "new": false
    },
    {
     "id": "5ynlvb",
@@ -11612,7 +11744,7 @@
     "url": "https://www.tikr.com/blog/ai-server-forecast-cut-by-21-per-bloomberg-cue-the-ai-cliff?ref=yahoofinance&tlnk=yf-261210-6f7863cg&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "据彭博社报道，AI 服务器预测下调“21%”。提示人工智能悬崖。",
-    "new": true
+    "new": false
    },
    {
     "id": "h68jhn",
@@ -11623,7 +11755,7 @@
     "url": "https://247wallst.com/investing/2026/12/10/amd-has-doubled-this-year-but-is-still-32-below-its-record-is-the-pullback-a-gift/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "AMD 今年的股价已翻倍，但仍比历史纪录低 32%。回调是一份礼物吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "3z5iwe",
@@ -11634,7 +11766,7 @@
     "url": "https://247wallst.com/investing/2026/12/10/lisa-su-puts-godmother-of-ai-fei-fei-li-in-charge-of-amd-research-as-cathie-wood-adds-10-83-million-more-amd-stock/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "苏丽莎任命“AI 教母”李飞飞负责 AMD 研究，Cathie Wood 增持 1083 万美元 AMD 股票",
-    "new": true
+    "new": false
    },
    {
     "id": "vljkgz",
@@ -11645,7 +11777,7 @@
     "url": "https://www.tikr.com/blog/nvidias-75-percent-70-percent-gross-margins-invite-competition-per-dan-greenhouse-good-news-for-amd?ref=yahoofinance&tlnk=yf-261210-6h8j5mg9&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nvidia 的“75%、70% 毛利率”邀请赛，来自 Dan Greenhouse。 AMD 的好消息",
-    "new": true
+    "new": false
    },
    {
     "id": "792yyk",
@@ -11656,7 +11788,7 @@
     "url": "https://www.tikr.com/blog/intel-sinks-5-on-ai-financing-fears-as-cfo-says-challenge-is-still-on-the-supply-side?ref=yahoofinance&tlnk=yf-261210-9q82fjrw&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "英特尔因人工智能融资担忧而股价下跌 5%，首席财务官表示挑战“仍然来自供应方面”",
-    "new": true
+    "new": false
    },
    {
     "id": "4ympmf",
@@ -11667,7 +11799,7 @@
     "url": "https://247wallst.com/investing/2026/12/10/amd-marvell-and-tsmc-could-be-setting-up-for-a-massive-ai-rally-before-year-end/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "AMD、Marvell 和台积电可能会在年底前举办一场大规模的人工智能集会",
-    "new": true
+    "new": false
    },
    {
     "id": "diz34o",
@@ -11678,7 +11810,7 @@
     "url": "https://www.tikr.com/blog/citis-90-target-says-intels-63-plunge-went-too-far-it-all-comes-down-to-2028?ref=yahoofinance&tlnk=yf-261210-6hcv3x42&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "花旗集团的 90 美元目标称英特尔 63% 的跌幅太过分了。一切都归结为 2028 年",
-    "new": true
+    "new": false
    },
    {
     "id": "hk6cje",
@@ -12207,141 +12339,20 @@
     "first": "2026-12-07",
     "zh": "查马斯表示，英伟达的“万王之王”时代不会回来。这对 AMD 来说是个好消息",
     "new": false
-   },
-   {
-    "id": "19lksr",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
-    "url": "https://www.tikr.com/blog/1000-in-amd-10-years-ago-is-worth-52889-today-1000-in-the-sp-500-just-3329?ref=yahoofinance&tlnk=yf-261206-c3x2vcvm&.tsrc=rss",
-    "first": "2026-12-07",
-    "zh": "10 年前的 1,000 美元 AMD 现在价值 52,889 美元。标准普尔 500 指数中的 1,000 美元？只需 3,329 美元",
-    "new": false
-   },
-   {
-    "id": "uhuwsd",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Warning for Nvidia: Sen. John Kennedy Says Congress “May Have to Take Away” Lutnick’s Export-Control Authority",
-    "url": "https://www.tikr.com/blog/nvidia-lutnick-export-controls-sen-kennedy-china-chips?ref=yahoofinance&tlnk=yf-261207-wqhvp52f&.tsrc=rss",
-    "first": "2026-12-07",
-    "zh": "对英伟达的警告：参议员约翰·肯尼迪表示国会“可能必须取消”卢特尼克的出口管制权",
-    "new": false
-   },
-   {
-    "id": "ecgptc",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Mercury Showcases Expanded Direct RF Capabilities with New Quartz VRF Product Family at AOC 2026",
-    "url": "https://finance.yahoo.com/technology/articles/mercury-showcases-expanded-direct-rf-130000903.html?.tsrc=rss",
-    "first": "2026-12-07",
-    "zh": "Mercury 在 AOC 2026 上展示了通过新型石英 VRF 产品系列扩展的直接射频功能",
-    "new": false
-   },
-   {
-    "id": "9c80ch",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Why Cerebras is partnering with Nvidia",
-    "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "为什么 Cerebras 与 Nvidia 合作",
-    "new": false
-   },
-   {
-    "id": "nrocia",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Can Advanced Micro Devices (AMD) Turn Its Helios Rollout Into Sustained Sales?",
-    "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-turn-202247878.html?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "Advanced Micro Devices (AMD) 能否将其 Helios 的推出转化为持续的销售？",
-    "new": false
-   },
-   {
-    "id": "45kzcd",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Why Advanced Micro Devices Stock Was Falling Today",
-    "url": "https://www.fool.com/investing/2026/12/07/why-advanced-micro-devices-stock-was-falling-today/?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "为什么 Advanced Micro Devices 股票今天下跌",
-    "new": false
-   },
-   {
-    "id": "hc161d",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "AMD Stocks Fall 6.01% as Overbought Warning Meets AI Spending Doubts",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-fall-6-01-174247440.html?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "AMD 股价下跌 6.01%，超买警告引发人工智能支出疑虑",
-    "new": false
-   },
-   {
-    "id": "bgdypw",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "$1,000 in Nvidia Stock vs. $1,000 in AMD: Which Could Be Worth More by 2030?",
-    "url": "https://247wallst.com/investing/2026/12/07/1000-in-nvidia-stock-vs-1000-in-amd-which-could-be-worth-more-by-2030/?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "1,000 美元的 Nvidia 股票与 1,000 美元的 AMD 股票：到 2030 年哪个更值钱？",
-    "new": false
-   },
-   {
-    "id": "pmfvgx",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "AI Built Jalapeño in 9 Months and Moved Claude to AMD in 3 Days. Are Chip Designers Like Broadcom and Nvidia Going to Zero?",
-    "url": "https://www.barchart.com/story/news/9172338/ai-built-jalapeno-in-9-months-and-moved-claude-to-amd-in-3-days-are-chip-designers-like-broadcom-and-nvidia-going-to-zero?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "AI 在 9 个月内构建了 Jalapeo，并在 3 天内将 Claude 移至 AMD。像博通和英伟达这样的芯片设计商会走向零吗？",
-    "new": false
-   },
-   {
-    "id": "r0rnco",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "AMD vs. Dell: One Offers Explosive AI Growth, the Other a Bargain Valuation. Which Is the Better Buy for 2027?",
-    "url": "https://www.fool.com/coverage/better-buy/2026/12/07/amd-vs-dell-one-offers-explosive-ai-growth-the-other-a-bargain-valuation-which-is-the-better-buy-for-2027/?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "AMD 与戴尔：一个提供爆炸性的人工智能增长，另一个估值便宜。 2027 年哪个更值得购买？",
-    "new": false
-   },
-   {
-    "id": "lrbva6",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards",
-    "url": "https://www.tikr.com/blog/warning-for-nvidia-if-we-believe-a800-is-a-national-security-risk-so-are-its-rtx-5090-gaming-cards?ref=yahoofinance&tlnk=yf-261207-7xvg8jpm&.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "Nvidia 警告：“如果我们相信”A800 存在国家安全风险，其 RTX 5090 游戏卡也是如此",
-    "new": false
-   },
-   {
-    "id": "df6jxk",
-    "d": "2026-12-07",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "今日股市，12 月 7 日：英伟达 (Nvidia) 在延迟的 10 季度报告披露重大内部控制缺陷后股价下跌",
-    "new": false
    }
   ],
   "TSM.N": [
+   {
+    "id": "jo3bdq",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Top 5 Debt Free Stocks to Buy for 2027",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/top-5-debt-free-stocks-013508325.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "2027 年最值得购买的 5 只无债股票",
+    "new": true
+   },
    {
     "id": "2npvrl",
     "d": "2026-12-17",
@@ -12494,6 +12505,61 @@
     "url": "https://247wallst.com/investing/2026/12/17/if-the-stock-goes-up-he-stays-says-jim-cramer-of-jensen-huang-nvidia-just-jumped-8-as-washington-weighs-its-china-chip-ties/?.tsrc=rss",
     "first": "2026-12-17",
     "zh": "黄仁勋 (Jensen Huang) 的吉姆·克莱默 (Jim Cramer) 表示，“如果股价上涨，他就会留下来”。华盛顿权衡其与中国芯片的关系，NVIDIA 股价上涨 8%",
+    "new": true
+   },
+   {
+    "id": "pijx0r",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
+    "url": "https://www.fool.com/investing/2026/12/17/prediction-taiwan-semiconductor-s-stock-will-be-worth-this-much-by-2030/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "预测：台积电股票到2030年将值这么多钱",
+    "new": true
+   },
+   {
+    "id": "nlaeoz",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Taiwan Semi Locks in on Texas County For $22.6 Billion Project",
+    "url": "https://www.fool.com/investing/2026/12/17/taiwan-semi-locks-in-on-texas-county-for-226-billion-project/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "台积电锁定德克萨斯县226亿美元项目",
+    "new": true
+   },
+   {
+    "id": "tkesbk",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Lam Research Stocks Climb 5.48% as Texas Mega-Fabs Lift Equipment Outlook",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stocks-climb-5-185903905.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "德克萨斯州大型晶圆厂提振设备前景，泛林研究股价上涨 5.48%",
+    "new": true
+   },
+   {
+    "id": "r0tdcb",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Samsung Raises Texas Chip Investment to $133 Billion",
+    "url": "https://finance.yahoo.com/technology/articles/samsung-raises-texas-chip-investment-184759142.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "三星将德州芯片投资额增至 1330 亿美元",
+    "new": true
+   },
+   {
+    "id": "p0mcqj",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+    "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "科技股站稳脚跟、美光盈利、霍华德·卢特尼克的参议院听证会",
     "new": true
    },
    {
@@ -13033,7 +13099,7 @@
     "url": "https://247wallst.com/investing/2026/12/11/taiwan-semiconductor-is-set-up-to-double-to-700-in-2027-one-valuation-clue-tells-why/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "台积电预计 2027 年股价将翻倍至 700 美元——一个估值线索可以说明原因",
-    "new": true
+    "new": false
    },
    {
     "id": "wk4pv6",
@@ -13044,7 +13110,7 @@
     "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "人工智能融资担忧重创芯片制造商，亚洲股市暴跌",
-    "new": true
+    "new": false
    },
    {
     "id": "plwc87",
@@ -13055,7 +13121,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-one-024810210.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "台积电 (TSM) 是最有趣的万亿美元选择之一",
-    "new": true
+    "new": false
    },
    {
     "id": "cpw80e",
@@ -13066,7 +13132,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-terafab-samsung-tsmc-chip-talent-gary-black-merger-talks-returning-weeks/cN5FHTVR9US?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "据报道，Terafab、三星和台积电争夺芯片人才，TSLA、SPCX 一夜之间下滑——加里·布莱克 (Gary Black) 预计合并谈判将在几周内恢复",
-    "new": true
+    "new": false
    },
    {
     "id": "bez9dx",
@@ -13077,7 +13143,7 @@
     "url": "https://www.fool.com/earnings/takeaways/2026/12/10/pinnacle-west-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Pinnacle West：长期投资者的 3 个要点",
-    "new": true
+    "new": false
    },
    {
     "id": "lkw2r8",
@@ -13088,7 +13154,7 @@
     "url": "https://www.tikr.com/blog/lam-research-lost-16-in-a-week-citi-still-sees-88-upside-from-here?ref=yahoofinance&tlnk=yf-261211-9m92r2fm&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Lam Research 一周内下跌 16%。花旗仍认为还有 88% 的上涨空间",
-    "new": true
+    "new": false
    },
    {
     "id": "4z8btf",
@@ -13099,7 +13165,7 @@
     "url": "https://www.fool.com/investing/2026/12/11/2-unstoppable-ai-stocks-buy-after-nasdaq-correction/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "纳斯达克调整后值得买入的两只不可阻挡的人工智能股票",
-    "new": true
+    "new": false
    },
    {
     "id": "ychs9o",
@@ -13330,7 +13396,7 @@
     "url": "https://www.tikr.com/blog/applied-materials-sinks-7-lam-research-down-6-as-fed-hike-deepens-chip-selloff?ref=yahoofinance&tlnk=yf-261210-rjfmpgp5&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "美联储加息加剧芯片抛售，应用材料公司股价下跌 7%，Lam Research 股价下跌 6%",
-    "new": true
+    "new": false
    },
    {
     "id": "fzrqi8",
@@ -13341,7 +13407,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-move-lower-november-200935558.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "台积电股价走低，11 月营收增长 63.5%，但落后于 10 月",
-    "new": true
+    "new": false
    },
    {
     "id": "cqzn4q",
@@ -13352,7 +13418,7 @@
     "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-nyse-tsm-171215292.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "台积电 (NYSE:TSM) 1,536 核 HPC 芯片投入生产",
-    "new": true
+    "new": false
    },
    {
     "id": "6oj4z9",
@@ -13363,7 +13429,7 @@
     "url": "https://www.proactiveinvestors.com/companies/news/1103335/tsmc-s-november-sales-slip-from-october-but-wedbush-sees-fourth-quarter-growth-on-track-1103335.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "台积电 11 月销售额较 10 月下滑，但 Wedbush 预计第四季度增长步入正轨",
-    "new": true
+    "new": false
    },
    {
     "id": "4ympmf",
@@ -13374,7 +13440,7 @@
     "url": "https://247wallst.com/investing/2026/12/10/amd-marvell-and-tsmc-could-be-setting-up-for-a-massive-ai-rally-before-year-end/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "AMD、Marvell 和台积电可能会在年底前举办一场大规模的人工智能集会",
-    "new": true
+    "new": false
    },
    {
     "id": "85iq9r",
@@ -13385,7 +13451,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-revenue-cools-november-still-145906051.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "台积电11月营收降温 仍同比增长64%",
-    "new": true
+    "new": false
    },
    {
     "id": "c0w1yh",
@@ -13396,7 +13462,7 @@
     "url": "https://www.tikr.com/blog/recession-chances-for-2027-are-now-30-double-normal-per-diane-swonk-an-ai-unwind-would-hit-nvidia-first?ref=yahoofinance&tlnk=yf-261210-cm9w3q84&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Diane Swonk 表示，2027 年经济衰退的可能性“现在为 30%”，是正常情况的两倍。人工智能的放松将首先打击英伟达",
-    "new": true
+    "new": false
    },
    {
     "id": "448zt1",
@@ -13407,7 +13473,7 @@
     "url": "https://www.tikr.com/blog/opinion-chip-profits-reaching-23-of-sp-profits-isnt-likely-per-david-bianco-nvidia-holds-the-gap?ref=yahoofinance&tlnk=yf-261210-cgq2w8mh&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "观点：根据 David Bianco 的说法，芯片利润不太可能达到“标准普尔利润的 23%”。英伟达保持领先地位",
-    "new": true
+    "new": false
    },
    {
     "id": "7spbr6",
@@ -13418,7 +13484,7 @@
     "url": "https://247wallst.com/investing/2026/12/10/these-2-utility-stocks-are-cashing-in-on-the-ai-boom-but-one-relies-more-heavily-on-wall-street/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "这两只公用事业股正在从人工智能热潮中获利，但其中一只更严重依赖华尔街",
-    "new": true
+    "new": false
    },
    {
     "id": "zfe6qa",
@@ -13429,7 +13495,7 @@
     "url": "https://www.tikr.com/blog/musk-says-digital-intelligence-will-be-quadrillions-more-than-human-nvidia-and-spacex-sell-the-compute?ref=yahoofinance&tlnk=yf-261210-fhvhw3vw&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "马斯克表示，数字智能将“比人类智能多四亿倍”。 Nvidia 和 SpaceX 出售计算设备",
-    "new": true
+    "new": false
    },
    {
     "id": "s4pv63",
@@ -14035,72 +14101,6 @@
     "first": "2026-12-04",
     "zh": "据报道，亚马逊正在关注三星和 SKHY 的 Trainium4——分析师认为台积电是内存下一次低迷时期的关键时刻",
     "new": false
-   },
-   {
-    "id": "i8w779",
-    "d": "2026-12-04",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
-    "url": "https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/?.tsrc=rss",
-    "first": "2026-12-04",
-    "zh": "如果没有这家代工公司，苹果和英伟达就无法生产自己的芯片。这就是其股价可能飙升的原因。",
-    "new": false
-   },
-   {
-    "id": "aincxz",
-    "d": "2026-12-04",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-    "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss",
-    "first": "2026-12-05",
-    "zh": "美国11月失业6000人：美联储无论如何都会加息",
-    "new": false
-   },
-   {
-    "id": "chvx0",
-    "d": "2026-12-04",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock",
-    "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-riding-tsmc-221139247.html?.tsrc=rss",
-    "first": "2026-12-05",
-    "zh": "3 只半导体股票搭乘台积电亚利桑那州支出，其中包括 Lam Research 股票",
-    "new": false
-   },
-   {
-    "id": "nczbci",
-    "d": "2026-12-04",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "url": "https://finance.yahoo.com/technology/articles/tsmc-adds-100b-arizona-factory-220735407.html?.tsrc=rss",
-    "first": "2026-12-05",
-    "zh": "台积电为亚利桑那州工厂增资 100B 美元，因为每个人都渴望芯片",
-    "new": false
-   },
-   {
-    "id": "ur94hl",
-    "d": "2026-12-04",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Trump Says TSMC Has “Close to 100% of the Market.” Its $265 Billion U.S. Investment Has a Price",
-    "url": "https://www.tikr.com/blog/trump-says-tsmc-has-close-to-100-of-the-market-its-265-billion-u-s-investment-has-a-price?ref=yahoofinance&tlnk=yf-261204-gxc934gm&.tsrc=rss",
-    "first": "2026-12-05",
-    "zh": "特朗普称台积电“接近 100% 的市场份额”。其 2650 亿美元的美国投资是有代价的",
-    "new": false
-   },
-   {
-    "id": "yvgcu6",
-    "d": "2026-12-04",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Trump wants to bring chipmaking back to America",
-    "url": "https://www.azcentral.com/videos/money/business/tech/2026/12/04/trump-wants-to-bring-chipmaking-back-to-america/93091613007/?.tsrc=rss",
-    "first": "2026-12-05",
-    "zh": "特朗普希望将芯片制造业带回美国",
-    "new": false
    }
   ],
   "TER.O": [
@@ -14179,6 +14179,17 @@
     "url": "https://finance.yahoo.com/technology/articles/form-gains-rising-semiconductor-test-151600568.html?.tsrc=rss",
     "first": "2026-12-17",
     "zh": "FORM 从不断上升的半导体测试复杂性中获益：未来是什么？",
+    "new": true
+   },
+   {
+    "id": "9krx1c",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Teradyne (TER) Shares Just Jumped, So What Is Driving Attention Now?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-shares-just-jumped-221251562.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "泰瑞达 (TER) 股价刚刚上涨，那么现在是什么引起了人们的关注呢？",
     "new": true
    },
    {
@@ -14289,7 +14300,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-december-080200638.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "12 月 11 日最值得买入的成长型股票",
-    "new": true
+    "new": false
    },
    {
     "id": "o2bmdm",
@@ -14910,6 +14921,17 @@
     "new": true
    },
    {
+    "id": "24wlmd",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Onto Innovation Backlog Hits $1.5 Billion as Chip Tool Demand Fuels Growth Plans",
+    "url": "https://www.marketbeat.com/instant-alerts/event-onto-innovation-backlog-hits-15-billion-as-chip-tool-demand-fuels-growth-plans-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "芯片工具需求推动增长计划，Onto 创新积压金额达到 15 亿美元",
+    "new": true
+   },
+   {
     "id": "et2dsc",
     "d": "2026-12-16",
     "type": "news",
@@ -15261,6 +15283,39 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-stock-other-software-picks-031701048.html?.tsrc=rss",
     "first": "2026-12-17",
     "zh": "Cloudflare 股票和其他软件精选供投资者重新思考前沿人工智能",
+    "new": true
+   },
+   {
+    "id": "gncxd3",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "IBM, Cloudflare want new digital locks. XDC is testing 5 designs",
+    "url": "https://www.thestreet.com/technology/ibm-cloudflare-want-new-digital-locks-xdc-is-testing-5-designs?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "IBM、Cloudflare 想要新的数字锁。 XDC 正在测试 5 种设计",
+    "new": true
+   },
+   {
+    "id": "1q2fh8",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Five Years of Cyber Spend “Just Became the Budget for the Next Five Months.” Palo Alto Collects First",
+    "url": "https://www.tikr.com/blog/five-years-of-cyber-spend-just-became-the-budget-for-the-next-five-months-palo-alto-collects-first?ref=yahoofinance&tlnk=yf-261217-767pgc3f&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "五年的网络支出“刚刚成为未来五个月的预算”。帕洛阿尔托首先收集",
+    "new": true
+   },
+   {
+    "id": "7zwr2z",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+    "url": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Cloudflare 首席执行官 Thomas Seifert 刚刚为英特尔、AMD 和 Arm 带来了好消息",
     "new": true
    },
    {
@@ -15646,7 +15701,7 @@
     "url": "https://www.trefis.com/stock/net/articles/633980/has-buying-net-stock-s-deep-drops-paid-off/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "买入净股大幅下跌是否获得回报？",
-    "new": true
+    "new": false
    },
    {
     "id": "n02arx",
@@ -15657,7 +15712,7 @@
     "url": "https://www.tikr.com/blog/cloudflare-is-up-55-in-a-year-truist-sees-another-21?ref=yahoofinance&tlnk=yf-261211-vw8w5mj2&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Cloudflare 一年内增长 55%。 Truist 看到另外 21%",
-    "new": true
+    "new": false
    },
    {
     "id": "4vvqly",
@@ -15668,7 +15723,7 @@
     "url": "https://www.thestreet.com/investing/cloudflare-ceo-bitcoin-warning-without-proof-cybersecurity-cyber-threat?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Cloudflare 首席执行官在没有证据的情况下加倍强调比特币警告",
-    "new": true
+    "new": false
    },
    {
     "id": "roralc",
@@ -15800,7 +15855,7 @@
     "url": "https://www.trefis.com/stock/net/articles/633707/why-did-cloudflare-stock-fall/2026-12-10?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Cloudflare 股票为何下跌？",
-    "new": true
+    "new": false
    },
    {
     "id": "evu4uc",
@@ -15811,7 +15866,7 @@
     "url": "https://finance.yahoo.com/technology/ai/articles/nebius-partnership-help-cloudflare-capture-133500445.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Nebius 合作伙伴关系能否帮助 Cloudflare 抓住企业 AI 需求？",
-    "new": true
+    "new": false
    },
    {
     "id": "y8wnwz",
@@ -16934,39 +16989,6 @@
     "first": "2026-11-26",
     "zh": "Capital Group Growth ETF (CGGR) 于 11 月 24 日新增 Rubrik 和 Rocket",
     "new": false
-   },
-   {
-    "id": "kq2fdt",
-    "d": "2026-11-25",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Cloudflare (NET) Stock Trades Rich Against Its Sales Base",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-stock-trades-rich-130739854.html?.tsrc=rss",
-    "first": "2026-11-25",
-    "zh": "Cloudflare (NET) 股票交易价格与其销售基础相比较高",
-    "new": false
-   },
-   {
-    "id": "cj3lix",
-    "d": "2026-11-25",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Cloudflare (NET) Could Be 72% Overvalued As Digital Identity Buzz Builds",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-could-72-overvalued-110831937.html?.tsrc=rss",
-    "first": "2026-11-25",
-    "zh": "随着数字身份热潮的建立，Cloudflare (NET) 的估值可能会被高估 72%",
-    "new": false
-   },
-   {
-    "id": "e41gfu",
-    "d": "2026-11-25",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Should Analyst Top Pick Require Action From Cloudflare Stock Investors?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-top-pick-require-action-141319149.html?.tsrc=rss",
-    "first": "2026-11-26",
-    "zh": "分析师首选是否需要 Cloudflare 股票投资者采取行动？",
-    "new": false
    }
   ],
   "RBRK.N": [
@@ -16982,6 +17004,17 @@
     "new": true
    },
    {
+    "id": "b5t17",
+    "d": "2026-12-14",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "2 Cybersecurity Stocks to Buy and 1 AI Software Stock to Avoid as Chip Stocks Slide",
+    "url": "https://www.marketbeat.com/articles/2-cybersecurity-stocks-to-buy-and-1-ai-software-stock-to-avoid-as-chip-stocks-slide/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "随着芯片股下滑，2 只值得买入的网络安全股票和 1 只值得避免的人工智能软件股票",
+    "new": true
+   },
+   {
     "id": "nqnhq9",
     "d": "2026-12-10",
     "type": "news",
@@ -16990,7 +17023,7 @@
     "url": "https://www.trefis.com/stock/rbrk/articles/633696/what-triggered-the-move-in-rubrik-stock/2026-12-10?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "是什么引发了 Rubrik 股票的走势？",
-    "new": true
+    "new": false
    },
    {
     "id": "xpb1g0",
@@ -17883,7 +17916,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-stocks-face-less-multiple-expansion-in-2027-jefferies-says-agentic-ai-offers-estimate-upside/cN589tsR9y0?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "杰富瑞 (Jefferies) 表示，2027 年网络安全股票面临的多重扩张将减少 — Agentic AI 带来估值上涨空间",
-    "new": true
+    "new": false
    },
    {
     "id": "5mk40y",
@@ -17894,7 +17927,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/never-seen-a-threat-environment-like-this-before-palo-alto-ceo-warns-as-cybersecurity-stocks-rally-on-rising-attacks-ai-fears/cN582IzR9U6?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "“以前从未见过这样的威胁环境”：帕洛阿尔托首席执行官警告说，随着网络安全股票因攻击不断增加而上涨，人工智能感到担忧",
-    "new": true
+    "new": false
    },
    {
     "id": "e3eknd",
@@ -19260,7 +19293,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-stocks-face-less-multiple-expansion-in-2027-jefferies-says-agentic-ai-offers-estimate-upside/cN589tsR9y0?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "杰富瑞 (Jefferies) 表示，2027 年网络安全股票面临的多重扩张将减少 — Agentic AI 带来估值上涨空间",
-    "new": true
+    "new": false
    },
    {
     "id": "ueer3j",
@@ -19639,6 +19672,28 @@
   ],
   "SPCX.O": [
    {
+    "id": "tqo91h",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+    "url": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Nvidia 出售了 65 亿美元的英特尔股票，并购买了更多 SpaceX 股票。这是我要买的。",
+    "new": true
+   },
+   {
+    "id": "ou3v94",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
+    "url": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-stunning-call-nvidia-spacex-stock?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Jim Cramer 向 Nvidia 和 SpaceX 股票投资者发出强烈信号",
+    "new": true
+   },
+   {
     "id": "xe41my",
     "d": "2026-12-17",
     "type": "news",
@@ -19801,6 +19856,105 @@
     "url": "https://finance.yahoo.com/m/fe3caa56-2189-3020-afb3-5b7e238151b5/musk-denies-spacex%2C-broadcom.html?.tsrc=rss",
     "first": "2026-12-17",
     "zh": "马斯克否认 SpaceX、博通芯片报告；将股票质押给特朗普账户",
+    "new": true
+   },
+   {
+    "id": "5vup1l",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-spacex-rises-as-ceo-elon-musk-denies-ai-chip-report/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "12 月 17 日今日股市：首席执行官埃隆·马斯克否认人工智能芯片报告，SpaceX 崛起",
+    "new": true
+   },
+   {
+    "id": "f5o4w1",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Success For These Space Stocks May Depend On SpaceX, Analyst Says",
+    "url": "https://finance.yahoo.com/m/8806d633-0724-34fa-8373-e808cd2fe07f/success-for-these-space.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "分析师表示，这些太空股票的成功可能取决于 SpaceX",
+    "new": true
+   },
+   {
+    "id": "3lb9x6",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Senators Probe ‘Favored’ SpaceX Treatment in Broadband Program",
+    "url": "https://finance.yahoo.com/economy/policy/articles/senators-probe-favored-spacex-treatment-204034877.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "参议员们调查“青睐”SpaceX 在宽带计划中的待遇",
+    "new": true
+   },
+   {
+    "id": "s7y25r",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "EXCLUSIVE: Elon Musk Wants AI Data Centers in Space, but Lonestar CEO Says Orbit Is Better Suited to Data Storage",
+    "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64274053/musk-space-data-centers-lonestar?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "独家：埃隆·马斯克希望在太空建立人工智能数据中心，但 Lonestar 首席执行官表示 Orbit 更适合数据存储",
+    "new": true
+   },
+   {
+    "id": "274roe",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Firefly Aerospace (FLY) Could Be 51% Undervalued Following Eclipse Execution Questions",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/firefly-aerospace-fly-could-51-201254584.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "因 Eclipse 执行问题，萤火虫航空航天 (FLY) 的估值可能被低估 51%",
+    "new": true
+   },
+   {
+    "id": "kj2set",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "SpaceX (SPCX): Colossus 3 Expectations Mask the Cash Flow Burden",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-colossus-3-expectations-195713757.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "SpaceX (SPCX)：Colossus 3 的预期掩盖了现金流负担",
+    "new": true
+   },
+   {
+    "id": "2ja9ig",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Could SpaceX Actually Climb 99%? Or Is Morgan Stanley Totally Wrong?",
+    "url": "https://www.tikr.com/blog/could-spacex-actually-climb-99-or-is-morgan-stanley-totally-wrong?ref=yahoofinance&tlnk=yf-261217-6cw4v4p2&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "SpaceX 真的能爬升 99% 吗？或者摩根士丹利完全错了？",
+    "new": true
+   },
+   {
+    "id": "r9aogq",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Space Sector Outlook Remains Attractive, Morgan Stanley Says",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/space-sector-outlook-remains-attractive-180844057.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "摩根士丹利表示，太空行业前景仍然有吸引力",
+    "new": true
+   },
+   {
+    "id": "ma3c8t",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 18",
+    "url": "https://www.barchart.com/story/news/9334947/dear-spacex-stock-fans-mark-your-calendars-for-december-18?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "亲爱的 SpaceX 股票粉丝，请在您的日历上标记 12 月 18 日",
     "new": true
    },
    {
@@ -20384,7 +20538,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/citi-trims-at-and-t-price-target-after-too-aggressive-pricing-ceo-stankey-calls-space-x-just-another-competitor/cN5FA20R9UO?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "花旗在定价“过于激进”后下调了 AT&T 的价格目标；首席执行官斯坦基称 SpaceX 只是另一个竞争对手",
-    "new": true
+    "new": false
    },
    {
     "id": "le2r2z",
@@ -20395,7 +20549,7 @@
     "url": "https://finance.yahoo.com/technology/article/broadcoms-mystery-ai-chip-customer-could-be-spacex-analysts-say-134736880.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "分析师称，博通的神秘人工智能芯片客户可能是 SpaceX",
-    "new": true
+    "new": false
    },
    {
     "id": "93v08v",
@@ -20406,7 +20560,7 @@
     "url": "https://www.fool.com/investing/2026/12/11/spacex-tesla-didn-t-merge-history-probably-for-the-best/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SpaceX 和特斯拉没有合并。历史告诉我们，这可能是最好的结果。",
-    "new": true
+    "new": false
    },
    {
     "id": "lz80fq",
@@ -20417,7 +20571,7 @@
     "url": "https://www.floridatoday.com/videos/money/2026/12/11/your-child-might-receive-stocks-for-christmas-promise-from-elon-musk/93186988007/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "您的孩子圣诞节买股票了吗？看看埃隆·马斯克怎么说",
-    "new": true
+    "new": false
    },
    {
     "id": "emggt4",
@@ -20428,7 +20582,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/spacex-is-reportedly-building-six-story-wall-around-mississippi-power-plant-to-address-mounting-noise-complaints/cN58a3yR9yK?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "据报道，SpaceX 正在密西西比发电厂周围建造一堵六层高的墙，以解决日益严重的噪音投诉",
-    "new": true
+    "new": false
    },
    {
     "id": "xonugj",
@@ -20439,7 +20593,7 @@
     "url": "https://finance.yahoo.com/m/2e852494-2bf5-3a97-b148-5cd8818d400b/tesla-stock-is-having-a.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "特斯拉股票经历了糟糕的一周，但在这个水平上值得买入",
-    "new": true
+    "new": false
    },
    {
     "id": "mil469",
@@ -20450,7 +20604,7 @@
     "url": "https://247wallst.com/investing/2026/12/11/spacex-just-got-the-green-light-for-a-50-billion-ai-data-center-in-arizona/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SpaceX 刚刚获得在亚利桑那州投资 500 亿美元的人工智能数据中心的批准",
-    "new": true
+    "new": false
    },
    {
     "id": "3m3laa",
@@ -20461,7 +20615,7 @@
     "url": "https://www.tikr.com/blog/bnp-paribas-exane-spacex-underperform-starlink?ref=yahoofinance&tlnk=yf-261211-7phww5p7&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "法国巴黎银行 Exane 认为 SpaceX 股价下跌 28%，且主要与 Starlink 有关",
-    "new": true
+    "new": false
    },
    {
     "id": "afuadc",
@@ -20472,7 +20626,7 @@
     "url": "https://247wallst.com/investing/2026/12/11/musk-calls-off-spacex-tesla-merger-and-spacex-unlocks-102b-while-tesla-faces-china-pressure/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "马斯克取消 SpaceX 与特斯拉的合并，SpaceX 解锁 102B 美元，而特斯拉面临中国压力",
-    "new": true
+    "new": false
    },
    {
     "id": "32t7ws",
@@ -20483,7 +20637,7 @@
     "url": "https://www.fool.com/investing/2026/12/11/better-ai-stock-for-2027-spacex-vs-anthropic/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "2027 年更好的人工智能股票：SpaceX 与 Anthropic",
-    "new": true
+    "new": false
    },
    {
     "id": "6sf5um",
@@ -20494,7 +20648,7 @@
     "url": "https://finance.yahoo.com/m/b6b5468a-3fce-3e0d-8d69-0fac30d47e29/spacex-stock-is-a-haven-in.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SpaceX 股票是这场残酷的人工智能抛售中的避风港",
-    "new": true
+    "new": false
    },
    {
     "id": "c3qtb5",
@@ -20505,7 +20659,7 @@
     "url": "https://www.fool.com/investing/2026/12/11/spacex-vs-anthropic-which-mega-ipo-stock-is-the-better-buy-right-now/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SpaceX vs. Anthropic：现在最好买哪只大型 IPO 股票？",
-    "new": true
+    "new": false
    },
    {
     "id": "h4epe6",
@@ -20516,7 +20670,7 @@
     "url": "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "华尔街对 SpaceX 与特斯拉合并的失败感到震惊，但证券律师却不以为意",
-    "new": true
+    "new": false
    },
    {
     "id": "8s64bc",
@@ -20791,7 +20945,7 @@
     "url": "https://www.tikr.com/blog/musk-starship-launches-from-cape-canaveral-next-month-bnp-paribas-says-wall-street-is-too-optimistic-whos-right?ref=yahoofinance&tlnk=yf-261210-g5vfx386&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "马斯克：星际飞船“下个月”从卡纳维拉尔角发射。法国巴黎银行称华尔街过于乐观。谁是对的？",
-    "new": true
+    "new": false
    },
    {
     "id": "w92n3l",
@@ -20802,7 +20956,7 @@
     "url": "https://www.fool.com/investing/2026/12/10/spacex-and-tesla-just-scrapped-their-merger-why-i-wouldnt-buy-either-stock-right-now/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SpaceX 和特斯拉刚刚取消合并。为什么我现在不会购买任何一支股票。",
-    "new": true
+    "new": false
    },
    {
     "id": "16yc3h",
@@ -20813,7 +20967,7 @@
     "url": "https://www.tikr.com/blog/musk-hoped-to-give-kids-their-first-spacex-shares-within-a-week-or-so-the-clock-runs-out-sunday?ref=yahoofinance&tlnk=yf-261210-9qqp33j6&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "马斯克希望“在一周左右的时间内”为孩子们提供他们的第一批 SpaceX 股票。周日时间已到",
-    "new": true
+    "new": false
    },
    {
     "id": "di922e",
@@ -20824,7 +20978,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-owning-spacex-very-211032784.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "三种不同比例的 SpaceX ETF",
-    "new": true
+    "new": false
    },
    {
     "id": "wupvic",
@@ -20835,7 +20989,7 @@
     "url": "https://finance.yahoo.com/technology/articles/spacex-clears-key-hurdle-50-203859947.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SpaceX 清除了 500 亿美元亚利桑那州数据中心的关键障碍",
-    "new": true
+    "new": false
    },
    {
     "id": "f3city",
@@ -20846,7 +21000,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analyst-sees-spacex-202937006.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "华尔街分析师认为 SpaceX 股价跌破 IPO 价格",
-    "new": true
+    "new": false
    },
    {
     "id": "39guty",
@@ -20857,7 +21011,7 @@
     "url": "https://www.tikr.com/blog/musk-starships-100-tons-will-cost-less-than-a-rocket-built-for-half-a-ton-rocket-lab-has-a-problem?ref=yahoofinance&tlnk=yf-261210-h4xp75m6&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "马斯克：100吨的星舰“成本低于半吨的火箭”火箭实验室有问题",
-    "new": true
+    "new": false
    },
    {
     "id": "r707tf",
@@ -20868,7 +21022,7 @@
     "url": "https://finance.yahoo.com/technology/articles/why-t-mobile-us-tmus-201010723.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "为什么 T-Mobile US (TMUS) 被指控阻止无线竞争对手？",
-    "new": true
+    "new": false
    },
    {
     "id": "24hja2",
@@ -20879,7 +21033,7 @@
     "url": "https://247wallst.com/investing/2026/12/10/jefferies-sheila-kahyaoglu-has-a-210-target-on-spacex-the-stock-is-down-14-since-its-june-debut-and-her-case-rests-on-the-ai-buildout/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Jefferies 的 Sheila Kahyaoglu 对 SpaceX 的目标是 210 美元。自 6 月上市以来，该股已下跌 14%，她的论点取决于人工智能的发展",
-    "new": true
+    "new": false
    },
    {
     "id": "vifiq4",
@@ -20890,7 +21044,7 @@
     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64063555/musk-tesla-payday-spacex-merger?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "埃隆·马斯克还能赚到他 1 万亿美元的特斯拉发薪日吗？这是预测市场的说法",
-    "new": true
+    "new": false
    },
    {
     "id": "ya9h2m",
@@ -21276,127 +21430,6 @@
     "first": "2026-12-08",
     "zh": "特斯拉与 SpaceX 的合并将创建第五大公共比特币金库",
     "new": false
-   },
-   {
-    "id": "ydehzd",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
-    "url": "https://www.fool.com/investing/2026/12/08/anthropic-vs-spacex-which-stock-is-the-better-buy/?.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "Anthropic vs. SpaceX：哪只股票更值得购买？",
-    "new": false
-   },
-   {
-    "id": "c4cgt8",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk",
-    "url": "https://www.tikr.com/blog/anthropic-will-pay-spacex-as-much-as-3-1-billion-a-month-that-makes-it-spacexs-biggest-ai-risk?ref=yahoofinance&tlnk=yf-261208-cvffw96r&.tsrc=rss",
-    "first": "2026-12-08",
-    "zh": "Anthropic 将“每月向 SpaceX 支付 31 亿美元”。这使其成为 SpaceX 最大的人工智能风险",
-    "new": false
-   },
-   {
-    "id": "jvezvu",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Five State Finance Chiefs Sound Alarm Over Anthropic’s Rapid Stock Index Entry",
-    "url": "https://stocktwits.com/news-articles/markets/equity/five-state-finance-chiefs-sound-alarm-over-anthropic-s-rapid-stock-index-entry/cN5K5XzR9Hz?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "五位国家财政负责人对 Anthropic 快速进入股票指数发出警报",
-    "new": false
-   },
-   {
-    "id": "fkzwth",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
-    "url": "https://www.fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related/?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "为什么 SpaceX 的股价今天上涨（提示：与特斯拉相关）",
-    "new": false
-   },
-   {
-    "id": "glyirg",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "SpaceX’s 180-Day Lockup Ends: $102 Billion of Stock Can Trade Tomorrow, Days After Tesla Merger Talks Died",
-    "url": "https://www.tikr.com/blog/spacexs-180-day-lockup-ends-102-billion-of-stock-can-trade-tomorrow-days-after-tesla-merger-talks-died?ref=yahoofinance&tlnk=yf-261208-q72qh6gm&.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "SpaceX 180 天禁售期结束：特斯拉合并谈判结束几天后，价值 1020 亿美元的股票明天可以交易",
-    "new": false
-   },
-   {
-    "id": "83ysx4",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
-    "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-micron%2C-spacex%2C.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Nvidia、Micron、SpaceX、Tesla、Charter、Toll Brothers 以及更多解释当今市场的股票",
-    "new": false
-   },
-   {
-    "id": "le94ij",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-quick-entry-major-indexes-212606615.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Anthropic 快速进入主要指数面临国家阻力",
-    "new": false
-   },
-   {
-    "id": "ry1z1g",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-    "url": "https://finance.yahoo.com/m/484f3a21-4631-32a3-9a8b-23dcd9df5df3/musk-makes-merger-jokes-as.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "当太空部队利用 SpaceX 和火箭实验室执行任务时，马斯克开玩笑说合并。 ARK 购买 SPCX 股票。",
-    "new": false
-   },
-   {
-    "id": "9qqlsy",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-talks-collapse-210820615.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "特斯拉与 SpaceX 合并谈判破裂——丹·艾夫斯仍预计在某个时候达成交易",
-    "new": false
-   },
-   {
-    "id": "m3fha0",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Jim Chanos Sizes SpaceX’s Funding Needs: “That’s $1T.” Its 2027 Capex Alone Could Reach $240 Billion",
-    "url": "https://www.tikr.com/blog/jim-chanos-sizes-spacexs-funding-needs-thats-1t-its-2027-capex-alone-could-reach-240-billion?ref=yahoofinance&tlnk=yf-261208-gh2vrhm2&.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "Jim Chanos 评估了 SpaceX 的资金需求：“那是 1T 美元。”仅 2027 年资本支出就可能达到 2400 亿美元",
-    "new": false
-   },
-   {
-    "id": "yq4fzz",
-    "d": "2026-12-08",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "The Tesla-SpaceX Merger Is Delayed, Not Dead. What It Means for Both Stocks.",
-    "url": "https://finance.yahoo.com/m/650d98de-fcd2-3f6e-8f1d-83dccd226d0c/the-tesla-spacex-merger-is.html?.tsrc=rss",
-    "first": "2026-12-09",
-    "zh": "特斯拉与 SpaceX 的合并是被推迟了，但并没有结束。这对两只股票意味着什么。",
-    "new": false
    }
   ],
   "2105.HK": [
@@ -21436,6 +21469,17 @@
   ],
   "2359.HK": [
    {
+    "id": "nf9drw",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "WuXi AppTec Receives \"Double A\" Score from CDP for Climate Change and Water Security Leadership for the Second Consecutive Year",
+    "url": "https://finance.yahoo.com/healthcare/articles/wuxi-apptec-receives-double-score-000000493.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "药明康德连续第二年获得 CDP 气候变化和水安全领导力“双 A”评分",
+    "new": true
+   },
+   {
     "id": "6z68vf",
     "d": "2026-12-14",
     "type": "news",
@@ -21466,7 +21510,7 @@
     "url": "https://finance.yahoo.com/healthcare/articles/outsourced-clinical-trials-formulation-global-151500221.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "外包临床试验和制剂 - 2026-2032 年全球战略业务报告，包括 IQVIA、ICON、药明康德、Charles River 和其他主要参与者",
-    "new": true
+    "new": false
    },
    {
     "id": "84dhwf",
@@ -21702,6 +21746,17 @@
     "new": true
    },
    {
+    "id": "1vqars",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Washington Is Restricting China's Access To Nvidia Chips. Alibaba And Tencent Are Eyeing US Data Centers Instead.",
+    "url": "https://www.ibtimes.com/alibaba-tencent-us-data-centers-ai-computing-3811023?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "华盛顿正在限制中国获得 Nvidia 芯片。阿里巴巴和腾讯转而关注美国数据中心。",
+    "new": true
+   },
+   {
     "id": "mwyypk",
     "d": "2026-12-15",
     "type": "news",
@@ -21820,7 +21875,7 @@
     "url": "https://app.moby.co/home/news/news-tencent-goes-deeper-into-ubisoft-as-the-turnaround-gets-more-expensive?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "腾讯进一步进军育碧，转型成本越来越高",
-    "new": true
+    "new": false
    },
    {
     "id": "x4r50i",
@@ -21831,7 +21886,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/488-million-reason-why-ubisoft-145030045.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "育碧股价今天飙升 4.88 亿美元的原因",
-    "new": true
+    "new": false
    },
    {
     "id": "vnccyg",
@@ -22749,6 +22804,17 @@
   ],
   "CMPS.O": [
    {
+    "id": "76wia9",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "COMPASS Pathways (CMPS) Stock May Be Above Fair Value Following COMP360 First Mover News",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/compass-pathways-cmps-stock-may-001704771.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "继 COMP360 先行者新闻之后，COMPASS Pathways (CMPS) 股票可能高于公允价值",
+    "new": true
+   },
+   {
     "id": "jxmpub",
     "d": "2026-12-17",
     "type": "news",
@@ -23026,6 +23092,17 @@
   ],
   "LLY.N": [
    {
+    "id": "uqlzxf",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nvo-stock-advances-after-hours-on-glemway-fda-nod-intensifying-obesity-market-share-fight-with-lilly/cNddP6VRa2y?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "NVO 股票在 Glemway FDA 批准后盘后上涨，加剧了与礼来公司的肥胖市场份额争夺战",
+    "new": true
+   },
+   {
     "id": "cj9yq5",
     "d": "2026-12-17",
     "type": "news",
@@ -23078,6 +23155,39 @@
     "url": "https://247wallst.com/investing/2026/12/17/your-dividend-fund-isnt-the-hiding-place-you-think-two-of-its-top-four-stocks-are-in-bear-markets/?.tsrc=rss",
     "first": "2026-12-17",
     "zh": "你的股息基金并不是你想象的藏身之所：其四大股票中有两只处于熊市",
+    "new": true
+   },
+   {
+    "id": "5ayee0",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "2 Weight-Loss Drug Stocks to Buy That Aren't Eli Lilly or Novo Nordisk",
+    "url": "https://www.fool.com/investing/2026/12/17/2-weight-loss-drug-stocks-to-buy-that-arent-eli-lilly-or-novo-nordisk/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "礼来（Eli Lilly）或诺和诺德（Novo Nordisk）以外的两只值得购买的减肥药股票",
+    "new": true
+   },
+   {
+    "id": "bvptup",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Eli Lilly Is Trying to Disrupt Its Own Business. Here's Why That's Great News for Investors",
+    "url": "https://www.fool.com/investing/2026/12/17/eli-lilly-is-trying-to-disrupt-its-own-business-here-s-why-that-s-great-news-for-investors/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "礼来公司正试图扰乱自己的业务。这就是为什么这对投资者来说是个好消息",
+    "new": true
+   },
+   {
+    "id": "uszcuf",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?",
+    "url": "https://www.fool.com/coverage/charts/2026/12/17/eli-lilly-vs-pfizer-which-pharma-giant-is-seeing-the-better-revenue-trend/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "礼来 (Eli Lilly) 与辉瑞 (Pfizer)：哪家制药巨头的收入趋势更好？",
     "new": true
    },
    {
@@ -23496,7 +23606,7 @@
     "url": "https://www.trefis.com/stock/vug/articles/634239/vug-etf-is-down-how-bad-have-its-falls-been/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "VUG 下降 16%。过去的跌倒有多严重？",
-    "new": true
+    "new": false
    },
    {
     "id": "rv5s2s",
@@ -23507,7 +23617,7 @@
     "url": "https://www.fool.com/investing/2026/12/11/eli-lilly-is-worth-more-than-1-2-trillion-could-buying-it-today-still-set-you-up-for-life/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "礼来公司 (Eli Lilly) 的市值超过 1.2 万亿美元。今天购买还能让你终生受益吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "15uk",
@@ -23518,7 +23628,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "美国银行的 Hartnett 表示，这 9 个拥挤的“优质避风港”面临债券轮换的风险",
-    "new": true
+    "new": false
    },
    {
     "id": "gs1f5u",
@@ -23529,7 +23639,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-captivating-investor-025448950.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "礼来公司 (LLY) 凭借来年的美好前景吸引投资者的兴趣",
-    "new": true
+    "new": false
    },
    {
     "id": "raioz6",
@@ -23540,7 +23650,7 @@
     "url": "https://www.trefis.com/stock/abbv/articles/634002/is-abbvie-priced-right-against-its-drug-peers/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "艾伯维 (AbbVie) 的定价是否适合其同行药物？",
-    "new": true
+    "new": false
    },
    {
     "id": "bqut5n",
@@ -23551,7 +23661,7 @@
     "url": "https://finance.yahoo.com/healthcare/articles/crbp-overlooked-play-medical-cannabis-131000498.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "CRBP 是医用大麻和肥胖问题上被忽视的游戏吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "rc0oi8",
@@ -23562,7 +23672,7 @@
     "url": "https://finance.yahoo.com/healthcare/articles/editas-clinical-pipeline-deliver-meaningful-130000060.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Editas 的临床管线能否在 2027 年取得有意义的进展？",
-    "new": true
+    "new": false
    },
    {
     "id": "4ayiwk",
@@ -23705,7 +23815,7 @@
     "url": "https://finance.yahoo.com/m/febf8eb8-f1a8-3c25-8a4c-87d88fa7edfc/mbx-rattled-eli-lilly%27s.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "MBX 震撼了礼来公司的减肥王国 — 并且增长了 64%。接下来是什么？",
-    "new": true
+    "new": false
    },
    {
     "id": "tir7tl",
@@ -23716,7 +23826,7 @@
     "url": "https://www.clinicaltrialsarena.com/news/fda-warning-letter-lilly-clinical-investigator-research-conduct/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "FDA 在警告信中指出礼来公司试验临床研究者的研究行为",
-    "new": true
+    "new": false
    },
    {
     "id": "nc4wkd",
@@ -23727,7 +23837,7 @@
     "url": "https://www.barchart.com/story/news/9223468/eli-lilly-has-a-new-weapon-in-the-weight-loss-market-wall-streets-bull-case-points-to-1-750-for-lly-stock?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "礼来公司在减肥市场有了新武器。华尔街的牛市预测 LLY 股票将达到 1,750 美元。",
-    "new": true
+    "new": false
    },
    {
     "id": "x51m6j",
@@ -23738,7 +23848,7 @@
     "url": "https://www.fool.com/investing/2026/12/10/viking-therapeutics-just-soared-13-is-the-stock-a-smart-buy-for-2027/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Viking Therapeutics 刚刚飙升 13%。 2027 年该股是明智买入吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "pnhgg8",
@@ -23749,7 +23859,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-stock-moves-214502369.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "礼来 (LLY) 股票走势 -2.68%：您应该知道什么",
-    "new": true
+    "new": false
    },
    {
     "id": "wzj8pq",
@@ -23903,7 +24013,7 @@
     "url": "https://www.tikr.com/blog/mbx-biosciences-soars-59-on-obesity-trial-results-ceo-says-data-exceeded-the-ambitious-target-profile?ref=yahoofinance&tlnk=yf-261209-64hqfvmr&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "MBX Biosciences 肥胖试验结果飙升 59%：首席执行官表示数据“超出了雄心勃勃的目标概况”",
-    "new": true
+    "new": false
    },
    {
     "id": "3c7enk",
@@ -24740,50 +24850,6 @@
     "first": "2026-12-02",
     "zh": "礼来公司 (Eli Lilly) 与主要生物技术合作伙伴大胆押注 10 亿美元人工智能药物",
     "new": false
-   },
-   {
-    "id": "5zfltn",
-    "d": "2026-12-01",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-drops-blunt-verdict-eli-183056907.html?.tsrc=rss",
-    "first": "2026-12-02",
-    "zh": "美国银行撤销对礼来公司、特斯拉、摩根大通的直言不讳的判决",
-    "new": false
-   },
-   {
-    "id": "xl9k1p",
-    "d": "2026-12-01",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Hims & Hers Just Dropped 44% in a Month. Is It Time to Sell, or Load Up?",
-    "url": "https://www.tikr.com/blog/hims-hers-just-dropped-44-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261201-c8mw9vvc&.tsrc=rss",
-    "first": "2026-12-02",
-    "zh": "Hims & Hers 一个月内下跌 44%。是时候出售还是装载？",
-    "new": false
-   },
-   {
-    "id": "heaxr0",
-    "d": "2026-12-01",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Eli Lilly Is Up 30% in a Year. UBS Sees Another 23%, and It’s Looking Past Obesity",
-    "url": "https://www.tikr.com/blog/eli-lilly-is-up-30-in-a-year-ubs-sees-another-23-and-its-looking-past-obesity?ref=yahoofinance&tlnk=yf-261201-j3w7q7f5&.tsrc=rss",
-    "first": "2026-12-02",
-    "zh": "礼来公司 (Eli Lilly) 一年内股价上涨 30%。瑞银集团 (UBS) 预计还有 23% 的人会肥胖，并且不再关注肥胖问题",
-    "new": false
-   },
-   {
-    "id": "asurl9",
-    "d": "2026-12-01",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Pfizer Is Running 10 Phase 3 Obesity Trials This Year. Here's What a Monthly GLP-1 Could Do for the Stock",
-    "url": "https://www.fool.com/investing/2026/12/01/pfizer-is-running-10-phase-3-obesity-trials-this-year-heres-what-a-monthly-glp-1-could-do-for-the-stock/?.tsrc=rss",
-    "first": "2026-12-02",
-    "zh": "辉瑞今年将进行 10 项第三阶段肥胖试验。以下是每月 GLP-1 可以为股票带来的好处",
-    "new": false
    }
   ],
   "688825.SH": [
@@ -25080,6 +25146,17 @@
     "new": true
    },
    {
+    "id": "7xecd4",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Is Robinhood a bank now? What its new charter bid would — and wouldn't do — for your money.",
+    "url": "https://finance.yahoo.com/markets/article/is-robinhood-a-bank-now-what-its-new-charter-bid-would--and-wouldnt-do--for-your-money-190211033.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Robinhood现在是一家银行吗？它的新特许经营投标会为你的钱做什么，不会做什么。",
+    "new": true
+   },
+   {
     "id": "jl2k65",
     "d": "2026-12-16",
     "type": "news",
@@ -25341,7 +25418,7 @@
     "url": "https://www.cryptoprowl.com/releases/robinhood-event-contracts-jump-117-in-november-crypto-trading-falls-48-8344?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Robinhood 活动合约 11 月猛增 117%，加密货币交易量下跌 48%",
-    "new": true
+    "new": false
    },
    {
     "id": "n8h93w",
@@ -25352,7 +25429,7 @@
     "url": "https://www.trefis.com/stock/hood/articles/634003/what-needs-to-be-true-to-buy-robinhood-stock/2026-12-11?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "购买 Robinhood 股票需要满足什么条件？",
-    "new": true
+    "new": false
    },
    {
     "id": "vey6w9",
@@ -25363,7 +25440,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-declines-overnight-robinhood-reports-362-9-b-in-total-platform-assets-options-crypto-volumes-fall/cN5FsNAR9Uf?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "HOOD 股票一夜之间下跌：Robinhood 报告平台资产总额为 362.9B 美元 - 期权、加密货币交易量下降",
-    "new": true
+    "new": false
    },
    {
     "id": "ydi1p6",
@@ -25429,7 +25506,7 @@
     "url": "https://www.fool.com/coverage/better-buy/2026/12/10/robinhood-markets-vs-morningstar-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Robinhood Markets 与 Morningstar：2027 年哪种金融股票更值得买入？",
-    "new": true
+    "new": false
    },
    {
     "id": "4wp17t",
@@ -25440,7 +25517,7 @@
     "url": "https://www.thestreet.com/crypto/investing/131-year-old-investment-bank-sees-48-upside-for-robinhood?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "拥有 131 年历史的投资银行认为 Robinhood 的上涨空间为 48%",
-    "new": true
+    "new": false
    },
    {
     "id": "jdc6ll",
@@ -25451,7 +25528,7 @@
     "url": "https://www.bankless.com/read/the-court-case-under-robinhoods-perps?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "罗宾汉犯罪嫌疑人的法庭案件",
-    "new": true
+    "new": false
    },
    {
     "id": "8pghuj",
@@ -25462,7 +25539,7 @@
     "url": "https://www.tikr.com/blog/overnight-flows-have-doubled-in-the-last-year-per-stephanie-guild-good-news-for-robinhood?ref=yahoofinance&tlnk=yf-261210-hq6457wp&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "根据 Stephanie Guild 的说法，隔夜资金流量“去年翻了一番”。罗宾汉的好消息",
-    "new": true
+    "new": false
    },
    {
     "id": "sbjkkp",
@@ -25473,7 +25550,7 @@
     "url": "https://www.trefis.com/stock/hood/articles/633687/why-did-robinhood-stock-jump/2026-12-10?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "罗宾汉股价为何上涨？",
-    "new": true
+    "new": false
    },
    {
     "id": "l1duq",
@@ -25484,7 +25561,7 @@
     "url": "https://finance.yahoo.com/markets/crypto/articles/robinhood-launches-crypto-perpetual-futures-140900635.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Robinhood推出加密货币永续合约：收入能否反弹？",
-    "new": true
+    "new": false
    },
    {
     "id": "64gm9e",
@@ -26794,17 +26871,6 @@
     "first": "2026-11-24",
     "zh": "Robinhood 第四季度回购加速超过 1 亿美元：积极信号？",
     "new": false
-   },
-   {
-    "id": "35km52",
-    "d": "2026-11-23",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "DraftKings Is the Real Winner in Kalshi’s New York Fight",
-    "url": "https://www.tikr.com/blog/draftkings-is-the-real-winner-in-kalshis-new-york-fight?ref=yahoofinance&tlnk=yf-261123-3wxhfxgq&.tsrc=rss",
-    "first": "2026-11-24",
-    "zh": "DraftKings 是 Kalshi 纽约之战的真正赢家",
-    "new": false
    }
   ],
   "SOFI.O": [
@@ -26828,6 +26894,28 @@
     "url": "https://www.tikr.com/blog/sofi-just-hit-a-new-52-week-low-down-10-in-a-week-after-the-feds-hike-time-to-load-up?ref=yahoofinance&tlnk=yf-261217-9j77g88p&.tsrc=rss",
     "first": "2026-12-17",
     "zh": "SoFi 刚刚触及 52 周新低，美联储加息后一周内下跌 10%。是时候加载了吗？",
+    "new": true
+   },
+   {
+    "id": "3usorh",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "SoFi Stock Has Lost More Than Half Its Value In 2026: What's Going On?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-stock-lost-more-half-230005498.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "SoFi 股票在 2026 年损失了一半以上：发生了什么？",
+    "new": true
+   },
+   {
+    "id": "59oc6m",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "SoFi’s Growth Momentum Hasn’t Broken. A 60% Drop in the Stock Is a Buying Opportunity.",
+    "url": "https://www.barchart.com/story/news/9327472/sofis-growth-momentum-hasnt-broken-a-60-drop-in-the-stock-is-a-buying-opportunity?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "SoFi 的增长势头并未中断。股票下跌 60% 是买入机会。",
     "new": true
    },
    {
@@ -27202,7 +27290,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-attracting-130003392.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SoFi Technologies, Inc. (SOFI) 正在吸引投资者的关注：以下是您应该了解的内容",
-    "new": true
+    "new": false
    },
    {
     "id": "ir68hp",
@@ -27213,7 +27301,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-on-track-to-post-2nd-week-of-decline-here-s-why-this-analyst-softened-its-bearish-stance/cN5FwptR9Un?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "SOFI 股票有望连续第二周下跌——这就是这位分析师软化看跌立场的原因",
-    "new": true
+    "new": false
    },
    {
     "id": "nv4dd2",
@@ -27224,7 +27312,7 @@
     "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "华尔街报道：Roblox 和 Ulta 赢得分析师青睐，而 Birkenstock、Adobe 和 Uber 则面临质疑",
-    "new": true
+    "new": false
    },
    {
     "id": "aaofu9",
@@ -27312,7 +27400,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-makes-surprising-u-202301564.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "美国银行对 SoFi 股票的态度出人意料地掉头",
-    "new": true
+    "new": false
    },
    {
     "id": "i6dphk",
@@ -27323,7 +27411,7 @@
     "url": "https://247wallst.com/investing/2026/12/10/3-stocks-with-price-targets-that-could-surprise-investors/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "3只股票的目标价格可能会让投资者感到惊讶",
-    "new": true
+    "new": false
    },
    {
     "id": "xg0dt3",
@@ -27334,7 +27422,7 @@
     "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-risk-reward-profile-154200568.html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "美银表示，SoFi Technologies 的风险回报状况在近期抛售后更加平衡",
-    "new": true
+    "new": false
    },
    {
     "id": "v9sjs",
@@ -27345,7 +27433,7 @@
     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/does-extreme-fear-really-signal-a-bitcoin-bottom-history-says-otherwise/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "极度恐惧真的预示着比特币触底吗？历史却另有说法",
-    "new": true
+    "new": false
    },
    {
     "id": "du63vz",
@@ -27356,7 +27444,7 @@
     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/bitcoin-is-headed-for-its-first-back-to-back-losing-years-what-comes-next/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "比特币即将迎来第一个连续亏损的年份。接下来会发生什么？",
-    "new": true
+    "new": false
    },
    {
     "id": "y3a6j9",
@@ -27367,7 +27455,7 @@
     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/could-you-soon-hold-xrp-in-the-same-brokerage-account-as-your-stocks/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "您很快就能在与您的股票相同的经纪账户中持有 XRP 吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "1m3chq",
@@ -27378,7 +27466,7 @@
     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/robert-kiyosaki-was-bullish-on-bitcoin-why-has-he-now-exited-crypto/?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "罗伯特清崎看好比特币。为什么他现在退出加密货币？",
-    "new": true
+    "new": false
    },
    {
     "id": "hvcny",
@@ -28545,28 +28633,6 @@
     "first": "2026-11-26",
     "zh": "Ja Rule 像沃伦·巴菲特一样进行投资。这是他买的东西",
     "new": false
-   },
-   {
-    "id": "fwdxcs",
-    "d": "2026-11-26",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "SOFI Stock Rebounds After Slumping To 52-Week Low: Retail Goes Bottom Fishing",
-    "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-rebounds-after-slumping-to-52-week-low-retail-goes-bottom-fishing/cNbx4RiR9Z2?.tsrc=rss",
-    "first": "2026-11-26",
-    "zh": "SOFI 股价跌至 52 周低点后反弹：零售业抄底",
-    "new": false
-   },
-   {
-    "id": "41zah",
-    "d": "2026-11-26",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "He Claimed Social Security at 62 to Pour Every $2,100 Check Into Bitcoin, Betting Growth Would Beat Waiting. Bitcoin’s November Plunge Wipes Out About a Quarter of His $50,400, and His Check Stays $900 a Month Smaller for Life",
-    "url": "https://247wallst.com/personal-finance/social-security/2026/11/26/he-claimed-social-security-at-62-to-pour-every-2100-check-into-bitcoin-betting-growth-would-beat-waiting-bitcoins-november-plunge-wipes-out-about-a-quarter-of-his-50400-and-his-check-stays-9/?.tsrc=rss",
-    "first": "2026-11-26",
-    "zh": "他在 62 岁时领取了社会保障，将每 2,100 美元的支票投入比特币，押注增长将战胜等待。比特币 11 月暴跌让他的 50,400 美元蒸发了约四分之一，而他的支票终生每月减少 900 美元",
-    "new": false
    }
   ],
   "ABCL.O": [
@@ -29070,6 +29136,17 @@
   ],
   "MRNA.O": [
    {
+    "id": "5mioxs",
+    "d": "2026-12-18",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "人工智能强劲反弹后，美光盈利未能给人留下深刻印象，纳斯达克期货下跌——NVDA、MU、MRNA、GOOG成为焦点",
+    "new": true
+   },
+   {
     "id": "2f77bx",
     "d": "2026-12-17",
     "type": "news",
@@ -29199,6 +29276,105 @@
     "url": "https://www.tikr.com/blog/moderna-soars-14-on-vaccine-data-ceo-hails-promise-for-the-first-time-in-another-tumor-type?ref=yahoofinance&tlnk=yf-261217-6q4rf78x&.tsrc=rss",
     "first": "2026-12-17",
     "zh": "Moderna 因疫苗数据飙升 14%：首席执行官欢呼承诺“首次在另一种肿瘤类型中”",
+    "new": true
+   },
+   {
+    "id": "q1m52z",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+    "url": "https://finance.yahoo.com/m/3c664bdc-c722-34c8-8b0b-8dc8e1a722ef/nvidia%2C-anthropic%2C-micron%2C.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Nvidia、Anthropic、Micron、Alphabet、Moderna、埃森哲以及更多解释当今市场的股票",
+    "new": true
+   },
+   {
+    "id": "j48kxw",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Moderna’s Bladder Cancer Win Is Real. At $89 Billion, So Is the Risk.",
+    "url": "https://finance.yahoo.com/m/8abbb36b-0a56-36b4-8c3c-337492d6ce65/moderna%E2%80%99s-bladder-cancer-win.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Moderna 在膀胱癌方面的胜利是真实的。 890 亿美元的风险也同样如此。",
+    "new": true
+   },
+   {
+    "id": "q89cpk",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Moderna Shoots 10% Higher On Cancer Vaccine Data; But Analysts Have Questions",
+    "url": "https://finance.yahoo.com/m/1be26f13-7249-3b6b-ad8a-9aaa7ca58228/moderna-shoots-10%25-higher-on.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "Moderna 的癌症疫苗数据增长了 10%；但分析师有疑问",
+    "new": true
+   },
+   {
+    "id": "bnt81a",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Why Moderna Soared Today",
+    "url": "https://www.fool.com/investing/2026/12/17/why-moderna-soared-today/?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "为什么 Moderna 今天飙升",
+    "new": true
+   },
+   {
+    "id": "c67n9u",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+    "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-204604140.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "行业动态：医疗保健股下午晚些时候上涨",
+    "new": true
+   },
+   {
+    "id": "9gcsf9",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Citi Sees ‘Limited Reason’ For More Optimism On Moderna-Merck Cancer Vaccine; RBC Calls Companies’ Latest Update ‘Clearly Exciting’",
+    "url": "https://stocktwits.com/news-articles/markets/equity/citi-sees-limited-reason-for-more-optimism-on-moderna-merck-cancer-vaccine-rbc-calls-companies-latest-update-clearly-exciting/cNdcrf5Ra2w?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "花旗认为对 Moderna-Merck 癌症疫苗更加乐观的“理由有限”；加拿大皇家银行称公司的最新更新“显然令人兴奋”",
+    "new": true
+   },
+   {
+    "id": "xjreqj",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Merck Stocks Rise 2.05% as Cancer Vaccine Clears Early Bladder Cancer Hurdle",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/merck-stocks-rise-2-05-185856026.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "癌症疫苗清除早期膀胱癌障碍，默克股价上涨 2.05%",
+    "new": true
+   },
+   {
+    "id": "c10txq",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Moderna Stocks Soar 12.25% as Bladder Cancer Vaccine Data Lifts Oncology Hopes",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-stocks-soar-12-25-185853168.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "膀胱癌疫苗数据提升肿瘤学希望，Moderna 股价飙升 12.25%",
+    "new": true
+   },
+   {
+    "id": "6j6x7m",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Sector Update: Healthcare Stocks Advance Thursday Afternoon",
+    "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-thursday-184429097.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "行业动态：医疗保健股周四下午上涨",
     "new": true
    },
    {
@@ -29375,7 +29551,7 @@
     "url": "https://finance.yahoo.com/m/47671ded-a1ca-365e-ad34-87c86f50399b/moderna-has-soared-this-year..html?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Moderna 今年股价飙升。其总裁刚刚出售了价值 2.2 亿美元的股票。",
-    "new": true
+    "new": false
    },
    {
     "id": "5sazk4",
@@ -29386,7 +29562,7 @@
     "url": "https://www.fastcompany.com/91632390/moderna-ceo-stephane-bancel-on-how-the-mrna-pioneer-is-devising-personalized-cancer-vaccines?.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Moderna 首席执行官 Stéphane Bancel 讲述 mRNA 先驱如何设计个性化癌症疫苗",
-    "new": true
+    "new": false
    },
    {
     "id": "ip3qqe",
@@ -30612,6 +30788,28 @@
     "new": true
    },
    {
+    "id": "dj9an8",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Coherent Soars 11%, Lumentum Up 11% as Chip Rally Extends on Easing China Trade Fears",
+    "url": "https://www.tikr.com/blog/coherent-soars-11-lumentum-up-11-as-chip-rally-extends-on-easing-china-trade-fears?ref=yahoofinance&tlnk=yf-261217-gpwchqp9&.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "中国贸易担忧缓解，芯片涨势延续，Coherent 飙升 11%，Lumentum 上涨 11%",
+    "new": true
+   },
+   {
+    "id": "9eh782",
+    "d": "2026-12-17",
+    "type": "news",
+    "src": "雅虎财经",
+    "title": "Marvell Technology (MRVL) Stock Sees Fair Value Cut As Analysts Reset Sector Multiples",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-technology-mrvl-stock-sees-231723266.html?.tsrc=rss",
+    "first": "2026-12-18",
+    "zh": "随着分析师重置行业倍数，Marvell Technology (MRVL) 股票公允价值下跌",
+    "new": true
+   },
+   {
     "id": "19pasg",
     "d": "2026-12-16",
     "type": "news",
@@ -30906,7 +31104,7 @@
     "url": "https://www.tikr.com/blog/lumentum-marvell-deal-50-percent-accretive?ref=yahoofinance&tlnk=yf-261211-6f9grxch&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Lumentum 首席执行官表示，Marvell 交易将为 Lumentum 持有者带来“50% 的增值”。这是问题所在",
-    "new": true
+    "new": false
    },
    {
     "id": "r59x60",
@@ -30917,7 +31115,7 @@
     "url": "https://www.tikr.com/blog/lumentum-is-up-51-in-a-year-but-half-off-its-high-should-holders-vote-yes-on-marvells-deal?ref=yahoofinance&tlnk=yf-261211-78f5g964&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Lumentum 一年内上涨 51%，但较最高点低一半。持有人应该对 Marvell 的交易投赞成票吗？",
-    "new": true
+    "new": false
    },
    {
     "id": "cj4y4o",
@@ -30972,7 +31170,7 @@
     "url": "https://www.tikr.com/blog/marvell-scale-up-optics-1-billion-run-rate-lumentum?ref=yahoofinance&tlnk=yf-261210-x5jh2vvx&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Marvell 的放大光学器件明年将从零增至“年化运行率 10 亿美元”",
-    "new": true
+    "new": false
    },
    {
     "id": "dl574d",
@@ -30983,7 +31181,7 @@
     "url": "https://www.tikr.com/blog/marvell-lumentum-33-billion-revenue-2027?ref=yahoofinance&tlnk=yf-261210-h44frhxg&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Marvell 首席执行官表示，合并后公司到 2027 年的营收将“约为 330 亿美元”，高于三个月前的 260 亿美元",
-    "new": true
+    "new": false
    },
    {
     "id": "xyjfqi",
@@ -30994,7 +31192,7 @@
     "url": "https://www.tikr.com/blog/marvell-grew-data-center-sales-75-broadcoms-ai-chips-just-grew-245?ref=yahoofinance&tlnk=yf-261210-c2jxvh38&.tsrc=rss",
     "first": "2026-12-11",
     "zh": "Marvell 数据中心销售额增长了 75%。 Broadcom 的 AI 芯片增长了 245%",
-    "new": true
+    "new": false
    },
    {
     "id": "nx5zud",
@@ -32325,28 +32523,6 @@
     "url": "https://247wallst.com/investing/2026/11/23/prediction-this-under-the-radar-ai-stock-could-have-a-big-2030-ahead-2/?.tsrc=rss",
     "first": "2026-11-23",
     "zh": "预测：这只不为人知的人工智能股票可能会在 2030 年迎来大涨",
-    "new": false
-   },
-   {
-    "id": "3o1bmg",
-    "d": "2026-11-23",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Why Lumentum Holdings Stock Trounced the Market Today",
-    "url": "https://www.fool.com/investing/2026/11/23/why-lumentum-holdings-stock-trounced-the-market-today/?.tsrc=rss",
-    "first": "2026-11-24",
-    "zh": "为什么 Lumentum Holdings 股票今天跑赢市场",
-    "new": false
-   },
-   {
-    "id": "6bwv2n",
-    "d": "2026-11-23",
-    "type": "news",
-    "src": "雅虎财经",
-    "title": "Should You Buy Marvell Technology Stock Before Dec. 1?",
-    "url": "https://www.fool.com/investing/2026/11/23/should-you-buy-marvell-technology-stock-before-dec-1/?.tsrc=rss",
-    "first": "2026-11-24",
-    "zh": "您应该在 12 月 1 日之前购买 Marvell 科技股票吗？",
     "new": false
    }
   ],
@@ -34347,6 +34523,23 @@
   "Michael Burry Closes Nvidia Put Position, Turns Long as Cathie Wood Trims": "Michael Burry 关闭 Nvidia 看跌头寸，转做多头，Cathie Wood 修剪",
   "DeepSeek invests in embodied AI startup Grid Robotics": "DeepSeek 投资实体人工智能初创公司 Grid Robotics",
   "TSMC confirms new $22.6 billion factory in Texas": "台积电确认在德克萨斯州投资 226 亿美元新建工厂",
-  "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners": "谷歌推出新的 Gemini 网络安全模型来选择网络合作伙伴"
+  "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners": "谷歌推出新的 Gemini 网络安全模型来选择网络合作伙伴",
+  "Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off": "电网运营商警告说，如果停电，数据中心将关灯",
+  "Novo gets US approval for next-gen obesity drug in race with Lilly": "Novo 与礼来公司竞争下一代肥胖药物获得美国批准",
+  "Agility’s Digit 5 humanoid has new legs, batteries, and safety upgrades": "Agility 的 Digit 5 人形机器人拥有新的腿、电池和安全升级",
+  "French investment manager Ardian hit by 'major' cybersecurity incident​ - Reuters": "法国投资管理公司 Ardian 遭遇“重大”网络安全事件​ - 路透社",
+  "French investment manager Ardian hit by 'major' cybersecurity incident​": "法国投资管理公司 Ardian 遭遇“重大”网络安全事件​",
+  "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says - Reuters": "Bessent表示，英伟达的H200是最先进的芯片，美国将出售给中国，但限制将提高 - 路透中文网",
+  "'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup": "“这东西不会去火星”：一家价值十亿美元的机器人初创公司的混乱内部",
+  "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year": "NVIDIA 高管预计机器人培训预算一年内将增加 10 倍",
+  "Former Nvidia engineer launches humanoid robotics venture after leaving company": "前英伟达工程师离开公司后创办了人形机器人公司",
+  "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal - Reuters": "面对两党的愤怒，商务部长卢特尼克转移了英伟达丑闻的责任 - 路透中文网",
+  "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel": "“这不太好”：霍华德·卢特尼克在参议院小组前进行辩护时的六点收获",
+  "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate - Reuters": "坎托·菲茨杰拉德 (Cantor Fitzgerald) 在美国参议院卢特尼克听证会之前为英伟达交易辩护 - 路透中文网",
+  "Agility Stock Soars on a $9 Billion Case for Humanoid Robots": "Agility 股价因 90 亿美元的人形机器人案例而飙升",
+  "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why": "新兴的网络安全公司可能会在对抗人工智能驱动的网络攻击中占据优势。这就是为什么",
+  "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’": "PLTR 股价一夜上涨：Alex Karp 称复制 Palantir 主权人工智能的公司产品“行不通”",
+  "SoFi Stock Eyes a 2027 Breakout: Is Now the Time to Buy the Dip?": "SoFi 股票着眼于 2027 年突破：现在是抄底时机吗？",
+  "Coinbase Hops on the Trading Card Trend": "Coinbase 紧随交易卡趋势"
  }
 }

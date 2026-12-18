@@ -1311,12 +1311,12 @@
   "name": "Cintas",
   "size": "大市值",
   "cut": 3,
-  "chg": null,
-  "at": null,
-  "px": null,
+  "chg": 3.58,
+  "at": "2026-12-17",
+  "px": 225.39,
   "mcap": 86399566000,
   "capPx": 225.39,
-  "mcapAt": null,
+  "mcapAt": 86399566000,
   "epsAct": 1.41,
   "epsEst": 1.365,
   "surp": 3.3,
@@ -1328,7 +1328,7 @@
   "q": "2026Q4",
   "addedAt": "2026-12-18T01:25:42.825Z",
   "zhDone": true,
-  "isNew": false
+  "isNew": true
  },
  {
   "d": "2026-12-17",
@@ -1337,12 +1337,12 @@
   "name": "CarMax",
   "size": "中型",
   "cut": 5,
-  "chg": null,
-  "at": null,
-  "px": null,
+  "chg": 13.9,
+  "at": "2026-12-17",
+  "px": 56.29,
   "mcap": 7014813700,
   "capPx": 56.29,
-  "mcapAt": null,
+  "mcapAt": 7014813700,
   "epsAct": 0.58,
   "epsEst": 0.397,
   "surp": 46.2,
@@ -1354,6 +1354,6 @@
   "q": "2026Q4",
   "addedAt": "2026-12-18T01:25:43.307Z",
   "zhDone": true,
-  "isNew": false
+  "isNew": true
  }
 ]
