@@ -13,6 +13,9 @@
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
 
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36";
+/* 2026-12-18: Nasdaq API 开始拒绝带 "Chrome/120.0 Safari/537.36" 的长 UA（fetch failed），
+   短 UA 实测 200。只在两个 Nasdaq 端点覆盖 UA，Yahoo/Eastmoney 仍用默认 UA。 */
+const UA_NASDAQ = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36";
 /* 日期按美东时区自动推算，云端定时运行不需要人工传入。
  * 北京 20:30 → 美东当天 07:30：pre=今天、post=昨天（完整）
  * 北京 07:30 → 美东当天 18:30：pre=今天（可回填收盘）、post=昨天 */
@@ -376,7 +379,7 @@ let CALCACHE = {};
 try { CALCACHE = JSON.parse(readFileSync("cal-cache.json", "utf8")); } catch {}
 
 async function cal(date, session) {
-  const fresh = (await jget(`https://api.nasdaq.com/api/calendar/earnings?date=${date}`))?.data?.rows || [];
+  const fresh = (await jget(`https://api.nasdaq.com/api/calendar/earnings?date=${date}`, { "User-Agent": UA_NASDAQ }))?.data?.rows || [];
   const tagged = fresh.filter((r) => r.time === session).map((r) => r.symbol);
   const key = `${date}|${session}`;
   const c = CALCACHE[key];
@@ -844,7 +847,7 @@ const cleanName = (s) => String(s || "")
 let universe = [];
 try {
   const s = await jget("https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=25&offset=0&download=true", {
-    Origin: "https://www.nasdaq.com", Referer: "https://www.nasdaq.com/",
+    "User-Agent": UA_NASDAQ, Origin: "https://www.nasdaq.com", Referer: "https://www.nasdaq.com/",
   });
   universe = (s?.data?.rows || [])
     .map((x) => ({
@@ -1069,9 +1072,19 @@ console.log("新高候选（收盘价进入 52 周高点 3% 带内）：" + cand
 for (const { sym, q, nm, u, px } of candidates) {
   try {
     const rows = (await chart(sym, "10y")).rows;
-    if (!rows.length || rows[rows.length - 1].date !== usCloseDate) continue; /* 日线未覆盖该交易日，放弃 */
+    if (!rows.length) continue;
+    /* 2026-12-18: Yahoo 10y 日线结算延迟——指数(^GSPC)已落 usCloseDate，但多数个股末根仍是前一交易日，
+       导致严格 > 基准恒不成立（假阴性坑，+3% 大涨日却只扫到 1 只）。quote v7 的 regularMarketDayHigh/
+       regularMarketPrice 已结算到 usCloseDate（regularMarketTime=16:00ET）。当 chart 末根落后时，
+       用已结算的 quote 当日盘中最高价+收盘价合成当日 bar 追加到历史尾部，再走同一套 highMeta 口径
+       （当日盘中最高价严格大于过去52周/上市以来最高盘中价，基准不含当日）——口径不变，仅补结算延迟。 */
+    if (rows[rows.length - 1].date < usCloseDate) {
+      const dh = q.regularMarketDayHigh, cp = q.regularMarketPrice;
+      if (dh == null || cp == null) continue; /* quote 也无当日数据才真正放弃 */
+      rows.push({ date: usCloseDate, high: +dh, close: +cp });
+    }
     const m = highMeta(rows);
-    if (!m || (!m.w52 && !m.ath)) continue;
+    if (!m || m.date !== usCloseDate || (!m.w52 && !m.ath)) continue;
     let type = m.w52 ? "52w" : null;
     if (m.ath) {
       /* 10 年窗口装不下全部历史时（如 2000 年泡沫高点），用全历史月线确认。
