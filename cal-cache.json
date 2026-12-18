@@ -898,5 +898,19 @@
  "2026-12-16|time-after-hours": {
   "at": "2026-12-18T01:20:13.806Z",
   "symbols": []
+ },
+ "2026-12-18|time-pre-market": {
+  "at": "2026-12-18T17:48:55.802Z",
+  "symbols": [
+   "CCL",
+   "DRI",
+   "WGO",
+   "CSPI",
+   "TKLF"
+  ]
+ },
+ "2026-12-17|time-after-hours": {
+  "at": "2026-12-18T17:48:55.827Z",
+  "symbols": []
  }
 }
