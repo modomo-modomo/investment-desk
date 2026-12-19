@@ -1,6 +1,6 @@
 window.FED_DATA = {
  "meta": {
-  "syncedAt": "2026-12-18T17:51:54.164Z",
+  "syncedAt": "2026-12-19T02:29:26.766Z",
   "board": [
    {
     "zh": "沃什",
@@ -62,21 +62,21 @@ window.FED_DATA = {
   "effr": 4.14,
   "target": "4–4.25%",
   "effrDate": "2026-12-17",
-  "futPx": 4.165000000000006,
+  "futPx": 4.170000000000002,
   "futSym": "ZQF27.CBT",
-  "futAt": "2026-12-19 01:22",
+  "futAt": "2026-12-19 05:59",
   "path": [
    {
     "d": "2027-03-17",
-    "implied": 4.526
+    "implied": 4.522
    },
    {
     "d": "2027-04-28",
-    "implied": 4.615
+    "implied": 4.605
    },
    {
     "d": "2027-06-09",
-    "implied": 4.703
+    "implied": 4.692
    }
   ],
   "src": "自算：EFFR 4.14%（纽约联储 2026-12-17）+ 30 天联邦基金期货 ZQF27.CBT 及后续月份（Yahoo 行情）。算法同 CME FedWatch；CME 官网已封禁脚本抓取，故不引用其数字"
