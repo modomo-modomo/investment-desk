@@ -1,6 +1,6 @@
 window.YF_DATA = {
  "meta": {
-  "syncedAt": "2026-12-25T18:57:25.397Z",
+  "syncedAt": "2026-12-25T23:37:35.185Z",
   "source": "Yahoo Finance / Nasdaq",
   "preDate": "2026-12-25",
   "postDate": "2026-12-24"
@@ -416,7 +416,110 @@ window.YF_DATA = {
    "2027-02-11"
   ]
  },
- "crosscheck": null,
+ "crosscheck": {
+  "rows": [
+   {
+    "t": "TSLA",
+    "chart": 394.02,
+    "quote": 394.02,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "META",
+    "chart": 730.22,
+    "quote": 730.22,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "IREN",
+    "chart": 12.65,
+    "quote": 12.65,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "NBIS",
+    "chart": 95.31,
+    "quote": 95.31,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "CRWV",
+    "chart": 55.74,
+    "quote": 55.74,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "BE",
+    "chart": 217.51,
+    "quote": 217.51,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "AMD",
+    "chart": 487.62,
+    "quote": 487.62,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "TSM",
+    "chart": 349.85,
+    "quote": 349.85,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "TER",
+    "chart": 226.39,
+    "quote": 226.39,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "ONTO",
+    "chart": 171.42,
+    "quote": 171.42,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "NET",
+    "chart": 395.37,
+    "quote": 395.37,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "RBRK",
+    "chart": 141.25,
+    "quote": 141.25,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "OKTA",
+    "chart": 231.07,
+    "quote": 231.07,
+    "diffPct": 0,
+    "ok": true
+   },
+   {
+    "t": "CHKP",
+    "chart": 185.06,
+    "quote": 185.06,
+    "diffPct": 0,
+    "ok": true
+   }
+  ],
+  "okCount": 14,
+  "total": 14
+ },
  "tracks": {
   "app": [
    {
@@ -648,7 +751,7 @@ window.YF_DATA = {
     "sym": "600584.SS",
     "price": 48.45,
     "chg": -4.32,
-    "d20": 2.67,
+    "d20": 1.36,
     "ytd": 26.3,
     "ccy": "¥",
     "mcap": 86697132032
@@ -658,7 +761,7 @@ window.YF_DATA = {
     "sym": "002156.SZ",
     "price": 37.8,
     "chg": -3.65,
-    "d20": 4.97,
+    "d20": 3.62,
     "ytd": -4.4,
     "ccy": "¥",
     "mcap": 60245553152
@@ -752,7 +855,7 @@ window.YF_DATA = {
     "sym": "002050.SZ",
     "price": 35.37,
     "chg": -1.86,
-    "d20": 10.84,
+    "d20": 14.1,
     "ytd": -37.15,
     "ccy": "¥",
     "mcap": 148814512128
@@ -762,7 +865,7 @@ window.YF_DATA = {
     "sym": "601689.SS",
     "price": 50.94,
     "chg": -4.87,
-    "d20": 3.64,
+    "d20": 11.74,
     "ytd": -33.85,
     "ccy": "¥",
     "mcap": 88525340672
@@ -772,7 +875,7 @@ window.YF_DATA = {
     "sym": "688017.SS",
     "price": 324.9,
     "chg": -2.61,
-    "d20": 34.59,
+    "d20": 42.79,
     "ytd": 70.05,
     "ccy": "¥",
     "mcap": 59563958272
@@ -824,7 +927,7 @@ window.YF_DATA = {
     "sym": "688608.SS",
     "price": 123,
     "chg": -6.32,
-    "d20": 15.49,
+    "d20": 20.33,
     "ytd": -27.99,
     "ccy": "¥",
     "mcap": 29245296640
@@ -834,7 +937,7 @@ window.YF_DATA = {
     "sym": "688018.SS",
     "price": 156.3,
     "chg": -6.79,
-    "d20": 7.81,
+    "d20": 11.32,
     "ytd": 22.73,
     "ccy": "¥",
     "mcap": 36634267648
@@ -844,7 +947,7 @@ window.YF_DATA = {
     "sym": "603893.SS",
     "price": 213.2,
     "chg": -10,
-    "d20": 10.08,
+    "d20": 10.78,
     "ytd": 14.56,
     "ccy": "¥",
     "mcap": 90272423936
@@ -926,7 +1029,7 @@ window.YF_DATA = {
     "sym": "688561.SS",
     "price": 31.29,
     "chg": 4.96,
-    "d20": 45,
+    "d20": 49.07,
     "ytd": -14.72,
     "ccy": "¥",
     "mcap": 21347688448
@@ -936,7 +1039,7 @@ window.YF_DATA = {
     "sym": "300454.SZ",
     "price": 164,
     "chg": 4.96,
-    "d20": 59.39,
+    "d20": 60.76,
     "ytd": 36.58,
     "ccy": "¥",
     "mcap": 70779994112
@@ -24145,7 +24248,7 @@ window.YF_DATA = {
   ]
  },
  "earnBeat": {
-  "updatedAt": "2026-12-25T18:57:25.397Z",
+  "updatedAt": "2026-12-25T23:37:35.185Z",
   "quarters": [
    {
     "q": "2026Q4",
@@ -26843,7 +26946,7 @@ window.YF_DATA = {
  "movers": {
   "date": "20261225",
   "closeDate": "2026-12-24",
-  "ts": "2026-12-25T18:56:23.442Z",
+  "ts": "2026-12-25T23:34:34.888Z",
   "pool": 3682,
   "universe": 3686,
   "preTotal": 0,
