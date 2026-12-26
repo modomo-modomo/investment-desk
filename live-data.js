@@ -1,6 +1,6 @@
 window.WIND_LIVE = {
  "meta": {
-  "syncedAt": "2026-12-25T23:32:17.245Z",
+  "syncedAt": "2026-12-26T03:13:39.012Z",
   "source": "Yahoo Finance",
   "stockDate": "20261225",
   "indexDate": "20261225",
@@ -631,8 +631,8 @@ window.WIND_LIVE = {
    "level": 60245.04,
    "prev": 60615.39,
    "chg": -0.61,
-   "d5": 0.8,
-   "d20": 5.67,
+   "d5": -0.39,
+   "d20": 4.78,
    "amount": null
   },
   "KS11.GI": {

@@ -1,6 +1,6 @@
 window.FED_DATA = {
  "meta": {
-  "syncedAt": "2026-12-25T18:58:05.263Z",
+  "syncedAt": "2026-12-26T03:16:07.130Z",
   "board": [
    {
     "zh": "沃什",
