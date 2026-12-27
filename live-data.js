@@ -1,10 +1,10 @@
 window.WIND_LIVE = {
  "meta": {
-  "syncedAt": "2026-12-26T03:13:39.012Z",
+  "syncedAt": "2026-12-27T23:32:51.469Z",
   "source": "Yahoo Finance",
   "stockDate": "20261225",
   "indexDate": "20261225",
-  "crossDate": "20261224"
+  "crossDate": "20261227"
  },
  "stocks": {
   "TSLA.O": {
@@ -832,11 +832,11 @@ window.WIND_LIVE = {
   "DXY": {
    "name": "美元指数",
    "unit": "1973年3月=100",
-   "date": "20261224",
+   "date": "20261227",
    "value": 106.064,
-   "d1": -0.29,
-   "d5": 0.01,
-   "d20": 2.17,
+   "d1": 0,
+   "d5": -0.21,
+   "d20": 2.31,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -844,11 +844,11 @@ window.WIND_LIVE = {
   "GOLD": {
    "name": "COMEX黄金(近月)",
    "unit": "美元/金衡盎司",
-   "date": "20261224",
+   "date": "20261227",
    "value": 3646.7,
-   "d1": 0.78,
-   "d5": -2.35,
-   "d20": 2.38,
+   "d1": 0,
+   "d5": -0.85,
+   "d20": 3.14,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -856,11 +856,11 @@ window.WIND_LIVE = {
   "SILVER": {
    "name": "COMEX白银(近月)",
    "unit": "美元/金衡盎司",
-   "date": "20261224",
+   "date": "20261227",
    "value": 42.753,
-   "d1": 0.78,
-   "d5": -1.31,
-   "d20": 4.89,
+   "d1": -0.17,
+   "d5": 0.02,
+   "d20": 6.74,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -868,11 +868,11 @@ window.WIND_LIVE = {
   "COPPER": {
    "name": "COMEX铜(近月，折美元/吨)",
    "unit": "美元/吨",
-   "date": "20261224",
+   "date": "20261227",
    "value": 12155.19,
-   "d1": 1.07,
-   "d5": 1.88,
-   "d20": 2.82,
+   "d1": -0.66,
+   "d5": 2.42,
+   "d20": 3.39,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -880,11 +880,11 @@ window.WIND_LIVE = {
   "WTI": {
    "name": "WTI原油(近月)",
    "unit": "美元/桶",
-   "date": "20261224",
+   "date": "20261227",
    "value": 80.93,
-   "d1": -0.44,
-   "d5": -0.71,
-   "d20": -1.37,
+   "d1": 0.67,
+   "d5": -0.39,
+   "d20": -3.29,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
@@ -892,11 +892,11 @@ window.WIND_LIVE = {
   "BRENT": {
    "name": "布伦特原油(近月)",
    "unit": "美元/桶",
-   "date": "20261224",
+   "date": "20261227",
    "value": 88.22,
-   "d1": -2.84,
-   "d5": -1.61,
-   "d20": -3.48,
+   "d1": 0.77,
+   "d5": -2,
+   "d20": -6.75,
    "dbp1": null,
    "dbp5": null,
    "dbp20": null
