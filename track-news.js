@@ -1,8 +1,8 @@
 window.TRACK_NEWS = {
  "meta": {
-  "syncedAt": "2026-12-29T20:21:01.455Z",
+  "syncedAt": "2026-12-30T03:39:11.935Z",
   "total": 600,
-  "fresh": 21,
+  "fresh": 17,
   "window": 21,
   "sources": {
    "futu": {
@@ -20,19 +20,19 @@ window.TRACK_NEWS = {
    "media": {
     "ok": 2,
     "fail": 1,
-    "n": 10,
+    "n": 3,
     "label": "财经媒体"
    },
    "search": {
     "ok": 7,
     "fail": 2,
-    "n": 49,
+    "n": 57,
     "label": "赛道检索"
    },
    "kol": {
     "ok": 1,
     "fail": 0,
-    "n": 12,
+    "n": 11,
     "label": "KOL 观点"
    },
    "x": {
@@ -44,24 +44,134 @@ window.TRACK_NEWS = {
    }
   },
   "byKind": {
-   "media": 508,
-   "kol": 79,
+   "media": 506,
+   "kol": 81,
    "pod": 13
   },
   "byTrack": {
-   "pkg": 69,
-   "app": 76,
-   "infra": 150,
-   "sec": 41,
-   "phy": 113,
+   "phy": 118,
+   "cpu": 40,
+   "fin": 48,
+   "pkg": 68,
+   "app": 73,
+   "infra": 151,
+   "sec": 40,
    "bio": 32,
-   "cpu": 39,
-   "fin": 49,
-   "edge": 31
+   "edge": 30
   },
   "note": "富途个股资讯（聚合中文财经媒体）+ 播客（All-In/Stratechery/Sharp Tech/No Priors/Acquired/硅谷101）+ 财经媒体（CNBC/Seeking Alpha/Reuters）+ 赛道关键词检索 + KOL 观点（媒体转述）"
  },
  "items": [
+  {
+   "t": "2026-12-30 10:37",
+   "d": "2026-12-30",
+   "track": "phy",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0VNTU9mRnlvMHlSWnNHejZER0U5UndvaURvcGN0bEd5aTllWHFBUlBMVXJZSzZ2OGdoV2phdmZxdFVJUk42ZGxwdEM4cjB0SktVd2pFNllBNTBhSTZGN2Y3Z0VGRVNrelpSTUJfbHg2NUo0UldEMjRwTlE1UVJnekxQWXVCZTFQc3FzYWhPRVJFTFo2cHA3cGVaUnU?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-30 10:01",
+   "d": "2026-12-30",
+   "track": "phy",
+   "kind": "media",
+   "src": "Unite.AI",
+   "title": "XPENG CEO Sees Humanoid Robot Profits Passing Autos Within Four Years",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzQ4d0RRWDhSQndXbURWMXlEMExVOUdjT0ZoUFZHZXZLZkkyeTNQek54ejI1U0JTYzJmRFd4YXdCeUl0MWljdDRlamRDMGZEOGJkTVhUYmRQUFc4Tktub2ZYTDA5dHQ0VVZHU2thTXVuRUZzeG1ZODFLbl95NVhiN3o4OFQwb2JxaUpvNFN5YVFtYjlBdHc?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-30 09:03",
+   "d": "2026-12-30",
+   "track": "phy",
+   "kind": "media",
+   "src": "36Kr",
+   "title": "From Exhibition Booths to Workstations: 6 Key 2026 Insights into Domestic Humanoid Robots",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yZ3MtN3FPXzhoSVdzRVZVS04xSlNNS002VjBpUXFJY25qMlRXV0xkYkZFN3gzbmFHYUxjdEVjQ2ZvSmhqZjZoMDBzb1NHOEtza3dz?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-30 08:20",
+   "d": "2026-12-30",
+   "track": "phy",
+   "kind": "media",
+   "src": "TradingView",
+   "title": "He Xiaopeng: Xpeng’s Humanoid Robot Business Could Outprofit Its Auto Business Within 3 to 4 Years",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVTFxWEx2WVQ5dkhIUW02SHlKWnl6MGc4SEs0OE9DVkF1Z3VaWDE1R1NWcng0S2JTN01LdHJyUGNCWlM2M0RlUE41andsOWxHblgwSDIxN3ptMUw0Q3ZFbUtVMEpCVVI5WHZKR09abThRanU1VURwOEhqWFFxV3c4T3hrN0hvWUNUeUt0NVFJWVNKbFJQLUdEamE2LXNUdHJ2YkQ4YnVSc2hHbFF1Y1M1Q3Z5LTZZeHRwYkI4UUdaQ0VQUVlSdWc5aHIyQXZsY24yWE42WUVEb01BNnllcGRsY05Ub0pYdGpVUV9weVBobjF6UQ?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-30 08:14",
+   "d": "2026-12-30",
+   "track": "cpu",
+   "kind": "media",
+   "src": "Seeking Alpha",
+   "title": "Anavex outlines cash runway through fiscal 2028 while targeting Q1 2027 topline pharmacology results",
+   "url": "https://seekingalpha.com/news/4687371-anavex-outlines-cash-runway-through-fiscal-2028-while-targeting-q1-2027-topline-pharmacology?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-30 08:14",
+   "d": "2026-12-30",
+   "track": "phy",
+   "kind": "media",
+   "src": "Startup Fortune",
+   "title": "XPeng Says Its IRON Humanoid Robot Could Out-Earn Its Cars Within Four Years",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHBoZllIUXB0d08xZlVDTTRFZTZaMlgtMmRRVU5hQk9GYlBUanVDSWhyWkI0S29xdHNhTmk1ZkU4LTFsMzJUT05xYTRuQVM2MmxBdGRvOWVrOXdHR1JLTFMzQ09sR2djZlFYVjhTRHB5RnM3QjRNZG5BMWh0ZmZfcF9aaVZhS0pidzhEV3lGR0JNM2w2RUYxUlNuTVBpb3BnaHE2bXBsdw?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-30 07:51",
+   "d": "2026-12-30",
+   "track": "phy",
+   "kind": "media",
+   "src": "Forbes",
+   "title": "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3hCbVAtS2U4YjB5WkZ2eFF1X2NTaHhDdW9PTmRCRWwwTkE5X0FLcVR5Z3ZWaWJwVWMzeUxvYmhxZkdyeWxCdHhkSFhzZ0VGN19lcm85bHdSN3F5aG1MY1JVU0VkRFpubldFai11Vkw0bGRGSlQ3RjB4bE9kZXJURmNLX0NrN21KbjVNUDdLeWstTU5YbWc5TWRFdXdWRWY3QkxnMlo0WldZLVJLYlJ5ZnJGbw?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-30 05:58",
+   "d": "2026-12-30",
+   "track": "fin",
+   "kind": "media",
+   "src": "Reuters",
+   "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZm9Uckp3ZUFKVmw1WkR3OWo0RGZpdUktdEJlR2NSMDVSSi1MSG1ZeTJsak5mNHN2OUJ6OWFWOVNQYWRiREVnaDhHR1d4anJJdmg5WFkwb0Y5cTNJUEtubzNUeGd4UEt3cXllbjFKVmplWktfbmd3VTJ5Q2RBSlhldmt6Rmc0ZWc1LWg4di1SU3FqMUJPYkZ1VDlMdXhJNnNLd2dBNw?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-30 05:45",
+   "d": "2026-12-30",
+   "track": "pkg",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "Here's Why TSMC (TSM) Fell More Than Broader Market",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWTJBb2hMdmJkbHVNUlFIbDJERVo5UkZfTW8tZkZMM2pua0ZGNm9JYWptTUJ5dnJ0bkpPbFNOTVVRSmpfQVdPcDROVW4yb1dzLXQ2NHdkRmo5bXNueTJyNF9hWk8wUHRKSGcwTGlNN0I2LTJHUEM1UlFqbDkxa2JvVHVJMkI4SVB5TkZQWnV3US0wdw?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-30 04:40",
+   "d": "2026-12-30",
+   "track": "fin",
+   "kind": "media",
+   "src": "Bloomberg.com",
+   "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5",
+   "snip": "",
+   "isNew": true
+  },
   {
    "t": "2026-12-30 02:27",
    "d": "2026-12-30",
@@ -71,7 +181,7 @@ window.TRACK_NEWS = {
    "title": "TSMC: Upgrading To Buy After 38% P/E Compression (NYSE:TSM)",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVE3Zk1Pa1BBNlpoOTJmc3BzbTZYeTdUQjk4dThub183WGllSVpaWWxaamJwX0x0SWlJam5LV0NiQmF2aEF2ejJCbDg2Tldaa0M4XzUwREthVmZVemIyaU9JUkhFOFFVcmJVaFFaVGpDZFEyZWRmVEFyOUI2ZXVwQm1ZOFVoenVmNXNBa1B1SDZOd3cya2gtaDVn?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-30 02:06",
@@ -82,7 +192,7 @@ window.TRACK_NEWS = {
    "title": "ServiceNow (NOW) Stock May Be Overvalued On AI Lawsuit Claims",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXVCZ3RMQ2FJMmplMHpjZnA0OTVPbEtoZGtrRWdEdUd3RFNobEFqWWhfa3JWdEVyT3BxYnJIcF9WcDQ0YU5yOVU0ZTdTX1BhZlh0VjRqZGM3Q1BNeklRbVZjZXh5MTZjbi1lSFVoMG9jdnhZNnRQdTdHRHJ6bzMydWtrbUdXTjI5UjBkVEJSQWtIY3dJTUVfb3I2SjFidU01UlE?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-30 01:14",
@@ -93,7 +203,7 @@ window.TRACK_NEWS = {
    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
    "snip": "Nvidia's grip on AI market loosens as Huang's troubles persist Reuters",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-30 00:31",
@@ -104,7 +214,7 @@ window.TRACK_NEWS = {
    "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1pDV3pVSXFjeEhDbnJ3T2c4OVREUnctbS1fd3RaV0o5Y3hvNmppTGZDYTFmWDJSMmNlaEU1TFhUMnRNNzVuX1R3R1o5YzUyZ05pQ2NSVVhwV1A4dEZ2UFl3TzJHbk4xdDhrTjh2X2o0cXN3RHhRTi1NUkVDVnl4dFpPSWNNYl9LMTZ1dzFaN3BCYUI0d2k0S1l0eHBTRVdSelFWY1BXOGFBT3pmQVFyTlpfdzhFWFEwVkQ3Z3RWdw?oc=5",
    "snip": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers Reuters",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-30 00:02",
@@ -115,7 +225,7 @@ window.TRACK_NEWS = {
    "title": "Three Dutch banks limit service due to cybersecurity threats - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBmM05xS1BpVklPdDktcTNTc1NhQWQyVktGZDNVOG8zVWcwazlSVGVUQ1h6QXM0dmhqYzk5MG81T1BJbGt2bXNNWmlfRG45NXdRVWNFUzAtTmJsdnV4UjBrRnBtTGRuSUEydVA5UUlCUDNVZWdqMnpfVWh5YzNaTzh3OUZwTkljZnZoOGJfYllxVXNoRW02aG9HTEJITmlOempUT2o2Z0JmbzB3VFo0?oc=5",
    "snip": "Three Dutch banks limit service due to cybersecurity threats Reuters",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-30 00:02",
@@ -126,7 +236,7 @@ window.TRACK_NEWS = {
    "title": "Three Dutch banks limit service due to cybersecurity threats",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBmM05xS1BpVklPdDktcTNTc1NhQWQyVktGZDNVOG8zVWcwazlSVGVUQ1h6QXM0dmhqYzk5MG81T1BJbGt2bXNNWmlfRG45NXdRVWNFUzAtTmJsdnV4UjBrRnBtTGRuSUEydVA5UUlCUDNVZWdqMnpfVWh5YzNaTzh3OUZwTkljZnZoOGJfYllxVXNoRW02aG9HTEJITmlOempUT2o2Z0JmbzB3VFo0?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 23:57",
@@ -137,7 +247,7 @@ window.TRACK_NEWS = {
    "title": "Michael Burry Just Shorted Palantir at $208. JPMorgan Sees $262. I’m Still Buying",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMW1pWWdhcEg5T1JKWXVjajlESEZPUWlUU0k1ZVdpbm5mRlpnSWVPeFRSVXgxcVZicnhZNk8xUDJQVnhGX0dlODIteUlRU3p0WWMxQTlYNVR5ZEswb0EzSWdwQU9aQlZkeFlqWE1XQzNMZ2RXNzk0b29fcjZEMnRpMWYxVFhGOWxuY3NfbU9Gc2JSeGZleDRMdlpMMlczbXd1Z1E?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 23:56",
@@ -147,6 +257,28 @@ window.TRACK_NEWS = {
    "src": "Cathie Wood（媒体转述）",
    "title": "Cathie Wood's ARK Boosted Its TSMC Stake 29% in Two Weeks. Now TSMC Reportedly Plans to Raise Chip Prices Up to 10%, and the Stock Has Jumped 15% This Year",
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOMnNVcEN1LUhBb2wyRjRTejFxN0V0QWgwZ0NFQXdYZHY1RXZUdi1hUFJJXzl5S0J4c3k1LWpjMnBaWUJxdkVLYWNkQ3FWaTRKdXJUSmNKV2x6SW9jdm1SQnN1dWhGSTNQeFk1cGFackVXQ0VaY0ZaN2hRZWxSejZWOV9Ub0NkOFl5RHQ1QWtOdGUyTTlRTGlLYlpwNHVYQ0J0V1g3RVJUV0lCNHlJd3N6WnVVSDdzVUoyUGtoSXh2WHJWYkZsb3ZydG9wcjR4amlkcEJvWHFMbHc0WGM0Y2FLalFkTFNHTHRTUENBUFQ2YnBhdFVNNG1Wc09aYjhodFhxZXhJOWQ3cG5VNTRVb3pLOHRKaGFQb1BNN09lZlFR?oc=5",
+   "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2026-12-29 23:32",
+   "d": "2026-12-29",
+   "track": "infra",
+   "kind": "kol",
+   "src": "Gene Munster（媒体转述）",
+   "title": "Opinion: Nvidia Will Be “the Top Performing” Megacap of 2027, per Gene Munster. Time to Buy the Dip?",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQclk3R1dERDYtQ1l0Q1ZrY3g3Mm5JYTVrLUVQY0JSaGFreGt4cmExNG9aaHZRUUVTRTNxRl9LSS1Xcml6UGZ2N3FKeXRjYWx0c2tLdHRmb3BDTjVfQVdmdjhpbzNZeTl6dHppZURNUTlWc1FrN04tUlFQS0JWYUxKazBnVE5FSnJPUV9yVW9GYWVSU3ZFLTNwVFYwQjFmdHpoRV9mVktzZ1c2NHg1TlNtMDN4SXRFYWlkU2Y0Sw?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-29 23:12",
+   "d": "2026-12-29",
+   "track": "infra",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "“$44 Billion of Nvidia Data Center Revenue” Is at Risk, per Jefferies. Is the Dip a Trap?",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdGJrdG9DYXZNZFRMaGNhemhzbjN3YS1JRzZydlc2V2tBOFBBMzluTzVvV2UteFZVQ0F1eFBvYXpXN0hJMlVhZGUzZ2lEV2VpVTBMaE45QmE3WjhPbkMybmJaVlkxNy1hWW9wMHB5UTdVcVdfSEZqX1A5Yk4zV2pyMjNYWnA5NjQwbXVlSEVQZ1BmSkpiSjVKWElR?oc=5",
    "snip": "",
    "isNew": true
   },
@@ -159,7 +291,7 @@ window.TRACK_NEWS = {
    "title": "TSMC: Critical AI-Chip Maker A Bargain After Irrational Sell-Off (NYSE:TSM)",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3drcHhkZDU2ZHB6Zjg2cl96S1lKTXJmTkhTM2VjeFFYWEpoc2tRTjlhcWlIQnktRzVxd0hhLVhFcldDZFduaWtVc2dsUlFRTUJhelF6WGtsc2thbDVKcnBLNDVLTTA2VU4tdWEyNUZfYndodTVnYlJ0c0JCR1RMVHB3VVN1NVlPcnZJaGxKc0xBOHY3ZDQyZWlBSzZXUWlvY0szQlhJSQ?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 22:47",
@@ -169,6 +301,17 @@ window.TRACK_NEWS = {
    "src": "Fortune",
    "title": "Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EdTl5Ujk4V2xfc19tRUxFQ044T1hUaXFrWVJGTnowRmhmY0dzTVdXLXJQYkZpNWZ5Rk1uZWlIeE5WVGJyMHdhM3JiVXJVS01MRGliU0xKM1UzZlJWbHY2c0hkaU9qY0xKeUZj?oc=5",
+   "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2026-12-29 22:10",
+   "d": "2026-12-29",
+   "track": "infra",
+   "kind": "kol",
+   "src": "Brad Gerstner（媒体转述）",
+   "title": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGF2dWpla3RXTmtLSnl3TW1hMkNVaEVJYlVIXzRkcU1rcWFreV9ocEJ6RWJrVERMTGJNWVpHejVRX1Y3RWJIUVBhZTh2SEhjeUYtaTVPNlRSUnM0Z3ZkSFVEUml3dENRTFZqcnc1ZW1oekdIdzdpeW1SVVg3Sm1ZTDZiUjVXVjdiTFE3ZEdwc2JYZmplQ2hfYTlGdDJLWWJnTTdMWDNaN3IwOU02U0VyUA?oc=5",
    "snip": "",
    "isNew": true
   },
@@ -181,7 +324,7 @@ window.TRACK_NEWS = {
    "title": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd05jMXE4LTVvcExkaWplVzFUM3FBSUNDdkVNYm1fTmNITEl1TXBxV29MdXdSa1Y3S3Vra0NIRnA1V2VESzUwd2owVnczMWxuR2VMQU8zcnpDMWlTODNjSTNVemtxWW9sUnBaVVMtM0s5Sk5WTTY2ZVJ4UUxjak9MM1FqTU1ZdHh5S0NKWTBOOHh2U3JmdERpc1VhUmFwLUVUUkhPVGxHYlEyRjFCYklPdVNRTHlCZ1N0?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 20:52",
@@ -191,6 +334,17 @@ window.TRACK_NEWS = {
    "src": "Beebom Gadgets",
    "title": "TSMC 2027 Price Hike: Apple, Qualcomm and MediaTek May Pay up to 10% More",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zT3p2RU9uNzJKTThsekpqSS1YYllSMjFoTTVucXQtUlJ6aXVVXzhWMEpSaXZrSldpQkZleW90clpuQnhITWhrRmtfMk9mdXd4bE95NFRnZFpTSkNfcG5Zb25R?oc=5",
+   "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2026-12-29 20:34",
+   "d": "2026-12-29",
+   "track": "infra",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "NVIDIA Needs Renewed Data Center Growth Or Faster Chips",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcTNQUU1oOUxvQnNQaENpaURxV2VDTFZvS2xoVVRXQVY5Um55UXFmRHNzOEpxRngzUkJmdEpoc1J2eG03elhibTUtdFU1OTJhV3B2VnBLY1BEYi1lQVNnX01JaXpJeGFNLUtKRjF4X2prSnZKcGZxQjdRVEY2Si04S0o5YTl2UQ?oc=5",
    "snip": "",
    "isNew": true
   },
@@ -203,7 +357,7 @@ window.TRACK_NEWS = {
    "title": "Cathie Wood Sells Nvidia and Buys a Beaten-Down Stock Retirement Investors Should Watch",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04X0ZQV0sxeHNfYWdNUkVBXy0wZEgzSHlWRGhIb2F2Z3oxczhhc3RyTW5vT1FjQWpaWDdBcHQ4RE9vS0pkTTlJN3BnRTVrcURxSFZYcnlJOG1IS19CRDNMRWp5X1lqSk1iRk5RUXp3?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 17:01",
@@ -214,7 +368,7 @@ window.TRACK_NEWS = {
    "title": "Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More.",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjFFSnhPVVJfb0RBcEhwa0RDTEpLbjFzOHNXOUpGY1hEREhxMjYwS2lWY0lSdnhjMmhOenFxbTRVWlluY0xTMXhYYjFkUkNqMWpCLWc2VDRvd0M5NURaRjlKc2hIcUwyUDkyeUlfdHhQVUNzNEpBemJYdk1XME5KWmNQcklEUkF5RkVkUWdNS2MtYjlMSmdGS3NzQXhhaE0?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 14:36",
@@ -225,7 +379,7 @@ window.TRACK_NEWS = {
    "title": "NVDA vs. TSMC: Cathie Wood Favors One AI Chip Stock Heading into 2027. Which One Has More Upside?",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNclRrYXRLSVZkeWxERVIzbE5fd2R6eW1wY0kwYWVybFRzeGYtdFREYnVfeGg3UHFGTktfRFlwSlRKZ1h4ZFo1cXpSenFpcmlYb1RucThUTWEyeGdWaTB1LU9JTmVha3ZFMk5OdC1kRmduc2NmSVpCdEF1NUFwU1BuTDUwMDhNcGFESXBNVGctcUt1a21XUmhOcFNId1hDQkhjV2ZlNzR2bnM5SXFTYmJ3RDEzSUtXLTUyeWtjQVlQMTk1czhiQ3J5aGR3aw?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 12:00",
@@ -401,7 +555,7 @@ window.TRACK_NEWS = {
    "title": "Cathie Wood's Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Two Weeks. The Stock Is Up 15% This Year",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWHVTNTVFaGVnRnhaU2VyNmtIVXkyMnhBWTNNOGcyWG90N2p3Y1JEczZYcmp3RVRJWElBRFI3RFFtT3JFVXlmQVZydnc1RG51NTVFMmEzaHo4dWV4QjJaUnBUY19MZWpEYzh5WEFPeGUtdFJNRWdjWWdrTlVYMUpkTXRFYjdHSDU3ZV85SVN3cWN2bHpSQ2YyeTNTOGlmQm92NUJ1WUROYXJ2MkdrYkJlN2ZGak1vYmJmZFdySFcxdDh2WmM0MkVsZUtwWGx4TTFxMFBJVXdRdVBocmtPM2pQdng0eXVGcl9jcGxBSEMyTQ?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 01:33",
@@ -423,7 +577,7 @@ window.TRACK_NEWS = {
    "title": "India asks state-run banks to review cybersecurity preparedness after recent breaches - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYzU2ZGFaaVo4ZWlqaVN5eUN2OWZYNEx0TzBkRk9oVDdIQ2dSZnJEWnIxSzVua05xLWpqbGlQQzk2OGkybnhuQ2s5U1Riand3OF9oR045Z2x3dnlhM0hnQnJSTE5rNlN2aldiSnBfX1I1YmdqSFJLV1hqODNyclh5Q05qWk90b1ZUc294eVdNV0tyeml4QVBlNzl5NU55aERrczF5ZkpQTEEtbzVoN19lTFRVWEJmUmY1cXhMZmp3?oc=5",
    "snip": "India asks state-run banks to review cybersecurity preparedness after recent breaches Reuters",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 01:16",
@@ -764,7 +918,7 @@ window.TRACK_NEWS = {
    "title": "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGxDTEtMMldiSFlrQWxkTnNNelB5U2dxcG9WUTg1Y3RtQ05zTHJDd21mOXNCb2ZiSzYyVXI5bzlWMk9JSDFLWDVVQXNtQnlXV1pwVmp3VWJuSHdoc3hpUV9UcUtKVUZvYm5wWjk0cGNkX1Z2dGdLYzFIdzZMM2ZpQlg1QW50ZDZqcFZkdTlIQjZmajVJR0g3dVNvcw?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-26 07:55",
@@ -6505,160 +6659,6 @@ window.TRACK_NEWS = {
    "src": "Military.com",
    "title": "US Air Force Taps Digit Humanoid Robot in $2M Deal to Cut Aircraft Inspection Time",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmYyVExmdlFOdU9GZ1NxV01rTUVYRm1Fc1dVNGdudEg1bTRfSHV2aXVoeVdQXzZpNmxjMmMtVUN0dkZPbmJaczlndmZzM1ZVN3pDZGxzMmloN3AzZmRCTy01ZGt3UWpUbnpzRTBsRmptcUZ6T0s2UUUtbXg4ZWNMTEFITEg3U3FqMmoweU5td01VRE5ZckZsNGJoM2ctWFozQ2c?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 17:29",
-   "d": "2026-12-11",
-   "track": "app",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Microsoft issues emergency fix for critical flaw under active attack - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
-   "snip": "Microsoft issues emergency fix for critical flaw under active attack Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 13:32",
-   "d": "2026-12-11",
-   "track": "pkg",
-   "kind": "media",
-   "src": "Startup Fortune",
-   "title": "Why Taiwan stocks fell 5% today as MediaTek and TSMC slid despite record sales",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOUhiMUZ1WnFMUVNfOHhGYlVVSV9hU2JfNjc3LVhsTjZWUy1LSUpqZ0hMZkVHSHBVOUdzcFdPXzQ2aHRtd0F0U2hra3FpR3Q3aE9QOGw0cG9BOFFPc2NhZHNLTDFielpUaUhPVllLelNOQ3BfUndPQVc3ellUMlpBNENmdjBpb2xoQ0NiMkVxYUZsck1IVHQtTy1RdHRSMWdrWk1IX2dGMEo?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 11:49",
-   "d": "2026-12-11",
-   "track": "fin",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "SOFI Stock On Track To Post 2nd Week Of Decline – Here’s Why This Analyst Softened Its Bearish Stance",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1g1c2RIYUo2dEk2cFlNNkw4WHhkSXA5S05kMHZqNFZCdk03VUk5TWhXWExJSzNjbWtLVEkwTElrMDFlblhxOW1fZFNBbG8yaTZzNUNwaVBfVHh1dklQQ0tzMkJUdEQwZ2QyY01LaGV5OVE1ak90aFUtVlVJZDEtYm9uNzRqWnFOTFpsWndHZUVQcTQ4?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 10:47",
-   "d": "2026-12-11",
-   "track": "pkg",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVNnX0dCa0NJX05CeWhjbUJ6bzlLTFRDcExBMXB5TmNZTmkzdGJqN25sdVd2VHBLRUpIR2ZodDZJa1UtMXIyN3RCcWFveVNDSG1oejJkM2RQeF9uZno5TmlFTWJ0cTVtSXdVRGNvQ2xCZUNGY19wRkZjNVZGX2VZeXVaT1ZKTDlJenk5US1qVFpJeDJjZVpvaFZjaXFudw?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 10:04",
-   "d": "2026-12-11",
-   "track": "app",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "Palantir's Karp Pitches Sovereign AI, Says Closed Models Learn From Customers",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFl4SE84cks5OWV4WlVUSmx3SzZDN1gwM2FuT1pfd0REcXpUMVFiRGpqcVRobi1jZG16U1ZULXlCN2U4bFZfSDduUnJONFRnM3B0TGZ2VDcwc1p3czVBdWJSU2ZJODRCcjVraVh6cF9tcXVEVWxBXy13U1E0LUxTT3g3Tjd1Nnp5blVxakJYVFJNU3RCSUNzSTA1LUMwaExC?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 08:07",
-   "d": "2026-12-11",
-   "track": "app",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSzFKbHJPdU9lQ3BvZnpvcGRpeGNLNEU2TjQ4TGdkZVAtU1RSb2xjU2hrUlpkQmZHTUxnSl9KOFZzczZEMGlvUWI3ZmlqSHVCVWJRVGdpLUZybzVNc2ZUVThTNVlGa1lwdlY5Q2FlXzByTHBvSjJOMHFZYW5iQTlrM2ZPQW15cEN5V3ZkNXhEZTFDX0VEVWNkV1ZkVmRzZnM?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 08:03",
-   "d": "2026-12-11",
-   "track": "fin",
-   "kind": "media",
-   "src": "WSJ",
-   "title": "Exclusive | Fintech Company Plaid Plans Long-Awaited IPO Next Year",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWJEanR0TlFDVUJWNFBIZkJ3N1NpdjB0OTdQNTdtTmVaNGxzT1pDMUdUaS1ZQURTZ2daSHkxY0JjS21YQXZpYzZFa1lPX3BSZm1wUW1sVWw1NWQ3aW9iZlFPdHJfSGpWaDliVk1HNFQzOHd1REhkYU5CUVNmel9lZkVJSUZqTExpQW5Ddy1HZDN5c1RXM1E?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 07:11",
-   "d": "2026-12-11",
-   "track": "infra",
-   "kind": "media",
-   "src": "Bloomberg",
-   "title": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVlxZXJLMF9SaEVOblI4UnpZd3E5T1ZjMzFSSWVNeENBZXN6bjh3SEwtcVQydUNTSnZNdzN5WVZnX0J3eEhxU2hKZ3VBWVFwUlBKVDQtNXNtbjE1YVV3c1JMUktlajFnUGFxdHZFOEl1Ui10UmNfYUhyVWVQZ3Q2bHVLY2RrbmdXTlpGRElkQXFuNmlXX0FMcUR0Nl85c3dUOU5CVWVLcU5GOWMtbmZZSA?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 07:09",
-   "d": "2026-12-11",
-   "track": "sec",
-   "kind": "media",
-   "src": "CNBC 科技",
-   "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-   "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-   "snip": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 06:57",
-   "d": "2026-12-11",
-   "track": "infra",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
-   "snip": "Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 06:33",
-   "d": "2026-12-11",
-   "track": "phy",
-   "kind": "media",
-   "src": "TIKR.com",
-   "title": "A Humanoid Robot Needs “Like 10x” an Autonomous Vehicle’s Memory, Heard on CNBC. Musk’s Optimus Plans Make That Micron’s Business",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZFRiZjJQbFNyZ2ZjOUc2WldUOUoxVFQySnVKRFA0SlcyRjJjYVl2UE1va0VSRlZSblpYdV9JY3htNHVUbV8xSzJHUnBrd1RvMTFtT0RKQm9tTDFyVHlIRlV6WnFqXzVPU3E1dUFrLVJBMXNTaXpWYVFKQm5zb01nLXpXZjIyaVFTSDFnMHdrRFlnX0xfMDRCN3dGaW9DRVZDcVRDVnZFaTNMLUEwMEo1OGg3Y1FQNmppRFFTdGoyNGdhQzNIeUNJaEhPejdmZEJVd1J4NHVhRlA5REt6OFZUbmdSRld1X1plRS1VZmNldlJ6UzhDZV9vdk83Vkd1dTAwbjVzZktScGtEMlU5eGdFZXBGVkJ3SXBM?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 06:19",
-   "d": "2026-12-11",
-   "track": "fin",
-   "kind": "media",
-   "src": "The Information",
-   "title": "Several Fintech, Crypto Firms Hit by Bank Payment Disruptions",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1EzWjg0WlYtMlViVElZdFVmZjZNbmVhMGNUSU5fb3lyemNwV3ZfazgtcnEzRTU2b2hyTXQwMlR3WWFTR3REdFRab2tNdlFxblNQa3lEM3pEcDdTSWtlZndmMnBzMXdqUWhLcW83YUVCSU5MYzVCVTRsQV85ay1RdUNQQkpEN1N6Zl9Bc3ZkSlVFNDRiV1BwVzgyNUlSbVU?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 06:01",
-   "d": "2026-12-11",
-   "track": "infra",
-   "kind": "media",
-   "src": "Bloomberg",
-   "title": "Australia’s NSW to Make Data Centers Bring Renewable Power, Pay Grid Costs",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHFNT1FURUp4aXVYV3pfQ1FqSEgxRXo1c2pJM1JUdDJ4em1ZMzMwYTdELWNtMTYwaWR1QXhzQW95TVYxd184TkdiRzRkWGdOUmhWNVJISnFvNnlSYTFEZURPTFB5bFZWdFNCZjRUUUE3NklVRFFjdElkM0VjV3FvWFZRZ3FHR2N1OWx0YjJkVDRBZGNCLWRNMWw3OXh6S19XcWprUHI5dUxLbTlyQ0VtWXdRVWlqRE11bUF3NmpSYlBidw?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-11 05:41",
-   "d": "2026-12-11",
-   "track": "edge",
-   "kind": "media",
-   "src": "Bloomberg",
-   "title": "Watch Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2VZWE8zODNsVTJzQThFb1BPU2hxY0F4WlhTUTAyUklzclpLLTFKWjRvZ2x1Q0s5QlVFa2tGbGNvOFVhNVBIOHVDWDJHZTVnMEFkN1QxM1dITndaTi1oOVZ3SnlXaGIxOWIxUDlyZS1WQ2QxMHUyR1EyUkFRV29zVlBGV2N6UUlCOGNxNDZuYmhQb0F0TVFXYkZIajVTR19YYVhUYUpDNjN6Vmpj?oc=5",
    "snip": "",
    "isNew": false
   }
