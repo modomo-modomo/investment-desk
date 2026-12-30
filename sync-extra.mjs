@@ -1078,12 +1078,18 @@ for (const { sym, q, nm, u, px } of candidates) {
        regularMarketPrice 已结算到 usCloseDate（regularMarketTime=16:00ET）。当 chart 末根落后时，
        用已结算的 quote 当日盘中最高价+收盘价合成当日 bar 追加到历史尾部，再走同一套 highMeta 口径
        （当日盘中最高价严格大于过去52周/上市以来最高盘中价，基准不含当日）——口径不变，仅补结算延迟。 */
-    if (rows[rows.length - 1].date < usCloseDate) {
+    const synthBar = rows[rows.length - 1].date < usCloseDate;
+    if (synthBar) {
       const dh = q.regularMarketDayHigh, cp = q.regularMarketPrice;
       if (dh == null || cp == null) continue; /* quote 也无当日数据才真正放弃 */
       rows.push({ date: usCloseDate, high: +dh, close: +cp });
     }
     const m = highMeta(rows);
+    /* quote 的 dayHigh 只有分币精度；若合成为当日 bar 后与旧高四舍五入同价，
+       不能证明“严格大于”，保守剔除（BMBL 2026-12-29：6.04 == 旧高 6.04）。 */
+    if (synthBar && m && m.hi52 != null && +m.hiMax.toFixed(2) <= +m.hi52.toFixed(2)) {
+      m.w52 = false; m.ath = false;
+    }
     if (!m || m.date !== usCloseDate || (!m.w52 && !m.ath)) continue;
     let type = m.w52 ? "52w" : null;
     if (m.ath) {

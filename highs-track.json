@@ -534,10 +534,10 @@
   "track": "其它",
   "firstD": "2026-11-12",
   "firstPx": 97.13,
-  "lastD": "2026-12-24",
-  "lastPx": 105.45,
-  "n": 4,
-  "everAth": false
+  "lastD": "2026-12-29",
+  "lastPx": 107.89,
+  "n": 5,
+  "everAth": true
  },
  "PLGO": {
   "sym": "PLGO",
@@ -584,7 +584,7 @@
   "firstPx": 6.01,
   "lastD": "2026-12-23",
   "lastPx": 6.02,
-  "n": 2,
+  "n": 3,
   "everAth": false
  },
  "GRNT": {
@@ -606,9 +606,9 @@
   "track": "其它",
   "firstD": "2026-11-12",
   "firstPx": 32.48,
-  "lastD": "2026-12-28",
-  "lastPx": 39.04,
-  "n": 8,
+  "lastD": "2026-12-29",
+  "lastPx": 39.62,
+  "n": 9,
   "everAth": false
  },
  "PANL": {
@@ -618,9 +618,9 @@
   "track": "其它",
   "firstD": "2026-11-12",
   "firstPx": 9.46,
-  "lastD": "2026-11-12",
-  "lastPx": 9.46,
-  "n": 1,
+  "lastD": "2026-12-29",
+  "lastPx": 9.95,
+  "n": 2,
   "everAth": false
  },
  "KINS": {
@@ -1194,9 +1194,9 @@
   "track": "其它",
   "firstD": "2026-11-20",
   "firstPx": 163.59,
-  "lastD": "2026-12-28",
-  "lastPx": 177.35,
-  "n": 7,
+  "lastD": "2026-12-29",
+  "lastPx": 177.96,
+  "n": 8,
   "everAth": true
  },
  "EXPO": {
@@ -1230,9 +1230,9 @@
   "track": "其它",
   "firstD": "2026-11-20",
   "firstPx": 34.99,
-  "lastD": "2026-12-21",
-  "lastPx": 37.98,
-  "n": 3,
+  "lastD": "2026-12-29",
+  "lastPx": 38.66,
+  "n": 4,
   "everAth": true
  },
  "JXG": {
@@ -1566,9 +1566,9 @@
   "track": "其它",
   "firstD": "2026-11-24",
   "firstPx": 19.92,
-  "lastD": "2026-12-28",
-  "lastPx": 20.08,
-  "n": 7,
+  "lastD": "2026-12-29",
+  "lastPx": 20.17,
+  "n": 8,
   "everAth": false
  },
  "BANF": {
@@ -1602,9 +1602,9 @@
   "track": "其它",
   "firstD": "2026-11-24",
   "firstPx": 48.7,
-  "lastD": "2026-12-24",
-  "lastPx": 50.56,
-  "n": 9,
+  "lastD": "2026-12-29",
+  "lastPx": 50.96,
+  "n": 10,
   "everAth": true
  },
  "AXGN": {
@@ -1710,9 +1710,9 @@
   "track": "其它",
   "firstD": "2026-11-24",
   "firstPx": 7.87,
-  "lastD": "2026-12-28",
-  "lastPx": 12.1,
-  "n": 9,
+  "lastD": "2026-12-29",
+  "lastPx": 12.55,
+  "n": 10,
   "everAth": false
  },
  "PLX": {
@@ -1854,9 +1854,9 @@
   "track": "其它",
   "firstD": "2026-11-25",
   "firstPx": 196,
-  "lastD": "2026-11-25",
-  "lastPx": 196,
-  "n": 1,
+  "lastD": "2026-12-29",
+  "lastPx": 197.19,
+  "n": 2,
   "everAth": false
  },
  "COKE": {
@@ -1866,9 +1866,9 @@
   "track": "其它",
   "firstD": "2026-11-25",
   "firstPx": 218.64,
-  "lastD": "2026-12-28",
-  "lastPx": 232.42,
-  "n": 6,
+  "lastD": "2026-12-29",
+  "lastPx": 232.82,
+  "n": 7,
   "everAth": true
  },
  "WTRG": {
@@ -1890,9 +1890,9 @@
   "track": "其它",
   "firstD": "2026-11-25",
   "firstPx": 26.44,
-  "lastD": "2026-12-18",
-  "lastPx": 39.29,
-  "n": 6,
+  "lastD": "2026-12-29",
+  "lastPx": 41.49,
+  "n": 7,
   "everAth": true
  },
  "SIGI": {
@@ -2094,9 +2094,9 @@
   "track": "其它",
   "firstD": "2026-11-27",
   "firstPx": 30.62,
-  "lastD": "2026-12-24",
-  "lastPx": 33.33,
-  "n": 11,
+  "lastD": "2026-12-29",
+  "lastPx": 33.87,
+  "n": 12,
   "everAth": false
  },
  "BATRK": {
@@ -2106,9 +2106,9 @@
   "track": "其它",
   "firstD": "2026-11-27",
   "firstPx": 54.99,
-  "lastD": "2026-12-28",
-  "lastPx": 59.13,
-  "n": 6,
+  "lastD": "2026-12-29",
+  "lastPx": 59.68,
+  "n": 7,
   "everAth": true
  },
  "HOG": {
@@ -2202,9 +2202,9 @@
   "track": "其它",
   "firstD": "2026-11-30",
   "firstPx": 323.26,
-  "lastD": "2026-12-04",
-  "lastPx": 337.42,
-  "n": 4,
+  "lastD": "2026-12-29",
+  "lastPx": 349.15,
+  "n": 5,
   "everAth": true
  },
  "S": {
@@ -2214,9 +2214,9 @@
   "track": "网安",
   "firstD": "2026-11-30",
   "firstPx": 25.89,
-  "lastD": "2026-12-28",
-  "lastPx": 34.83,
-  "n": 6,
+  "lastD": "2026-12-29",
+  "lastPx": 36.58,
+  "n": 7,
   "everAth": false
  },
  "CVCO": {
@@ -2274,9 +2274,9 @@
   "track": "其它",
   "firstD": "2026-11-30",
   "firstPx": 37.85,
-  "lastD": "2026-12-17",
-  "lastPx": 44.8,
-  "n": 5,
+  "lastD": "2026-12-29",
+  "lastPx": 49.72,
+  "n": 6,
   "everAth": true
  },
  "GTN": {
@@ -2286,9 +2286,9 @@
   "track": "其它",
   "firstD": "2026-11-30",
   "firstPx": 6.61,
-  "lastD": "2026-12-22",
-  "lastPx": 8.01,
-  "n": 6,
+  "lastD": "2026-12-29",
+  "lastPx": 8.43,
+  "n": 7,
   "everAth": false
  },
  "BGIN": {
@@ -2502,9 +2502,9 @@
   "track": "生物医药",
   "firstD": "2026-12-01",
   "firstPx": 11.61,
-  "lastD": "2026-12-28",
-  "lastPx": 14.99,
-  "n": 12,
+  "lastD": "2026-12-29",
+  "lastPx": 15.48,
+  "n": 13,
   "everAth": false
  },
  "TBCH": {
@@ -2598,9 +2598,9 @@
   "track": "其它",
   "firstD": "2026-12-02",
   "firstPx": 36.44,
-  "lastD": "2026-12-28",
-  "lastPx": 37.44,
-  "n": 4,
+  "lastD": "2026-12-29",
+  "lastPx": 38.34,
+  "n": 5,
   "everAth": false
  },
  "WAT": {
@@ -2634,9 +2634,9 @@
   "track": "网安",
   "firstD": "2026-12-03",
   "firstPx": 461.91,
-  "lastD": "2026-12-24",
-  "lastPx": 500.95,
-  "n": 2,
+  "lastD": "2026-12-29",
+  "lastPx": 507.71,
+  "n": 3,
   "everAth": true
  },
  "EMR": {
@@ -2706,9 +2706,9 @@
   "track": "其它",
   "firstD": "2026-12-03",
   "firstPx": 51.61,
-  "lastD": "2026-12-28",
-  "lastPx": 52.47,
-  "n": 6,
+  "lastD": "2026-12-29",
+  "lastPx": 53.15,
+  "n": 7,
   "everAth": true
  },
  "EXPD": {
@@ -2766,9 +2766,9 @@
   "track": "AI应用",
   "firstD": "2026-12-03",
   "firstPx": 31.32,
-  "lastD": "2026-12-04",
-  "lastPx": 32.27,
-  "n": 2,
+  "lastD": "2026-12-29",
+  "lastPx": 33.33,
+  "n": 3,
   "everAth": false
  },
  "ASND": {
@@ -2862,9 +2862,9 @@
   "track": "其它",
   "firstD": "2026-12-03",
   "firstPx": 174.48,
-  "lastD": "2026-12-28",
-  "lastPx": 187.38,
-  "n": 5,
+  "lastD": "2026-12-29",
+  "lastPx": 188.42,
+  "n": 6,
   "everAth": false
  },
  "TENB": {
@@ -2874,9 +2874,9 @@
   "track": "网安",
   "firstD": "2026-12-03",
   "firstPx": 55.97,
-  "lastD": "2026-12-18",
-  "lastPx": 57.18,
-  "n": 3,
+  "lastD": "2026-12-29",
+  "lastPx": 59.51,
+  "n": 4,
   "everAth": false
  },
  "GEO": {
@@ -2946,9 +2946,9 @@
   "track": "其它",
   "firstD": "2026-12-03",
   "firstPx": 44.99,
-  "lastD": "2026-12-17",
-  "lastPx": 46.36,
-  "n": 3,
+  "lastD": "2026-12-29",
+  "lastPx": 47.72,
+  "n": 4,
   "everAth": true
  },
  "NRC": {
@@ -3018,9 +3018,9 @@
   "track": "AI应用",
   "firstD": "2026-12-03",
   "firstPx": 373.65,
-  "lastD": "2026-12-24",
-  "lastPx": 396.92,
-  "n": 3,
+  "lastD": "2026-12-29",
+  "lastPx": 397.54,
+  "n": 4,
   "everAth": true
  },
  "OKTA": {
@@ -3486,9 +3486,9 @@
   "track": "其它",
   "firstD": "2026-12-07",
   "firstPx": 309.38,
-  "lastD": "2026-12-28",
-  "lastPx": 315.61,
-  "n": 3,
+  "lastD": "2026-12-29",
+  "lastPx": 320.14,
+  "n": 4,
   "everAth": true
  },
  "WELL": {
@@ -3510,9 +3510,9 @@
   "track": "其它",
   "firstD": "2026-12-08",
   "firstPx": 40.22,
-  "lastD": "2026-12-23",
-  "lastPx": 46.48,
-  "n": 6,
+  "lastD": "2026-12-29",
+  "lastPx": 47.29,
+  "n": 7,
   "everAth": true
  },
  "EML": {
@@ -3618,9 +3618,9 @@
   "track": "其它",
   "firstD": "2026-12-09",
   "firstPx": 60.97,
-  "lastD": "2026-12-24",
-  "lastPx": 63.7,
-  "n": 4,
+  "lastD": "2026-12-29",
+  "lastPx": 63.6,
+  "n": 5,
   "everAth": true
  },
  "SONO": {
@@ -3954,9 +3954,9 @@
   "track": "AI基础设施/数据中心",
   "firstD": "2026-12-17",
   "firstPx": 219.67,
-  "lastD": "2026-12-24",
-  "lastPx": 234.54,
-  "n": 5,
+  "lastD": "2026-12-29",
+  "lastPx": 232.72,
+  "n": 6,
   "everAth": true
  },
  "AVRX": {
@@ -4014,9 +4014,9 @@
   "track": "生物医药",
   "firstD": "2026-12-17",
   "firstPx": 133.67,
-  "lastD": "2026-12-23",
-  "lastPx": 133.9,
-  "n": 5,
+  "lastD": "2026-12-29",
+  "lastPx": 137.03,
+  "n": 6,
   "everAth": false
  },
  "LFTO": {
@@ -4098,9 +4098,9 @@
   "track": "其它",
   "firstD": "2026-12-17",
   "firstPx": 7.07,
-  "lastD": "2026-12-22",
-  "lastPx": 7.5,
-  "n": 3,
+  "lastD": "2026-12-29",
+  "lastPx": 7.81,
+  "n": 4,
   "everAth": false
  },
  "XRN": {
@@ -4170,9 +4170,9 @@
   "track": "其它",
   "firstD": "2026-12-18",
   "firstPx": 130.97,
-  "lastD": "2026-12-24",
-  "lastPx": 133.23,
-  "n": 4,
+  "lastD": "2026-12-29",
+  "lastPx": 134.95,
+  "n": 5,
   "everAth": true
  },
  "THC": {
@@ -4242,9 +4242,9 @@
   "track": "其它",
   "firstD": "2026-12-18",
   "firstPx": 33.48,
-  "lastD": "2026-12-18",
-  "lastPx": 33.48,
-  "n": 1,
+  "lastD": "2026-12-29",
+  "lastPx": 34.62,
+  "n": 2,
   "everAth": false
  },
  "SGRY": {
@@ -4290,9 +4290,9 @@
   "track": "网安",
   "firstD": "2026-12-18",
   "firstPx": 20.34,
-  "lastD": "2026-12-28",
-  "lastPx": 21.53,
-  "n": 3,
+  "lastD": "2026-12-29",
+  "lastPx": 22.76,
+  "n": 4,
   "everAth": false
  },
  "ZJYL": {
@@ -4314,9 +4314,9 @@
   "track": "其它",
   "firstD": "2026-12-18",
   "firstPx": 1.89,
-  "lastD": "2026-12-28",
-  "lastPx": 2.25,
-  "n": 4,
+  "lastD": "2026-12-29",
+  "lastPx": 2.27,
+  "n": 5,
   "everAth": false
  },
  "PACS": {
@@ -4422,9 +4422,9 @@
   "track": "其它",
   "firstD": "2026-12-22",
   "firstPx": 196.73,
-  "lastD": "2026-12-24",
-  "lastPx": 202.14,
-  "n": 3,
+  "lastD": "2026-12-29",
+  "lastPx": 208.01,
+  "n": 4,
   "everAth": true
  },
  "RBRK": {
@@ -4434,9 +4434,9 @@
   "track": "AI应用",
   "firstD": "2026-12-22",
   "firstPx": 140.37,
-  "lastD": "2026-12-28",
-  "lastPx": 143.73,
-  "n": 4,
+  "lastD": "2026-12-29",
+  "lastPx": 149.42,
+  "n": 5,
   "everAth": true
  },
  "RSKD": {
@@ -4530,9 +4530,9 @@
   "track": "生物医药",
   "firstD": "2026-12-24",
   "firstPx": 728.27,
-  "lastD": "2026-12-28",
-  "lastPx": 727.25,
-  "n": 2,
+  "lastD": "2026-12-29",
+  "lastPx": 729.65,
+  "n": 3,
   "everAth": true
  },
  "SHOP": {
@@ -4650,9 +4650,9 @@
   "track": "其它",
   "firstD": "2026-12-28",
   "firstPx": 42.79,
-  "lastD": "2026-12-28",
-  "lastPx": 42.79,
-  "n": 1,
+  "lastD": "2026-12-29",
+  "lastPx": 43.31,
+  "n": 2,
   "everAth": true
  },
  "RNW": {
@@ -4664,6 +4664,54 @@
   "firstPx": 6.96,
   "lastD": "2026-12-28",
   "lastPx": 6.96,
+  "n": 1,
+  "everAth": false
+ },
+ "CMBT": {
+  "sym": "CMBT",
+  "name": "CMB.TECH NV",
+  "sec": "可选消费",
+  "track": "其它",
+  "firstD": "2026-12-29",
+  "firstPx": 21.71,
+  "lastD": "2026-12-29",
+  "lastPx": 21.71,
+  "n": 1,
+  "everAth": true
+ },
+ "ASC": {
+  "sym": "ASC",
+  "name": "Ardmore Shipping",
+  "sec": "可选消费",
+  "track": "其它",
+  "firstD": "2026-12-29",
+  "firstPx": 21.33,
+  "lastD": "2026-12-29",
+  "lastPx": 21.33,
+  "n": 1,
+  "everAth": false
+ },
+ "GRVY": {
+  "sym": "GRVY",
+  "name": "GRAVITY American Depository Shares",
+  "sec": "科技",
+  "track": "其它",
+  "firstD": "2026-12-29",
+  "firstPx": 77.12,
+  "lastD": "2026-12-29",
+  "lastPx": 77.12,
+  "n": 1,
+  "everAth": false
+ },
+ "SPWH": {
+  "sym": "SPWH",
+  "name": "Sportsman's Warehouse",
+  "sec": "可选消费",
+  "track": "其它",
+  "firstD": "2026-12-29",
+  "firstPx": 2.88,
+  "lastD": "2026-12-29",
+  "lastPx": 2.88,
   "n": 1,
   "everAth": false
  }
