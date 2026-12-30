@@ -1,6 +1,6 @@
 window.YF_DATA = {
  "meta": {
-  "syncedAt": "2026-12-30T01:07:04.381Z",
+  "syncedAt": "2026-12-30T01:37:35.170Z",
   "source": "Yahoo Finance / Nasdaq",
   "preDate": "2026-12-29",
   "postDate": "2026-12-28"
@@ -883,12 +883,12 @@ window.YF_DATA = {
    {
     "name": "优必选",
     "sym": "9880.HK",
-    "price": 71.55,
-    "chg": -1.24,
-    "d20": 20.56,
-    "ytd": -45.38,
+    "price": 71.15,
+    "chg": -0.56,
+    "d20": 19.88,
+    "ytd": -45.69,
     "ccy": "HK$",
-    "mcap": 36548747264
+    "mcap": 36344418304
    }
   ],
   "edge": [
@@ -915,12 +915,12 @@ window.YF_DATA = {
    {
     "name": "联发科",
     "sym": "2454.TW",
-    "price": 3675,
-    "chg": 5.76,
-    "d20": -0.14,
-    "ytd": 150,
+    "price": 3650,
+    "chg": -0.68,
+    "d20": -8.64,
+    "ytd": 148.3,
     "ccy": "NT$",
-    "mcap": 5869452394496
+    "mcap": 5829524193280
    },
    {
     "name": "恒玄科技",
@@ -5256,7 +5256,8 @@ window.YF_DATA = {
     "ytd": 101.88,
     "hi52": 389,
     "hiDay": 398,
-    "type": "52w"
+    "type": "52w",
+    "track": "AI应用"
    },
    {
     "d": "2026-12-22",
@@ -15431,7 +15432,8 @@ window.YF_DATA = {
     "ytd": 89.53,
     "hi52": 370.35,
     "hiDay": 389,
-    "type": "52w"
+    "type": "52w",
+    "track": "AI应用"
    },
    {
     "d": "2026-12-03",
@@ -15494,7 +15496,8 @@ window.YF_DATA = {
     "ytd": 168.5,
     "hi52": 235,
     "hiDay": 244.99,
-    "type": "52w"
+    "type": "52w",
+    "track": "AI应用"
    },
    {
     "d": "2026-12-03",
@@ -17835,7 +17838,6 @@ window.YF_DATA = {
   "logDays": 32,
   "logTotal": 1424,
   "weekly": {
-   "total": 224,
    "byMkt": {
     "US": 224
    },
@@ -17858,8 +17860,8 @@ window.YF_DATA = {
    },
    "byTrack": {
     "AI基础设施/数据中心": 3,
-    "其它": 154,
-    "AI应用": 9,
+    "其它": 153,
+    "AI应用": 10,
     "生物医药": 45,
     "网安": 9,
     "金融科技": 4
@@ -17868,11 +17870,11 @@ window.YF_DATA = {
     "ath": 113,
     "52w": 111
    },
+   "total": 224,
    "days": 5,
    "window": 7
   },
   "monthly": {
-   "total": 1017,
    "byMkt": {
     "US": 1017
    },
@@ -17896,8 +17898,8 @@ window.YF_DATA = {
    },
    "byTrack": {
     "AI基础设施/数据中心": 7,
-    "其它": 728,
-    "AI应用": 16,
+    "其它": 725,
+    "AI应用": 19,
     "生物医药": 234,
     "网安": 27,
     "金融科技": 5
@@ -17906,6 +17908,7 @@ window.YF_DATA = {
     "ath": 451,
     "52w": 566
    },
+   "total": 1017,
    "days": 21,
    "window": 30
   },
@@ -19423,24 +19426,6 @@ window.YF_DATA = {
     "ytd": 465.13
    },
    {
-    "sym": "BMBL",
-    "name": "Bumble",
-    "sec": "科技",
-    "track": "其它",
-    "firstD": "2026-11-12",
-    "firstPx": 6.01,
-    "lastD": "2026-12-23",
-    "lastPx": 6.02,
-    "n": 3,
-    "everAth": false,
-    "chg": 0.17,
-    "market": "US",
-    "type": "52w",
-    "d5": -0.17,
-    "d20": 0.67,
-    "ytd": 66.3
-   },
-   {
     "sym": "XERS",
     "name": "Xeris Biopharma",
     "sec": "医疗",
@@ -19457,6 +19442,24 @@ window.YF_DATA = {
     "d5": -0.68,
     "d20": 17.79,
     "ytd": 178.37
+   },
+   {
+    "sym": "BMBL",
+    "name": "Bumble",
+    "sec": "科技",
+    "track": "其它",
+    "firstD": "2026-11-12",
+    "firstPx": 6.01,
+    "lastD": "2026-12-23",
+    "lastPx": 6.02,
+    "n": 3,
+    "everAth": false,
+    "chg": 0.17,
+    "market": "US",
+    "type": "52w",
+    "d5": -0.17,
+    "d20": 0.67,
+    "ytd": 66.3
    },
    {
     "sym": "MSGR",
@@ -23313,7 +23316,7 @@ window.YF_DATA = {
   ]
  },
  "earnBeat": {
-  "updatedAt": "2026-12-30T01:07:04.382Z",
+  "updatedAt": "2026-12-30T01:37:35.170Z",
   "quarters": [
    {
     "q": "2026Q4",
@@ -26011,7 +26014,7 @@ window.YF_DATA = {
  "movers": {
   "date": "20261229",
   "closeDate": "2026-12-29",
-  "ts": "2026-12-30T01:04:02.852Z",
+  "ts": "2026-12-30T01:34:59.997Z",
   "pool": 3673,
   "universe": 3677,
   "preTotal": 0,
@@ -27572,7 +27575,9 @@ window.YF_DATA = {
     "state": "POSTPOST",
     "date": "20261229",
     "mv": -7.32,
-    "earn": false
+    "earn": false,
+    "ind": "航空航天与国防",
+    "zh": "Coda Octopus Group, Inc. 及其子公司在美国、欧洲、澳大利亚、亚洲、中东和非洲销售和租赁用于实时 3D 成像、测绘、国防和测量应用的水下技术和设备。它通过三个部门运营："
    },
    {
     "sym": "YARW",
@@ -27730,7 +27735,9 @@ window.YF_DATA = {
     "state": "POSTPOST",
     "date": "20261229",
     "mv": 5.88,
-    "earn": false
+    "earn": false,
+    "ind": "电信服务",
+    "zh": "KVH Industries, Inc. 及其子公司为海洋和陆地移动市场设计、开发、制造和销售移动连接和托管服务。该公司提供互联网和 VoIP 通话服务； AgilePlans，一种连接即服务解决方案； CommBox，"
    },
    {
     "sym": "NANO",
@@ -27808,7 +27815,9 @@ window.YF_DATA = {
     "state": "POSTPOST",
     "date": "20261229",
     "mv": -5.64,
-    "earn": false
+    "earn": false,
+    "ind": "人员配备和就业服务",
+    "zh": "TriNet Group, Inc. 为美国中小企业提供全面的人力资本管理服务。该公司提供多州工资处理和税务管理；员工福利计划，包括健康保险和退休计划；工人补偿金"
    },
    {
     "sym": "SOC",
@@ -27866,7 +27875,9 @@ window.YF_DATA = {
     "state": "POSTPOST",
     "date": "20261229",
     "mv": 4.55,
-    "earn": false
+    "earn": false,
+    "ind": "饮料 - 酿酒厂和酿酒厂",
+    "zh": "帝亚吉欧公司及其子公司在北美、欧洲、亚太地区、拉丁美洲和加勒比地区以及非洲从事酒精饮料的生产、营销和分销。提供啤酒、苏格兰威士忌、杜松子酒、伏特加、朗姆酒、利口酒、拉基酒、葡萄酒、卡莎萨酒、龙舌兰酒、白兰地和 C"
    },
    {
     "sym": "SSMR",
@@ -28204,7 +28215,9 @@ window.YF_DATA = {
     "state": "POSTPOST",
     "date": "20261229",
     "mv": 3.23,
-    "earn": false
+    "earn": false,
+    "ind": "药品制造商 - 特种药品和非专利药品",
+    "zh": "Eton Pharmaceuticals, Inc. 是一家制药公司，专注于罕见疾病治疗方法的开发和商业化。其商业罕见病产品包括用于治疗严重原发性 igf-1 缺乏症的 Increlex； Alkindi Sprinkl"
    },
    {
     "sym": "ABR",
@@ -28391,8 +28404,8 @@ window.YF_DATA = {
       "sym": "DEO",
       "name": "Diageo",
       "sec": "必需消费",
-      "ind": "",
-      "zh": "",
+      "ind": "饮料 - 酿酒厂和酿酒厂",
+      "zh": "帝亚吉欧公司及其子公司在北美、欧洲、亚太地区、拉丁美洲和加勒比地区以及非洲从事酒精饮料的生产、营销和分销。提供啤酒、苏格兰威士忌、杜松子酒、伏特加、朗姆酒、利口酒、拉基酒、葡萄酒、卡莎萨酒、龙舌兰酒、白兰地和 C",
       "mcap": 59703187409,
       "mv": 4.55,
       "px": 97.57,
@@ -28433,8 +28446,8 @@ window.YF_DATA = {
       "sym": "TNET",
       "name": "TriNet",
       "sec": "可选消费",
-      "ind": "",
-      "zh": "",
+      "ind": "人员配备和就业服务",
+      "zh": "TriNet Group, Inc. 为美国中小企业提供全面的人力资本管理服务。该公司提供多州工资处理和税务管理；员工福利计划，包括健康保险和退休计划；工人补偿金",
       "mcap": 2811826393,
       "mv": -5.64,
       "px": 61.16,
