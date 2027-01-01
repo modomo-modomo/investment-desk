@@ -1,14 +1,14 @@
 window.TRACK_NEWS = {
  "meta": {
-  "syncedAt": "2027-01-01T03:57:20.468Z",
+  "syncedAt": "2027-01-01T13:58:07.755Z",
   "total": 600,
-  "fresh": 21,
+  "fresh": 61,
   "window": 21,
   "sources": {
    "futu": {
-    "ok": 0,
-    "fail": 37,
-    "n": 0,
+    "ok": 37,
+    "fail": 0,
+    "n": 358,
     "label": "富途个股资讯"
    },
    "pod": {
@@ -20,13 +20,13 @@ window.TRACK_NEWS = {
    "media": {
     "ok": 2,
     "fail": 1,
-    "n": 10,
+    "n": 9,
     "label": "财经媒体"
    },
    "search": {
     "ok": 9,
     "fail": 0,
-    "n": 65,
+    "n": 66,
     "label": "赛道检索"
    },
    "kol": {
@@ -44,24 +44,278 @@ window.TRACK_NEWS = {
    }
   },
   "byKind": {
-   "media": 510,
-   "kol": 81,
+   "futu": 46,
+   "media": 470,
+   "kol": 75,
    "pod": 9
   },
   "byTrack": {
-   "phy": 120,
    "sec": 49,
-   "cpu": 39,
-   "bio": 31,
-   "infra": 143,
-   "app": 74,
+   "phy": 125,
+   "app": 69,
+   "infra": 136,
+   "cpu": 41,
+   "bio": 32,
+   "pkg": 71,
    "fin": 47,
-   "pkg": 69,
-   "edge": 28
+   "edge": 30
   },
   "note": "富途个股资讯（聚合中文财经媒体）+ 播客（All-In/Stratechery/Sharp Tech/No Priors/Acquired/硅谷101）+ 财经媒体（CNBC/Seeking Alpha/Reuters）+ 赛道关键词检索 + KOL 观点（媒体转述）"
  },
  "items": [
+  {
+   "t": "2027-01-01 21:48",
+   "d": "2027-01-01",
+   "track": "sec",
+   "kind": "futu",
+   "src": "富途·新浪财经",
+   "title": "网络安全从业者：AI网络攻击频繁 应急团队跟不上节奏",
+   "url": "https://news.futunn.com/post/1008730387?futusource=news_stock_stockpagenews_news&ns_stock_id=77502685072912&report_id=1008730387&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "网络安全从业者表示，人工智能驱动的网络攻击、AI突破线上防御的威胁，正造成服务频繁中断，应急响应团队已经跟不上节奏。网络安全公司Counter Hack的创始人兼首席执行官埃德·斯库迪斯说：“这些安全服务商的业务已经饱和，甚至连和客户签订的应急服务协议都难以履约。”银行服务、储蓄账户通道、交通、政府补助等美国人日常依赖",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 21:43",
+   "d": "2027-01-01",
+   "track": "sec",
+   "kind": "futu",
+   "src": "富途·Benzinga",
+   "title": "Anthropic、美光科技、Palo Alto Networks等：本周投资者热议的5只股票",
+   "url": "https://news.futunn.com/post/1008730360/anthropic-micron-palo-alto-networks-and-more-5-stocks-investors?futusource=news_stock_stockpagenews_news&ns_stock_id=202597&report_id=1008730360&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "在X和Reddit的r/WallStreetBets上，散户投资者在本周（12月28日至12月31日）热议五只热门股票，其上涨动力来自散户炒作、财报、AI基础设施热度以及公司新闻。美光科技（纳斯达克代码：MU）、Anthropic PBC（纳斯达克代码：ANT）、英伟达公司（纳斯达克代码：NVDA）、Palo Alto",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 20:30",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "media",
+   "src": "TechRadar",
+   "title": "'Every week... they get faster, they get smarter': Tesla showcases its Optimus Gen 3 robots for the first time, as they play soccer, carry sofas, and pick up apples",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNTlGcGJleGRCWHdQYmhMZXlKSjlMWnd5clQ2bW9LaUNVS1dBTDRDd1BFNlZjLXRFUVVzTU0zUGRMOGFIb3lDdVJSSXhiaGhlelFKVmJFRlJZWXFMX0wwNU9keEZtaFFUWFpaOEVjVXljR0ExbkN3TmM1X2R5bHhITHNSZ3cyLWlKbUNuNFNqNDBVbFc3Q0d0M2tETHVuSVQtNFM3RmdIZWVDUkt5bGs3by1CdlFvWkpWNTBFTTh6MzJUbFZ6akJZcXp2RlFLVDBjRjdfOWR5S1BsUTBfNThRMGJnbElWRXhTRXpvbzljWjBZVFEwdXlfWFBZLVF1VUdlUm5nV01OR1BCVU5zLXBacHFSalNtVG02SjhRME1JdmJDZlU?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 20:28",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "media",
+   "src": "Nacionale",
+   "title": "How much will Tesla's Optimus robot cost? Musk's $20,000 to $30,000 estimate, and why Tesla may rent",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUJTRnVxbUhjNExuejRkQUlLQlU3aGFpQ0p0N01iVmhyU1BrYno1TVE2QUczMXZ5VjA5dENHc2tiWTR1UG40TFVybjBpNGVROHhSWW0tZTRTb1lwRllzeXdnU0hEd3pZM1pxX3piWlpqMTRRYlg1SHd0eXF4QWYzdmItdVhEdXFxWkttRjhadUJuRmVfdVFJaU5n?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 20:07",
+   "d": "2027-01-01",
+   "track": "sec",
+   "kind": "futu",
+   "src": "富途·调研纪要更新",
+   "title": "海外云厂网络安全专家交流",
+   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202701012103579868dd81&s=b",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 20:04",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "futu",
+   "src": "富途·快讯",
+   "title": "快讯 | 特斯拉2026年在挪威新车注册量中位居第一，连续第六年蝉联榜首，市场份额为15.9%，而2025年为19.1%",
+   "url": "https://news.futunn.com/flash/1008729366/tesla-tops-norway-new-car-registration-in-2026-for-the?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008729366&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 20:00",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "media",
+   "src": "The Motley Fool",
+   "title": "Humanoid Robots Will Take Over CES 2027. The 1 Stock I'd Buy Before the Show -- and the 1 I'd Avoid.",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNDU4b05uNEJFeUota2lrYmpkU1pWcjJmZ0p1bUtvTHFFam16NGFqYlVnOHNMZ29NUFYydWxrWjY5UW0ySk5MaklpREw3OXZmbk1DQk5EamNScFQyS1VQM2tiUXV4S0szWVNWaE92QVZPYjg2SXE3bm9xTnBrVFJSQjFITEhhS093X0ZzUldLWDd2MGl6Zi1Td2RoNlU5VnhiSFgyUXFfWS1jSV8xTmU5REQtTGtRbmdRdk5jRnU5OEp4NXNGbElNaHZyWl9Pc29zcmc?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 19:26",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "media",
+   "src": "Nacionale",
+   "title": "Can you buy Tesla's Optimus Gen 3 robot? Not yet: what the new video shows, and when sales may start",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFQtV1pvYXI5SF84TWI4eEdYalFocjJwTnVWTHBkUGRxWVBuRVpuNV9BLVZTVVlscW1BcmtBVjZDOVhVaTZjbGd1ZGF4SktZZ0hmVkJMSUJQVWZPdGdmYTAyQ1BTVTNINmdjR0t3NlRUR3B1d3BMakF4YUVucE1JVE5OTlVBWlhKbHFpbmxqT0tMTHpqVWJGQThsQldBYnB0MnFKRVNHWXIwRTQ?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 19:11",
+   "d": "2027-01-01",
+   "track": "app",
+   "kind": "futu",
+   "src": "富途·新浪财经",
+   "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
+   "url": "https://news.futunn.com/post/1008728961?futusource=news_stock_stockpagenews_news&ns_stock_id=201345&report_id=1008728961&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "继 2026 年 11 月公布 Windows Server 2028 预览版后，微软趁着岁末年初再度为新系统预热，宣称 2027 年将是 Windows Server 2028 的“重头年”，AI、安全、存储和虚拟化等方面均有重大升级。",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 19:10",
+   "d": "2027-01-01",
+   "track": "app",
+   "kind": "futu",
+   "src": "富途·财联社",
+   "title": "2027年美股AI公司怎么选？晨星“低估值”清单和福布斯“低配七巨头”组合",
+   "url": "https://news.futunn.com/post/1008728655/how-to-select-us-ai-stocks-in-2027-morningstar-s?futusource=news_stock_stockpagenews_news&ns_stock_id=201345&report_id=1008728655&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "①截至2026年12月24日被认定估值偏低，包括微软、英伟达、Alphabet、Meta、台积电、博通、腾讯、阿里巴巴、甲骨文、Adobe、美满电子和百度； ②福布斯列出五位美国基金经理的2027年首选，每人2只、共10只，仅Alphabet属于“美股七巨头”。",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 18:02",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "media",
+   "src": "PrimeXBT",
+   "title": "Tesla posts first videos of Gen 3 Optimus robots playing soccer",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTZtdERHV1JqYjRYeWVsZ1ZPY25fQmdIN29MWVNCY1M2TjZoQ2RWb2NKMnNCS1dSTDV4TjBfZFRHZXhRVFkyQmFtdTdHcDlZMjBaVHBWUFJmbUt1NkRRWVlobExXLXdPR2RISTdhbG1xb0xaVlRQTUxjTWlXWmpoRFl5RVBFSy1zb1lCbUJzeE9IeVU?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 18:00",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "media",
+   "src": "LinkedIn",
+   "title": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2JHSENGNEJyTlJOV1pnOXZtTy0yeGlwNnBwVTdtSHhGdkdPVEtWbjFBNW1kYUJJWUU1bUZFcWdVSG9YYzdRejh6XzBFR1dQRFpYRTZpc0xYSDRIQTUzYlBMOU53T1Z2ZGZUZjUyOV9SSXRtNlZieHI3SEIwNTV6bnZQaHV6WXZvN3B1WjcwbG9XYmoyYjVoTE93V0NkbENMdGxjWVNCc0ptX29QVUhFUUxlNld5UUluOVJiQUhRN3RkVmhoY2dz?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 17:30",
+   "d": "2027-01-01",
+   "track": "app",
+   "kind": "futu",
+   "src": "富途·智通财经APP",
+   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持亚马逊(AMZN.US)与 Palantir",
+   "url": "https://news.futunn.com/post/1008726916/ark-invest-s-year-end-2026-portfolio-rebalancing-significant-increase?futusource=news_stock_stockpagenews_news&ns_stock_id=79512729769513&report_id=1008726916&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "凯西·伍德领军的方舟投资在 2026 年最后一个交易日调整组合，增持 Circle、Coinbase 及 Bullish 等加密相关标的，合计买入约 2,355 万美元，同时减持亚马逊、Palantir、Shopify 等科技股，并调整生物技术与航天持仓。",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 17:00",
+   "d": "2027-01-01",
+   "track": "infra",
+   "kind": "futu",
+   "src": "富途·Benzinga",
+   "title": "Dan Ives表示，人工智能领域在2027年的最大争夺战将围绕数据中心展开——“如今谁拥有数据中心，谁的价值就更高”",
+   "url": "https://news.futunn.com/post/1008726410/dan-ives-says-ai-s-biggest-battle-in-2027-will?futusource=news_stock_stockpagenews_news&ns_stock_id=201345&report_id=1008726410&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "丹·艾夫斯周四表示，数据中心容量将成为科技行业2027年竞争的核心焦点，当时投资者正权衡人工智能股的大幅抛售。“数据中心容量之争将在2027年前成为科技行业的核心议题，”约克维尔·艾夫斯公司高级董事总经理艾夫斯在X平台上发文称。随着AI算力供应趋紧，超大规模云服务商占据优势这场竞争有利于那些已经掌控大量算力的企业，尤其",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 16:34",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "futu",
+   "src": "富途·快讯",
+   "title": "快讯 | 泰国进口电动车消费税上调正式生效 特斯拉泰国大幅上调车型售价",
+   "url": "https://news.futunn.com/flash/1008726094/thailand-s-increased-excise-tax-on-imported-electric-vehicles-officially?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008726094&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "泰国自2027年1月1日起对进口电动汽车实施新的消费税结构，将纯电动车消费税由10%上调至35%，增程式电动车由15%上调至35%。特斯拉成为首批调整售价的汽车品牌之一。2027年1月1日，特斯拉泰国上调Model 3和Model Y共7款车型的售价，新订单售价较调整前上调52万至94万泰铢，最高涨幅约45%。其中，此",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 16:02",
+   "d": "2027-01-01",
+   "track": "infra",
+   "kind": "futu",
+   "src": "富途·新浪财经",
+   "title": "2027年趋势一览 AI、能源、消费、汽车、私募有这些标的值得关注",
+   "url": "https://news.futunn.com/post/1008725688/2027-trend-outlook-notable-investment-opportunities-in-ai-energy-consumer?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008725688&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "本文梳理了来年将重塑全球商业格局的各类驱动因素，包括AI资本开支热潮能否延续、处境艰难的传统车企或将迎来更多挑战等。人工智能与科技值得关注的趋势利率上行、美国民众对数据中心的抵触情绪、股市震荡，为2027年AI资本开支热潮蒙上阴影。美国企业原本计划新建近40吉瓦的AI数据中心算力，该目标落地的可能性下降，这一规模约为现",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 15:55",
+   "d": "2027-01-01",
+   "track": "infra",
+   "kind": "futu",
+   "src": "富途·金十数据",
+   "title": "英伟达创2022年以来最差年度表现，2027年能靠什么翻身？",
+   "url": "https://news.futunn.com/post/1008725665/nvidia-posts-its-worst-annual-performance-since-2022-what-will?futusource=news_stock_stockpagenews_news&ns_stock_id=202597&report_id=1008725665&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "尽管股价创2022年以来最差年度表现，英伟达却仍获近八成分析师看涨。收紧客户融资、强化合规和扩大回购，能否帮助公司扭转市场情绪？",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 15:32",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "futu",
+   "src": "富途·Benzinga",
+   "title": "“太美了，我爱它”：Travis Kalanick曾支持Waymo而非特斯拉——如今他盛赞Cybercab，称自己“几乎每天”都在使用",
+   "url": "https://news.futunn.com/post/1008725036/it-s-beautiful-love-it-travis-kalanick-once-backed-waymo?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008725036&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "优步公司（纽约证券交易所代码：UBER）联合创始人特拉维斯·卡拉尼克盛赞了特斯拉公司（纳斯达克代码：TSLA）的Cybercab，透露自己几乎每天都在使用这款自动驾驶汽车，并强调了这家汽车制造商在技术和制造方面的优势。卡兰尼克盛赞特斯拉的自动驾驶技术周四，卡兰尼克在《通往自动驾驶之路》播客节目中与格雷森·布鲁特交谈时，",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 14:41",
+   "d": "2027-01-01",
+   "track": "cpu",
+   "kind": "futu",
+   "src": "富途·环球市场播报",
+   "title": "英特尔任命新任首席会计官，提供价值600万美元的入职激励",
+   "url": "https://news.futunn.com/post/1008724267?futusource=news_stock_stockpagenews_news&ns_stock_id=201926&report_id=1008724267&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "英特尔于12月31日披露，已任命维什努·文卡特什（Vishnu Gangaswamy Venkatesh）为公司副总裁兼首席会计官，任命将于2027年2月1日正式生效。根据聘用协议，英特尔将为其提供约269万美元的年度目标薪酬，以及价值600万美元的一次性现金及股权激励。现年47岁的文卡特什此前担任电子制造服务商San",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 14:29",
+   "d": "2027-01-01",
+   "track": "infra",
+   "kind": "futu",
+   "src": "富途·新浪财经",
+   "title": "美国批准第二个太空数据中心项目，Starcloud将部署8.8万颗卫星",
+   "url": "https://news.futunn.com/post/1008723807?futusource=news_stock_stockpagenews_news&ns_stock_id=202597&report_id=1008723807&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "当地时间2026年12月31日，美国联邦通信委员会（FCC）宣布，批准美国太空计算初创企业Starcloud在低地球轨道部署最多8.8万颗卫星，用于建设分布式人工智能数据中心。根据该公司的设计方案，整个卫星星座建成后的计算设施电力规模将超过20吉瓦。这是继2026年11月批准SpaceX建设由最多100万颗卫星组成的S",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 12:52",
+   "d": "2027-01-01",
+   "track": "bio",
+   "kind": "futu",
+   "src": "富途·Minhua笔记",
+   "title": "礼来下调Zepbound自费价格，正面应对诺和Glemway低价上市",
+   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20270101130659a6aa1e5b&s=b",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 12:29",
+   "d": "2027-01-01",
+   "track": "pkg",
+   "kind": "media",
+   "src": "Seeking Alpha",
+   "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGxDdTV1dmI5QlZDTWVpeFA1QWI1UEdjczZmMXd0cEZGYXZ0VjlfNHJnU2pMdUxsNkdaWWt0UUZVYTBtSzhCT3RGMnFxeHNqSlktdjJka1kzMlhVUXM3eVFfVDl5M0ZIaWFNYWwwdEZJb1plSUk0RlBaZ0g1M2NiMnFqT1EtLUtzdVg0alE3MGZ4ejlzSFFtZjM3cUhaT1FROW1tSFlueUk?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 10:41",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "futu",
+   "src": "富途·华尔街见闻",
+   "title": "特斯拉亮出第三代“擎天柱”，全自主踢球、抬沙发，网友：“真实得像在骗人”",
+   "url": "https://news.futunn.com/post/1008719322/tesla-unveils-the-third-generation-optimus-demonstrating-fully-autonomous-soccer?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008719322&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "2026年跨年夜，特斯拉发布第三代擎天柱（Optimus Gen 3）实机演示，展示其纯视觉、无远程操控下踢球、抬沙发及分拣杂货的能力。“无遥控操作”声明引发网友激烈争论。网友称：“看起来像穿着戏服的人类在踢足球，太不真实了！”",
+   "isNew": true
+  },
   {
    "t": "2027-01-01 10:13",
    "d": "2027-01-01",
@@ -70,6 +324,17 @@ window.TRACK_NEWS = {
    "src": "The National",
    "title": "Tesla's Optimus Gen 3 Robots can play football against each other",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjBPTFhWa21ZVW9WT0F4N1p3aklaUDhoS0JhOVRBTHVDNnhDUDRMS0J4Qzh2bHdtSmpQeThScktZUGFWS3VFbzNJNG0yc3Y2YlY3ZXhrekhVeHdqM09QT3EzNGt3QmM2em5FSEt3eEdlZkVldExFeDhEVzYxdGxsbzZRVHpsZmF6UnFQT2l6dld0bmdzblppcjlQZ2hlZw?oc=5",
+   "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2027-01-01 09:29",
+   "d": "2027-01-01",
+   "track": "pkg",
+   "kind": "futu",
+   "src": "富途·观察者网",
+   "title": "瞄准台积电，就是反制美国的最佳途径",
+   "url": "https://www.guancha.cn/yanmo/2027_01_01_914559.shtml",
    "snip": "",
    "isNew": true
   },
@@ -82,6 +347,28 @@ window.TRACK_NEWS = {
    "title": "Tesla's Optimus Gen 3 Robots Play Soccer, Demo Other Work Tasks",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHowdV9ncXZwV09VSFNDWU9ZMjV2eHJxN3BvZjZVcXJ2QVlyLWZqU19VSll1QTdlWnJVR2dUODIycjJyeEpjcHJsbkY4NXJ0bW1OYThUUVpCUGlLeFZ1dXRIYUdoVHNmVm51dmFtdnlWRWxOYXJnSWZTbjN1clROY1FTakhIbDVOb1lIX2ZEMzJQWElZbnh2dWVneWxNNWM?oc=5",
    "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2027-01-01 08:27",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "futu",
+   "src": "富途·新浪财经",
+   "title": "特斯拉2026年股价下跌逾13%，为上市以来第二差一年",
+   "url": "https://news.futunn.com/post/1008715594?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008715594&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "特斯拉股价2026年累计下跌逾13%，这是该公司自2010年上市以来表现第二差的一年，仅次于2022年，当时受电动汽车需求放缓担忧以及首席执行官埃隆·马斯克收购推特事件的影响，特斯拉股价曾暴跌65%。马斯克旗下另一家公司在特斯拉股价的下跌中扮演了重要角色。12月，在特斯拉与SpaceX因估值分歧终止合并谈判后，特斯拉股",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 06:37",
+   "d": "2027-01-01",
+   "track": "fin",
+   "kind": "futu",
+   "src": "富途·快讯",
+   "title": "快讯 | Coinbase将58种个股及ETF永续合约统一改为2036年12月固定到期日",
+   "url": "https://news.futunn.com/flash/1008712708/coinbase-has-standardized-the-fixed-maturity-date-for-58-individual?futusource=news_stock_stockpagenews_news&ns_stock_id=80328773540970&report_id=1008712708&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "1月1日，FOX Business记者Eleanor Terrett发文称，Coinbase Derivatives已决定为现有58种个股及ETF永续合约设置固定到期日，统一调整为2036年12月，相关变更自2027年1月1日起生效。此次调整发生在联邦法官裁定个股永续合约很可能属于SEC监管范围内的证券型掉期两天后。",
    "isNew": true
   },
   {
@@ -93,6 +380,127 @@ window.TRACK_NEWS = {
    "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
    "snip": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials Reuters",
+   "isNew": false
+  },
+  {
+   "t": "2027-01-01 06:01",
+   "d": "2027-01-01",
+   "track": "fin",
+   "kind": "futu",
+   "src": "富途·金色财经",
+   "title": "华尔街在个股永续合约监管争议中暂获阶段性胜利，CFTC提起上诉",
+   "url": "https://news.futunn.com/post/1008712597?futusource=news_stock_stockpagenews_news&ns_stock_id=80328773540970&report_id=1008712597&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "金色财经报道，1月1日，美国商品期货交易委员会（CFTC）已于周三提交上诉通知，针对联邦法官暂停其批准Kalshi、Coinbase Derivatives和Bitnomial提供个股永续合约的裁决提起上诉。此前，纽约南区联邦地区法院法官Lorna Schofield认定，这类允许交易者押注个股价格走势且没有到期日的合",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:57",
+   "d": "2027-01-01",
+   "track": "bio",
+   "kind": "futu",
+   "src": "富途·Benzinga",
+   "title": "投资组合的“砰”然一响：跨年夜看那些炙手可热的股票",
+   "url": "https://news.futunn.com/post/1008711499/pop-goes-the-portfolio-a-new-year-s-eve-look?futusource=news_stock_stockpagenews_news&ns_stock_id=203375&report_id=1008711499&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "跨年夜依然少不了香槟祝酒，但随着酒吧里的人越来越少，酒饮行业正迈向2027年。Axios援引盖洛普的数据指出，35岁以下成年人的饮酒比例已从2023年的59%降至2025年的50%。健康习惯与减肥药物健康顾虑是这一转变的重要原因，如今多数美国人认为即使每天饮用一两杯酒也有损健康。GLP-1类药物又增添了一股压力，其中以",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:55",
+   "d": "2027-01-01",
+   "track": "edge",
+   "kind": "futu",
+   "src": "富途·Benzinga",
+   "title": "2026年“美股七巨头”成绩单：苹果、亚马逊领跑，四只个股跑输标普500指数",
+   "url": "https://news.futunn.com/post/1008711477/magnificent-seven-2026-scorecard-apple-amazon-lead-the-way-with?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008711477&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "尽管2026年股市指数创下历史新高，但对于“七巨头”而言，这一年表现喜忧参半，而它们仍是投资者最为关注的标的之一。以下将回顾这七只股票在2026年的表现、与2025年的对比，以及2027年可能面临的走势。七武士表演在2026年，七巨头中的股票仅有三只实现正回报，而道琼斯工业平均指数的30只成分股中则有18只全年录得正收",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:30",
+   "d": "2027-01-01",
+   "track": "pkg",
+   "kind": "futu",
+   "src": "富途·富途资讯",
+   "title": "台积电期权聚焦：12月31日成交10.78万张，未平仓合约209.94万张",
+   "url": "https://news.futunn.com/post/1008710595/taiwan-semiconductor-options-spot-on-on-december-31st-107-79k?futusource=news_stock_stockpagenews_news&ns_stock_id=202020&report_id=1008710595&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "美东时间12月31日，$台积电(TSM.US)$期权成交活跃，当日期权总成交量达10.78万张，其中看跌期权占总成交量的49.29%，看涨期权占50.71%。数据显示，截至当日收盘，$台积电(TSM.US)$未平仓合约（即没有买卖或行权的期权合约）总计约209.94万张，与其近30交易日均值比为98.36%。值得注意的",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:30",
+   "d": "2027-01-01",
+   "track": "fin",
+   "kind": "futu",
+   "src": "富途·富途资讯",
+   "title": "Coinbase期权聚焦：12月31日成交14.47万张，未平仓合约110.91万张",
+   "url": "https://news.futunn.com/post/1008710578/coinbase-options-spot-on-on-december-31st-144-69k-contracts?futusource=news_stock_stockpagenews_news&ns_stock_id=80328773540970&report_id=1008710578&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "美东时间12月31日，$Coinbase(COIN.US)$期权成交活跃，当日期权总成交量达14.47万张，其中看跌期权占总成交量的36.3%，看涨期权占63.7%。数据显示，截至当日收盘，$Coinbase(COIN.US)$未平仓合约（即没有买卖或行权的期权合约）总计约110.91万张，与其近30交易日均值比为97",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:30",
+   "d": "2027-01-01",
+   "track": "fin",
+   "kind": "futu",
+   "src": "富途·富途资讯",
+   "title": "SoFi Technologies期权聚焦：12月31日成交13.49万张，未平仓合约367.73万张",
+   "url": "https://news.futunn.com/post/1008710579/sofi-technologies-options-spot-on-on-december-31st-134-92k?futusource=news_stock_stockpagenews_news&ns_stock_id=80650896107896&report_id=1008710579&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "美东时间12月31日，$SoFi Technologies(SOFI.US)$期权成交活跃，当日期权总成交量达13.49万张，其中看跌期权占总成交量的35.35%，看涨期权占64.65%。数据显示，截至当日收盘，$SoFi Technologies(SOFI.US)$未平仓合约（即没有买卖或行权的期权合约）总计约367",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:30",
+   "d": "2027-01-01",
+   "track": "fin",
+   "kind": "futu",
+   "src": "富途·富途资讯",
+   "title": "Robinhood期权聚焦：12月31日成交18.32万张，未平仓合约167.51万张",
+   "url": "https://news.futunn.com/post/1008710565/robinhood-options-spot-on-on-december-31st-183-21k-contracts?futusource=news_stock_stockpagenews_news&ns_stock_id=80861349505860&report_id=1008710565&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "美东时间12月31日，$Robinhood(HOOD.US)$期权成交活跃，当日期权总成交量达18.32万张，其中看跌期权占总成交量的33.3%，看涨期权占66.7%。数据显示，截至当日收盘，$Robinhood(HOOD.US)$未平仓合约（即没有买卖或行权的期权合约）总计约167.51万张，与其近30交易日均值比为",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:30",
+   "d": "2027-01-01",
+   "track": "cpu",
+   "kind": "futu",
+   "src": "富途·富途资讯",
+   "title": "美国超微公司期权聚焦：12月31日成交42.36万张，未平仓合约330.02万张",
+   "url": "https://news.futunn.com/post/1008710534/advanced-micro-devices-options-spot-on-on-december-31st-423?futusource=news_stock_stockpagenews_news&ns_stock_id=205816&report_id=1008710534&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "美东时间12月31日，$美国超微公司(AMD.US)$期权成交活跃，当日期权总成交量达42.36万张，其中看跌期权占总成交量的40.92%，看涨期权占59.08%。数据显示，截至当日收盘，$美国超微公司(AMD.US)$未平仓合约（即没有买卖或行权的期权合约）总计约330.02万张，与其近30交易日均值比为91.28%",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:30",
+   "d": "2027-01-01",
+   "track": "cpu",
+   "kind": "futu",
+   "src": "富途·富途资讯",
+   "title": "英特尔期权聚焦：12月31日成交44.51万张，未平仓合约722.62万张",
+   "url": "https://news.futunn.com/post/1008710522/intel-options-spot-on-on-december-31st-445-08k-contracts?futusource=news_stock_stockpagenews_news&ns_stock_id=201926&report_id=1008710522&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "美东时间12月31日，$英特尔(INTC.US)$期权成交活跃，当日期权总成交量达44.51万张，其中看跌期权占总成交量的35.96%，看涨期权占64.04%。数据显示，截至当日收盘，$英特尔(INTC.US)$未平仓合约（即没有买卖或行权的期权合约）总计约722.62万张，与其近30交易日均值比为94.0%。值得注意",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:30",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "futu",
+   "src": "富途·富途资讯",
+   "title": "特斯拉期权聚焦：12月31日成交203.86万张，未平仓合约512.79万张",
+   "url": "https://news.futunn.com/post/1008710513/tesla-options-spot-on-on-december-31st-2-04-million?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008710513&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "美东时间12月31日，$特斯拉(TSLA.US)$期权成交活跃，当日期权总成交量达203.86万张，其中看跌期权占总成交量的37.7%，看涨期权占62.3%。数据显示，截至当日收盘，$特斯拉(TSLA.US)$未平仓合约（即没有买卖或行权的期权合约）总计约512.79万张，与其近30交易日均值比为91.57%。值得注意",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:30",
+   "d": "2027-01-01",
+   "track": "edge",
+   "kind": "futu",
+   "src": "富途·富途资讯",
+   "title": "苹果期权聚焦：12月31日成交71.86万张，未平仓合约505.7万张",
+   "url": "https://news.futunn.com/post/1008710518/apple-options-spot-on-on-december-31st-718-64k-contracts?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008710518&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "美东时间12月31日，$苹果(AAPL.US)$期权成交活跃，当日期权总成交量达71.86万张，其中看跌期权占总成交量的50.01%，看涨期权占49.99%。数据显示，截至当日收盘，$苹果(AAPL.US)$未平仓合约（即没有买卖或行权的期权合约）总计约505.7万张，与其近30交易日均值比为91.66%。值得注意的是",
    "isNew": true
   },
   {
@@ -103,6 +511,17 @@ window.TRACK_NEWS = {
    "src": "Investing.com",
    "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQXVFMU5fNlJUVE1Vek9yUkUzMU1OamtjRGVNMUp3UFQycndndWIwMlNJdFd3eE9EaUFhQjVYSXZYZ3BpWTlqa3FZMGZvRkRfdzFJek5QQWhXREVXUHdHdmtEWEphcUVpdjBwdnBNc2owWWFIX0NEUUdPZkpWSnRuU21LZVE1Q1BWZ0hiZDhPMmVxbVdTMzZ3cWt6bm1GczUwTjFId05WbGhtekl5OEJSelBDR0ZPSEdVZzdLNnplZ0xqTkMybldv?oc=5",
+   "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2027-01-01 05:08",
+   "d": "2027-01-01",
+   "track": "cpu",
+   "kind": "futu",
+   "src": "富途·快讯",
+   "title": "快讯 | 英特尔——任命Vishnu Gangaswamy Venkatesh为公司副总裁兼首席会计官，自2027年2月1日起生效——SEC备案文件",
+   "url": "https://news.futunn.com/flash/1008709482/intel-appoints-vishnu-gangaswamy-venkatesh-as-corporate-vp-and-chief?futusource=news_stock_stockpagenews_news&ns_stock_id=201926&report_id=1008709482&report_type=stock&src=43&stock_news_tab=news",
    "snip": "",
    "isNew": true
   },
@@ -115,7 +534,7 @@ window.TRACK_NEWS = {
    "title": "Video: Tesla debuts Optimus Gen 3, says robots operate autonomously",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2lHYWZHU1VoZzdGRlpINkVqOUh5YVNpSlR4UmlkNWVKc3ZtZ2VFdHlUQ2RHNFBFOHN6N2tRaTZ1WGE0MXFmd1IxVURCa3BRQ2RaT2hKVS1aWlp1Q0ZYS20yR0xSeUJKdHRIWHBXZ2xVODgxcVQ2RnctYU51d2dUdUtrZTN3NHBLVFVCdTA1OW9xQQ?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 04:26",
@@ -126,7 +545,7 @@ window.TRACK_NEWS = {
    "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence - Reuters",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
    "snip": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence Reuters",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 03:52",
@@ -159,7 +578,7 @@ window.TRACK_NEWS = {
    "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmFfVXFUbzRVTjQwdTNPdU85bFQxcHVWOXBlTkRUTWZEb093emZ1d1ZuR0hxYWlVU2tpU09mZzN3VmprOXg0clhEUTJrYm45anZFT2w5THBGci1aeURJTTA0cjRIbk50MzBFTUJ2LUxzSndLQzBHeHRvNUxiR1FFX09aZWk1dUpYbm9JSGlIRE9kSUVFM0p3VHNzUQ?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 03:05",
@@ -214,7 +633,7 @@ window.TRACK_NEWS = {
    "title": "The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWQ5YXpzVk5fX2VDSk5ySFVhaUxPUWNLVHU3WXcyQS1KTFlmMzQ1Qklfc0lyNy1aU3RzejJyOTFBMnBmbE5nMGtYcnlfZXBycVlzOWNuOTZZMFZLY2RuTzNJZmxwOUxtd2NvaHFFa1JraHVIZ1ZsZ29EaUxvQVFzMjBjQzduSWpaOS1mRnE3d1Q1RmVZeFhwRy1hQl9aTEpUclFZRWR0RQ?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 01:41",
@@ -226,6 +645,17 @@ window.TRACK_NEWS = {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWQ5YXpzVk5fX2VDSk5ySFVhaUxPUWNLVHU3WXcyQS1KTFlmMzQ1Qklfc0lyNy1aU3RzejJyOTFBMnBmbE5nMGtYcnlfZXBycVlzOWNuOTZZMFZLY2RuTzNJZmxwOUxtd2NvaHFFa1JraHVIZ1ZsZ29EaUxvQVFzMjBjQzduSWpaOS1mRnE3d1Q1RmVZeFhwRy1hQl9aTEpUclFZRWR0RQ?oc=5",
    "snip": "",
    "isNew": false
+  },
+  {
+   "t": "2027-01-01 01:28",
+   "d": "2027-01-01",
+   "track": "fin",
+   "kind": "futu",
+   "src": "富途·Benzinga",
+   "title": "周四Robinhood Markets股票怎么了？",
+   "url": "https://news.futunn.com/post/1008702940/what-s-going-on-with-robinhood-markets-stock-thursday?futusource=news_stock_stockpagenews_news&ns_stock_id=80861349505860&report_id=1008702940&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "Robinhood Markets, Inc.（纳斯达克股票代码：HOOD）股价周四小幅走低，市场关注焦点集中在加密货币价格及对美联储进一步加息的预期上。截至美国东部时间下午12:23，比特币（加密货币：BTC）报49,145.04美元，较前24小时上涨597.06美元，涨幅1.23%，但较美国东部时间周三下午7点下跌",
+   "isNew": true
   },
   {
    "t": "2027-01-01 01:03",
@@ -272,6 +702,28 @@ window.TRACK_NEWS = {
    "isNew": false
   },
   {
+   "t": "2026-12-31 23:30",
+   "d": "2026-12-31",
+   "track": "cpu",
+   "kind": "futu",
+   "src": "富途·Benzinga",
+   "title": "美国超微公司与英伟达和博通的对比",
+   "url": "https://news.futunn.com/post/1008698617/how-advanced-micro-devices-stacks-up-against-nvidia-and-broadcom?futusource=news_stock_stockpagenews_news&ns_stock_id=205816&report_id=1008698617&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "美国超微公司（纳斯达克代码：AMD）与涵盖人工智能系统、内存和存储芯片、无线技术及模拟器件的半导体和半导体设备公司进行比较。AMD目前的市盈率高达102.8，位居该组之首。以当前估值计算，AMD的市盈率为102.8，高于行业平均市盈率42.3和英伟达的市盈率14.7。AMD的市净率为11.4，高于行业平均市净率7.5，",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-31 22:57",
+   "d": "2026-12-31",
+   "track": "edge",
+   "kind": "futu",
+   "src": "富途·Benzinga",
+   "title": "周四苹果股价发生了什么？",
+   "url": "https://news.futunn.com/post/1008696152/what-s-going-on-with-apple-stock-on-thursday?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008696152&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "苹果公司（纳斯达克股票代码：AAPL）周四继续交易，投资者在权衡人工智能预期、供应链动态以及法律审查等因素，此前该股周三收盘报339.88美元。随着市场临近2027年，分析师和研究报告指出，各种相互竞争的催化因素正在显现。人工智能展望与预测约克维尔艾夫斯公司的合伙人兼高级董事总经理丹·艾夫斯在CNBC上称苹果为“沉睡的",
+   "isNew": true
+  },
+  {
    "t": "2026-12-31 22:51",
    "d": "2026-12-31",
    "track": "fin",
@@ -280,7 +732,7 @@ window.TRACK_NEWS = {
    "title": "SoFi Stock Is Down More Than 50%. Here's the Price I'd Pay.",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLXh2d0dmQi03S25UQXJTT0xMZEp6TmdSWWVrRTVHSGYzU0VsQ3hVOUF6bzJGdmVQbVhwazJDY0RwcjJDY1ZSWkJ6aFk5ZGJBZnBPQktRaEE4WFJ5NXRHN2lGN1NPUjV2WTNpUVVtMmpXTW9LU0JaQlN3TEpULVI1UlA2d3VRTEhRSU5uZkhmZU9MUQ?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 22:42",
@@ -302,6 +754,17 @@ window.TRACK_NEWS = {
    "title": "Palantir Technologies Inc (PTXD.XC) Q2 FY2026 earnings call transcript",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeGNRVXp2cEoxZWljeUprLV9pWkpIMGdnN1FPSFVRZHBGUnFUaVFISWxIdXozYmY5TUFKYkJpeFBXODJwRnRWaXhZUEk2SElWN3lEajFrU1pMUVF5M0ZSOVY1N1lsSGdOY0tjNUpWWENnRGFXWUJicWRwbUgtY1JYZGJCdk1NNDR6QjEtZWV6WDUtMmEtcnc?oc=5",
    "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2026-12-31 21:54",
+   "d": "2026-12-31",
+   "track": "edge",
+   "kind": "futu",
+   "src": "富途·格隆汇",
+   "title": "苹果高管詹妮弗·纽斯特德出售2480股公司股票 套现约85.4万美元",
+   "url": "https://news.futunn.com/post/1008692323/apple-executive-jennifer-newstead-sells-2480-shares-of-company-stock?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008692323&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "格隆汇12月31日｜苹果公司当地时间12月30日披露的文件显示，苹果公司高级副总裁、总法律顾问兼政府事务负责人詹妮弗·纽斯特德(Jennifer Newstead)于12月29日出售2480股苹果普通股，成交价格为每股344.24美元，交易金额约85.37万美元。交易完成后，纽斯特德直接持有苹果公司24,536股股票。",
    "isNew": true
   },
   {
@@ -314,6 +777,61 @@ window.TRACK_NEWS = {
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU183TVg5QnNjTnZCaHJYSFRZa3R2NGI5SFoyWnJKX2dqQTI0NFpoeU5jbWdQMlpYU3dWRXQ2Y3phWWJpM1dRTXphX194dFBzaGk5NEI0aTdtYUZuZ0pYb2ttOWNYdjFETEg0MUl0blZPNU41NENLdmMwUkVjNFotbGxhT0JibDdTLXJ3Zw?oc=5",
    "snip": "",
    "isNew": false
+  },
+  {
+   "t": "2026-12-31 21:15",
+   "d": "2026-12-31",
+   "track": "pkg",
+   "kind": "futu",
+   "src": "富途·半导体封测",
+   "title": "消息称：台积电等8家半导体巨头，被勒索！",
+   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261231214354b6360c1f&s=b",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-31 19:57",
+   "d": "2026-12-31",
+   "track": "bio",
+   "kind": "futu",
+   "src": "富途·动脉网",
+   "title": "礼来推出减重药优惠计划 Zepbound首两次购药优惠100美元",
+   "url": "https://news.futunn.com/post/1008686208?futusource=news_stock_stockpagenews_news&ns_stock_id=203375&report_id=1008686208&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "礼来公司于2026年12月31日正式宣布，为迎接新年推出针对减重药物的专项优惠计划，旨在降低自费患者的用药门槛。根据该计划，自2027年1月1日起至3月31日止，符合条件的自费患者在购买其核心减重药物Zepbound（替尔泊肽）的前两次处方时，每次可享受100美元的直接价格优惠。目前，Zepbound的2.5毫克和5毫",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-31 19:45",
+   "d": "2026-12-31",
+   "track": "bio",
+   "kind": "futu",
+   "src": "富途·快讯",
+   "title": "快讯 | 礼来公司——为自费患者提供Foundayo，前两剂每月费用为$149",
+   "url": "https://news.futunn.com/flash/1008684053/eli-lilly-offers-foundayo-at-149-per-month-for-first?futusource=news_stock_stockpagenews_news&ns_stock_id=203375&report_id=1008684053&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-31 19:45",
+   "d": "2026-12-31",
+   "track": "bio",
+   "kind": "futu",
+   "src": "富途·快讯",
+   "title": "快讯 | 礼来 - 为自费患者提供前两剂Zepbound处方$100的节省优惠，2027年1月1日至3月31日",
+   "url": "https://news.futunn.com/flash/1008684051/eli-lilly-offers-100-savings-on-first-two-zepbound-fills?futusource=news_stock_stockpagenews_news&ns_stock_id=203375&report_id=1008684051&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-31 19:45",
+   "d": "2026-12-31",
+   "track": "bio",
+   "kind": "futu",
+   "src": "富途·快讯",
+   "title": "快讯 | 礼来 - Zepbound常规价格：2.5毫克为$299，5毫克为$399",
+   "url": "https://news.futunn.com/flash/1008684041/eli-lilly-regular-price-for-zepbound-is-299-for-2?futusource=news_stock_stockpagenews_news&ns_stock_id=203375&report_id=1008684041&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "",
+   "isNew": true
   },
   {
    "t": "2026-12-31 19:45",
@@ -338,6 +856,50 @@ window.TRACK_NEWS = {
    "isNew": false
   },
   {
+   "t": "2026-12-31 19:01",
+   "d": "2026-12-31",
+   "track": "pkg",
+   "kind": "futu",
+   "src": "富途·数之涌现",
+   "title": "高盛：摩尔定律撞了墙，收费站还是台积电",
+   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261231193321a453c837&s=b",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-31 18:21",
+   "d": "2026-12-31",
+   "track": "cpu",
+   "kind": "futu",
+   "src": "富途·财联社",
+   "title": "SemiAnalysis预测下一个AI硬件战场：AMD将成为CPU领域主导玩家",
+   "url": "https://news.futunn.com/post/1008664657/semianalysis-predicts-the-next-ai-hardware-battlefield-amd-to-become?futusource=news_stock_stockpagenews_news&ns_stock_id=205816&report_id=1008664657&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "①SemiAnalysis认为，明年人工智能领域最有可能需求爆发的环节是中央处理器（CPU），而AMD的下一代EPYC芯片将超越英伟达和英特尔的产品； ②AMD在全球x86服务器处理器出货量中的份额已从去年同期的27.8%上升至第三季度的35.5%",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-31 17:01",
+   "d": "2026-12-31",
+   "track": "pkg",
+   "kind": "futu",
+   "src": "富途·财联社",
+   "title": "海外研选日报1231 | 高盛称AI投资回落未必引发美国衰退，大摩看好台积电扩产前景",
+   "url": "https://news.futunn.com/post/1008668805/global-research-daily-digest-1231-goldman-sachs-cooling-ai-investment?futusource=news_stock_stockpagenews_news&ns_stock_id=202020&report_id=1008668805&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "①高盛认为，欧洲央行本轮加息周期或已结束； ②德银看好黄金和电力基建，预计明年底金价升至每盎司4500美元； ③高盛预计，明年1月指数调仓或为金银带来逾70亿美元买盘； ④大摩预计，台积电明年资本开支将达830亿美元，先进制程晶圆或涨价5%至10%。",
+   "isNew": true
+  },
+  {
+   "t": "2026-12-31 16:44",
+   "d": "2026-12-31",
+   "track": "pkg",
+   "kind": "futu",
+   "src": "富途·技术情报局",
+   "title": "台积电（TSM）技术分析丨2026年12月31日",
+   "url": "https://news.futunn.com/post/1008634516/taiwan-semiconductor-tsm-technical-analysis-december-31-2026?futusource=news_stock_stockpagenews_news&ns_stock_id=202020&report_id=1008634516&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "走势回顾：12月30日，TSMC从349.74美元开盘，盘中最低见339.94美元，最高升至349.74美元，最终收于341.38美元，跌0.35%。支撑与压力：首要支撑340.00美元（整数关口），核心支撑315.61美元（布林带下轨）上方第一压力344.74美元（20日均线），第二压力348.37美元（20日指数均",
+   "isNew": true
+  },
+  {
    "t": "2026-12-31 13:05",
    "d": "2026-12-31",
    "track": "cpu",
@@ -358,6 +920,17 @@ window.TRACK_NEWS = {
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQRmVySEsxZXBfYlc1Q1EteUlCWXlLSFI2RWdIakVubHhFUklSal84UURUdGlORkcxdnVnTmowYzFKQk1jLXhoak83WFk2alNuMTVUd09kcktYMEl6V0RLdVFKZ2dNemtDcVhJLUx0MjdRYUx2NXBXVjFwOEpLcVoyZlY3eDA1Q3pqblNnRHpqZ21aX2dYY1ZsV0FCcWhHQ3RfWmFtNTNBZE1JZ3VKaHV5OFM3U0VEWHpNYTRjOGNLaGtNMVpLYnZ0TGlPUG9oSF9oOXhxOTc2UHRRSkJwUXd4YWtlNnJlbTloemJUZlMtYURhTl9rLVNSZm5FM1p3b2oxd0N2ZmY5Z3R1N25qd1hmbURDU3Y?oc=5",
    "snip": "",
    "isNew": false
+  },
+  {
+   "t": "2026-12-31 11:38",
+   "d": "2026-12-31",
+   "track": "edge",
+   "kind": "futu",
+   "src": "富途·格隆汇",
+   "title": "苹果iPhone Duo扛住142.5万次开合测试，每天开合100次能用39年",
+   "url": "https://news.futunn.com/post/1008642271/apple-iphone-duo-withstands-1-425-million-fold-tests-folding?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008642271&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "格隆汇12月31日｜CNET实验室主管Matthew Murray在X平台发布推文称，针对苹果首款折叠手机iPhone Duo 的耐用性测试中，该手机已开合超过142.5万次，用于拉开手机的开合线再次断裂。若按每天开合100次来算，要攒够同样的折叠次数，需要连续使用39年多。不过，这只是理想状态下的推算，并未计入日常使",
+   "isNew": true
   },
   {
    "t": "2026-12-31 10:31",
@@ -382,6 +955,17 @@ window.TRACK_NEWS = {
    "isNew": false
   },
   {
+   "t": "2026-12-31 09:41",
+   "d": "2026-12-31",
+   "track": "edge",
+   "kind": "futu",
+   "src": "富途·华尔街见闻",
+   "title": "苹果据报接受手机内存涨价30%又猛囤货，2018年的内存见顶剧本会重演吗？",
+   "url": "https://news.futunn.com/post/1008629049/apple-is-reportedly-accepting-a-30-price-increase-for-mobile?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008629049&report_type=stock&src=43&stock_news_tab=news",
+   "snip": "向来以压价狠著称的苹果，据报在手机内存上接受了三星电子的涨价要求，涨幅约30%。",
+   "isNew": true
+  },
+  {
    "t": "2026-12-31 06:07",
    "d": "2026-12-31",
    "track": "app",
@@ -401,7 +985,7 @@ window.TRACK_NEWS = {
    "title": "Palantir Technologies Inc. (PLTR) Gains As Market Dips: What You Should Know",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0VmZWo1N3FqRG1tUHYycld2RndLQ1gxd2xITUktb3hua09oakc5MFpqaFBlMW5relJpTHUxcTRfUFo1cmZsUU9tY0dnWmpzWnlETlQ0ek92aVA1c3JjUEdXQzZUay01UG5WYnVXNlZYXzI4T3JldVVEaUllT21IcjExNklOcG1TYi12XzI5eV85ZW9OalpWR1NWLUFIU1pzclp3?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 05:04",
@@ -665,7 +1249,7 @@ window.TRACK_NEWS = {
    "title": "CRWD vs. PANW: Which Cybersecurity Stock Wins for 2027?",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbnR4STl6alpsWXQtS2lxRHNmZVVFNWdBQmFfdHJxSWJ2akRDeGNkM3hVTjR5S2FNSHU1RURCVy1qQ1dsTjBxdUZWSWFjWkJUT2k1eVA5aS1mTVY3alV1MHZic25rY1NsMXQ5bXBmQVZVejROcDRSUDJSbS1LT1RZZHhzY2h3ejNuZWNqekxKR3pTZnFXSTE1MGpDSXo4QQ?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-30 20:46",
@@ -709,7 +1293,7 @@ window.TRACK_NEWS = {
    "title": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5",
    "snip": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil Reuters",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-30 16:34",
@@ -1336,7 +1920,7 @@ window.TRACK_NEWS = {
    "title": "TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYU5WWWJxV0p2bkVZUDV5R0hCNHZWM1VwTWdDYWdNdTdDR3BxWUt0Yk5SWkFFQ0lCRUs4bnVxLXBwQlVtalE1YUtvNmFMSTJHYWFzUzdWbWkwTi1SenNnNWFucU1uSGZfdlE5aUg0emZjZWFWRHFVQWxzZkpoSEhwYkR5SzdsSzdZZFd3cS05N1VRTlNX?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 04:33",
@@ -1480,6 +2064,17 @@ window.TRACK_NEWS = {
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT0lkOUN2d2NWclMyanNhdFl1eGc5QXQydTl0YXJ0aHdJVFZwQ3RRcjljM3Q4eDRrZE5Yb250aDdZV0xHeUlQMWR3MktYWUxzc19nQzhxeVl3blVwQWY0eVZ3cmVJYnJNSXJKMW9UTXNZS1I1cVRTd1ROa2NOeWI3bA?oc=5",
    "snip": "",
    "isNew": false
+  },
+  {
+   "t": "2026-12-28 21:21",
+   "d": "2026-12-28",
+   "track": "sec",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "Cybersecurity ETFs to Buy Before 2027 as AI Chaos Reshapes Threat Landscape",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGhmZUVjQzA0NThlTUViaGEzWGpkWGE4Y2RKMmg4dllYMTFoS19CdllYbGlwengxTWQydGZOWi0yZU1fbVYtdEZMbWJreUFzZS0wLWI5MWdmOHZpWVJFR3h5dTluZ2t6RVpHTXBxLVd0cXR5YjB5S3N0bEJfZWdsMU9rLUZ4bE5FbDQxcWNFMzhpNnFSMWEwWlVR?oc=5",
+   "snip": "",
+   "isNew": true
   },
   {
    "t": "2026-12-28 20:59",
@@ -6065,600 +6660,6 @@ window.TRACK_NEWS = {
    "src": "Yahoo Finance",
    "title": "Marc Benioff Says AI Is Taking Off at Salesforce. So Why Is Revenue Growth About to Slow?",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3R6ZGp5Z0VIRGRSMXRyOThUOFhtLWRNRFBoX0JRSS13VWlyeXhMNDRyVGNlM2l4TWExOWhNVXVxZGZvcW1TTzZiNXhGRGJvNjBoVEpPa1k1VExsRlljZXZKVjkwR0ZjTUhHT0JBdkRBWjZoaFJsUldoZGVWQlZSRzUyUjdKNkx2dVl4UTBGYk5wak5ZZmc?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 07:16",
-   "d": "2026-12-16",
-   "track": "infra",
-   "kind": "media",
-   "src": "CNBC 科技",
-   "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-   "snip": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 06:47",
-   "d": "2026-12-16",
-   "track": "phy",
-   "kind": "media",
-   "src": "The Detroit News",
-   "title": "Bigwave Robotics to Supply Humanoid Robots for Samsung Heavy Industries’ Shipyard Operations",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWm1IUjROSVk1Ni1MbmNjaVI2WFptajgtMmkwUXhLendKSkZDUko1eWhXNnFndDgtSktnUkdyNFNtVDJxdGlvcXRFZ1lpUUlrQno2RGthVGRNWlNBS3dJdW5qZjFCS0lRRXhpMWlMNjBvd0tvS3BnWEVwLW1WeEpIVTlxb0k1dGo3blcxd09BR3JGWEUtZUpNSzNZMHhlaXdQRm15dGx3NlItRVkyaVVFTHlyV09pSXBkdjc3NHNqcHdJNFFRNzJBVG44czRESjNhR1JWVjRsWXItRTJhUTU4Rg?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 06:31",
-   "d": "2026-12-16",
-   "track": "sec",
-   "kind": "kol",
-   "src": "Dan Ives（媒体转述）",
-   "title": "Congressman Sells Nvidia Stock in November, Loads Up on Dan Ives-Recommended Cybersecurity Stock",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcmNSb2tWYklLRzR5MmZHZVdQTW5aZ1U5VGpha2xhajQ1ZTlTUlhLS19zNEpHRE1WcVFpSV9hLXRMUWxVRmJKZnBCWUlyQ1ZxazBjOGNLYkRNWUY2T3ZwUnVJLTdOLVVidEp1MjE2YlIzSE9kam9vUGtZREJTd2poeXlZSzNnYXc2dG5HaXp1S0xFNGQ3blRuazdFcExLZ2lMVE82RXNEUnBCR2lTeWV3VFhUX3RuMmVscWx0TndGRkpmNk14SC1vZTNpZnJkRlVtQUQ2cURsLXZlYnZpM1pMVjVpNA?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 05:10",
-   "d": "2026-12-16",
-   "track": "phy",
-   "kind": "media",
-   "src": "CNBC 科技",
-   "title": "Tesla gets EU approval for assisted driving system",
-   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "snip": "Tesla said European Union countries had voted in favor of its assisted driving.",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 04:25",
-   "d": "2026-12-16",
-   "track": "fin",
-   "kind": "media",
-   "src": "CNBC 科技",
-   "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-   "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-   "snip": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 03:30",
-   "d": "2026-12-16",
-   "track": "bio",
-   "kind": "media",
-   "src": "WSJ",
-   "title": "Exclusive | The Biotech Company Bringing Magic Mushrooms to Big Pharma",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMHJsZmZIWXQ0X1Roa3Y5bmJrWkNEdFI3WkdQREFTM0E4VkdoSjJYZ19oMUZhdHFQYW42eG1hZHZtYjNiWTR6aEUtcTNFOWdfYndJUHVQdnJUeWstVWxxWDNQUlI3dFpoUFgwZFQzT08xajVONFRuUW5DelNSaDMteF8yQ2lrQjZOZlFIOWV2aWc5NG5pRFdLZW9XbGh4V3JlQS1n?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 01:39",
-   "d": "2026-12-16",
-   "track": "sec",
-   "kind": "media",
-   "src": "Cybersecurity Dive",
-   "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 01:12",
-   "d": "2026-12-16",
-   "track": "fin",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Coinbase launches US stock 'perps' as it takes on exchange operators",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObk9IZHhCb3N3alhwa09BNm85YTk3c29ZZUVhNWYzblJVM0o2QVBzeTVrUUJ4LUtJR185Q01nN1JHUjk5dDl3VTZJNGFYV3Z3R1RkbUJMMTg0Q0NTOFZReElrd1Y2cW8ybHFVLXB2bXV5ZDludFBkdkNsRm9KVkJYVTRrWk5iNDBJSFJBTVU1djBscVp0QzZpMDVuVG9WVExuYlIxWDBGLWxTY3RtNUR4M0VZTQ?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 00:50",
-   "d": "2026-12-16",
-   "track": "phy",
-   "kind": "media",
-   "src": "TechCrunch",
-   "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzhNNFRTdXhfZm5OcEkyUjNSbXFfd2RfdjFSa0R1czJKVXlhYXlNcVZUUm9MUVBOWXNRbWU1VmxpNXNOa0FfU3lTMjZDbkUwQTlKeUFucWR3YnBRM2x1ZGs1SWxyTVNjcDlGQkUtMmkxVEtmVEV5SFAtQU5BU1UwTUEzaC0yY242X0RoeG9NdWxicW9rMGl2QURoQ3cyUWI1VkVmTWw2NA?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 00:45",
-   "d": "2026-12-16",
-   "track": "fin",
-   "kind": "media",
-   "src": "Seeking Alpha",
-   "title": "Coinbase launches stock perpetual futures in the US",
-   "url": "https://seekingalpha.com/news/4682777-coinbase-launches-stock-perpetual-futures-in-the-us?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 00:37",
-   "d": "2026-12-16",
-   "track": "phy",
-   "kind": "media",
-   "src": "CNBC 科技",
-   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "snip": "Tesla said European Union countries had voted in favor of its assisted driving.",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 00:32",
-   "d": "2026-12-16",
-   "track": "phy",
-   "kind": "media",
-   "src": "Bloomberg.com",
-   "title": "Startup Investors Focused on Robotics, AI Agents for 2027",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVlGOEpwdWhjWkJhVXgzT0dtWjlhOXhndXNmczRtekFnblZYdG5MRGZySXdvWHlMUU8xREtZT3hfc1FHVERUSkFuYmlLM05wbzZraDNGSzFfUUI0OFlWNk80WjNFV1N5LXQ4WXZ4SFZGbFpYRmQ3cWtxeVBFV0w5MG9LTVFMUXdoWjdYT2lEb3lHTGh4bXlMbTVIWndNQVJHWi1iX2hHMmVTNDVpRnl2cVpSdXlqdnctWnozQg?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 00:23",
-   "d": "2026-12-16",
-   "track": "infra",
-   "kind": "kol",
-   "src": "Cathie Wood（媒体转述）",
-   "title": "Cathie Wood Just Sold $5 Million of Nvidia",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenhXaFo4aHdNeG15OVcydWtYWmY4eE1uZlZIYXdXaGFWRm1pTUJ6T19XQ29DanVRQVBhN2phV2V3SEwyTVhoOVVFak9DcVBqYUU1QWd5TzNUZWFsSTBYZVhwNG1NXzYtQkFrMzRoQkN6bmxaNmozMFduYXo2TUFfbEs0MlZ4QnUzTmQzVGhPekZxRmRyV1VicTJvWUFkMlJIX2U2MGplR0RhQ09B?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 00:00",
-   "d": "2026-12-16",
-   "track": "fin",
-   "kind": "media",
-   "src": "Forbes",
-   "title": "7 Fintech Predictions For 2027",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOelFiUlV4TnZZOUpGV1ZBbnc4aWlra0dkRFNqXy1jNmxxV01TZEZseUxRUTBwQUdVcUN6eFlnRDdaNU1mMVhnREl6dVhSY2VMM0tyaldCWlZDTEdMUUM4S25fSUFEbXVzRkVBQXBGUzAwSzlfWjhEMTFZT1FMSTc5ODFNY215S25qVnc4?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 23:22",
-   "d": "2026-12-15",
-   "track": "edge",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Global finance industry grapples with surge in cyberattacks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGZrYmNyeWtXWGhlQWJUdktSY2VnUm1iMTNpRFpDZExJZGFobjlSYjYybWtBX2lUN01MdFRsR19hVEx0MWJKTjBlS2M4Z0pSOHJtdkhUOGpTakZIa2oxWmZNTHhoOHB6dEdoYm1DTHFIZWxZUXJpOHdQSDNQLXRJSEdXY0dxLVU2Qjc5c2FaYzVpaHl5WkJzaVZDUDJfMkhacVNMbUdmYk92OHJ4dlE?oc=5",
-   "snip": "Global finance industry grapples with surge in cyberattacks Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 23:04",
-   "d": "2026-12-15",
-   "track": "infra",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVVBCM0RhZlhzR0FaNkwwRC1pOHhzM2FNeVF5YU8zSzB5RVRoTGNFcmRQY2hMMGw0bS0tVWw0SzZoRXc4R0p4TkJGeHZJV0d1cHpfWjdzTHVBYXM2Y093X2dFTUZ4cVZfOTlhbnlQWG8yRFI5YmRtZ0ZRX1VxODVSQ1g3OWxCdEFRV3VUR2FTVUZFcDRp?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 22:35",
-   "d": "2026-12-15",
-   "track": "app",
-   "kind": "media",
-   "src": "TIKR.com",
-   "title": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEEtS19peGhFcUF5bDU1OTBTSU9WQkp5N0NPajB0ZE1seUdEdUpweGRENU1HenpPQ2JwT1VGS2pDS29US1YwVlNYVTllTllHVUJKaHNLY0JCS1lfSThPajFOaU95UHpuTmVuUzB1NF9ZMXliMjRkVV9HUWw3cUlId3JEbXZ5WnBrWEtLMjVrWFVyN0ZhaUpINkNnRUIteEtZNXVpaTFXY0w0VDZabjREcWdmWk4xR3VNOHhVYg?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 22:01",
-   "d": "2026-12-15",
-   "track": "infra",
-   "kind": "kol",
-   "src": "Cathie Wood（媒体转述）",
-   "title": "Cathie Wood Makes Bold Nvidia Stock Move After 48% Plunge",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXd1bVRmcGFCYnRkdHlxeFVsRFZBNFJnTTBieVp3QTJDVVY3akhPYVVZNFBJNjVlSlplVlVHejhnQW1TTGpRSVJUQ2RWVzRsbTM5V3p5V2dORlYzZ2h6cUQ2dzBNWVVSSDR2eVExVm9CeEQ1VE1rQmVzZGZPRFdKdVdjWDZwWDhhNWwwN2JzUkRiWlVNQ1ljMGlTUVJpellUbnZHTHVyLWJ1ZG4tbGFrbnFCV0t0WVk?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 21:57",
-   "d": "2026-12-15",
-   "track": "infra",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-   "snip": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 21:53",
-   "d": "2026-12-15",
-   "track": "bio",
-   "kind": "media",
-   "src": "Fierce Biotech",
-   "title": "Merck’s $11B Prometheus bet sparks phase 3 ulcerative colitis win",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYW5EX3FUY1k1Y3VucEpheEFyU3J0eF9fdnlsNUVqMGhRYTJRVjEzX3FNS2N5aG1nREU5LW5iU18yaW1LcFk5MDVqUVplaEpGZDZyMC00SllOaGhyRjlfVEdqelBMZ1ZSOGx6Nm9lZXpsXzNCWS1iWl9QSnozMnp2MU1CQXlyTmFyc3FJcktmZ2hwVmljWUhicHNza0ZiRlAzaTQ0?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 21:49",
-   "d": "2026-12-15",
-   "track": "app",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "Can Palantir Sustain Its Remarkable Rule of 40 Score of 158%?",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORW9Gam50c0NmRVJ0THY0UGkybll5WVV5TVA1dGZVMlNvQWV5X21QM0pYUWJZaEV2T0ZTS0NkYXg1d3NjYmh3MnpHTjlIMzdzWWNKMzlWRnFOUkxpc3FwNnd4ZDF6ckxoUkl3dURYdkUtY25fZThyQW8wMGd5R0UxUDhydktabWlNUnpDQlN6MWpyWWs4QXE2TlJDVUk1VlE4bEE?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 21:37",
-   "d": "2026-12-15",
-   "track": "phy",
-   "kind": "media",
-   "src": "Yahoo Finance Singapore",
-   "title": "Micropolis Robotics Signs Memorandum of Understanding with Emirates Nuclear Energy Company",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHJ1YUNFbnVsakZ3c0dnVnMzWThUN0xqMk9Ea1F0RTkxSThiU25wMV9EWDJiQW94VWFnZXhNZC0tMXA1bEpKRTVuWk10WnBVajlpRVM5TXVjRXlWeFUyb1N5NzNWdDdGNklZTnZPaHNVTERDcHFiTEtuQ3V6TkxxWWo2WFhMSzFoVjVDcVpjTG5DWkQwRlJLTE9kTTExdzBJ?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 21:01",
-   "d": "2026-12-15",
-   "track": "fin",
-   "kind": "media",
-   "src": "WSJ",
-   "title": "Exclusive | LA Times Owner’s Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTRHdXlvbHJ5QW1pU0NmaFozOFBPOUJpalJjQ3g3Vm9OTDk5WWY1NThBZE9meFMxYTZOeVJWTkhnUENoUVJUSUV5ckpDUmwyWWhIcnV5T21FcGh2cHlXV1M4eW56SXU4ZkxqeFNJX3pXcXBWeDRKZGNGRE9lZzhCdmJMRTdqLU05dGRyNkNKSHBSamphV1JOcmZEdmk3NzlILVdVakhXU1k2X2tzalB6dUxQNzVHeFA1ZU02V1RPeXk?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 20:47",
-   "d": "2026-12-15",
-   "track": "app",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "Salesforce Has 41 Buy Ratings and Only One Sell. Is the Selloff Overdone?",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHpaNnhabjFVVEdwS2I2UzYtdWRpZTl5RTI5bE9CQ1dzOTNRaUYzZGY2bUoxblY4YnQtSlNiS2xZSVV3Qi13dFlqM2pHaEZsRVMyMTBHcFpyR3RrbzJkZF9SMU5SZmw1SmxFT1RweEpfV2Z0ZmhpaTd1ZVprTHVjd1FMa25EWHl0QjVPNGZFZUJSMWNmMDlxTjJ1VQ?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 19:49",
-   "d": "2026-12-15",
-   "track": "phy",
-   "kind": "media",
-   "src": "JEC - Connecting the Wor",
-   "title": "Sinochem International and Ubtech join forces to advance composite materials for humanoid robots - JEC - Connecting the World with Composites",
-   "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxQUFVtZmk1RlZRa0lqWF9zMWFhRkxBZzVfN2dqWmNiRmEzSW12R2c5bU0tSVF6d2pKRmlZUlFCVXY0UUxHZU1NeS1KWThYQ0hvZTBsZ21RMTNqSWYxdFlFVlJrWGFMMEFvblEya2E2Y3pRMnlQLVFmNFJYaHV5SGJQN1pheHBrU1BOOTFZdE5sZ2x1ZmhTWXF1VUI3c2NVcXNzWlRhT3l0ZUNCY2c4cTlDdEgydFByaklPLWVJdk80MFIyYzBiSm5hd3V1cXk2ZU1mMDlRUWtCTFFfVGI4SjZtYlNWVHhCdE90b1U0SUhVRnVzMDVPMTZINV8xNlJWUjVibkc1akxTQXBIdHlrZk90SnM1NjVIYXJoM2tTWEwxak00N1hRWkpIbjAwUWY1U1JzYnhzUlVZaGdNcXJTY2VFQ0RZNWMxR3BBZFAwZndBaXZFMFpzZkxxTXlmMGVCbXBmZ0p2WUl3ZEJ5MWh1alBkSFdiQTlXMHR1dnl4bXVXSWU5ZU5vRVNTaGRtdXJvYmVlZ3V0ZDlNU2R5eXJkb3hTa0szbWN1eXVLVVRzTWZmcnlha0ZlRUNQUHduQThBN1lwczRWWmlHbzU4c29BdklTNVA3UXc4YWd6S1h1WnVCa0RqTFhSLWRfaWd5OEtzVENaZDF1QnlDY2RQaWJTVUs1UUhWTnhzTkltYUdzalhXN3FvR1k?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 19:15",
-   "d": "2026-12-15",
-   "track": "app",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "The Win-Win Income Trade On Palantir Stock",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWmVYeFhKV19Pc0NXdUxPOVRHRHdoWmZJV0lHN085VDNRbVZfUUZBQTFneGZtN3hIOWxpWVA3Qm9DQ2staDhBelo0d1dxeEVtalkwX095MENOQldiM2lJUVV4Vm95cDNEbzM5TlZFMHFiY3hlOXZXQnRQMDQ2QU5NYl9RT3lPSkF0dUliREVNejczWkwtLUk5VnBWOA?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 19:07",
-   "d": "2026-12-15",
-   "track": "infra",
-   "kind": "kol",
-   "src": "Gavin Baker（媒体转述）",
-   "title": "Smuggled Blackwells Are an “Irrelevant Amount of Compute,” Says Gavin Baker. Nvidia’s Bigger Problem Is Washington",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWF9tVTBDanphZmlIRVYzRVduQVpvNDFRZnM5SW1SakFnX2NXdV9KZGNDeTloUlJ5akdKRjI1emdkTXhlaDQ4Sl9uVlpBME1HVEtKU05kYVB5WHMyemlwcnVsUHJocUlrX05hNEc4ZWNGRF91MF83RkY0cWFjY0QwVjQxU0pCX3NfUGwzSXUxV0doTXE1ZVJ6UTFyOUl4VEU2LUhTWmpxdE9rY3VsWjUtWWZiRHB4WFd3Q3hGdGVHZVZFWjVlOVpad01qUFhHT2I4dmN6SXhFSTBlUUJBdFh2R1k5MjJFWUdvVWc0R2w5SWpVMWVGbWJoQTMybHMxY1FIaDZXdkw5Zw?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 18:30",
-   "d": "2026-12-15",
-   "track": "infra",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSEsyN2pKTHZFanljbnR5eXBhNDkwVmp4N09fbzFtTTVwNE1OSDVpMUJKRThEOVJ0d0swcVBxRVRaUnVMUkVUSTRHM0VkNS1RbDdnQVVidm1PTnlDUFIxWDZDVFRwVFduT1dtekN6ckRNWFozS1pTdHpyajFyRlN2RDNabE14VXI5VWJWNXlWdDg4R3pJWmZTRHFkUFF4QVlIWFdrUngxaGI0UGhPVDFfRWhrYWhhME9jSjJ4OHJnUU4?oc=5",
-   "snip": "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 17:40",
-   "d": "2026-12-15",
-   "track": "pkg",
-   "kind": "media",
-   "src": "Startup Fortune",
-   "title": "TSMC record sales failed to stop selloff",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oWWlKY1VfS3QyeGRjdld3SVo5b2V4SW9iT19xdU1TVUZGYS1obnNMUkVGVmgtUW82czdoUXU3OXBjdmpHcVZPbWkyUXc3a0wzTDNWTE9HWV93NHoyaGpWVzREcUpfR3pfcC1MQzZfMTR1bTdsaG03T1VxS3Q?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 17:10",
-   "d": "2026-12-15",
-   "track": "infra",
-   "kind": "media",
-   "src": "CNBC 科技",
-   "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-   "snip": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 16:10",
-   "d": "2026-12-15",
-   "track": "infra",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Italian data centre prepares for hackers as Europe builds digital euro - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmtKREk3VkhCbHpYMGI2NFFSQ1pEcGRnZ3JJRVQtUXhnb1ZHWmNFVWdHblNlRnByR3hkQ3Z5VHFGdllxZEpIaWFtR1JFWGpMN3E2WDVuVEh5RHdGdzZTcXZ0NzNLYXhWamI1OGdMc0JHdF82SlY4ZjBFTG1UNlBIWTQ5bHpnazk5RTVfdnBudlN1OXBlX0pCSElfUWtJWTZmcjhXUVpSSG1wTjBqdVNOUGFGUGZIM1E?oc=5",
-   "snip": "Italian data centre prepares for hackers as Europe builds digital euro Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 15:45",
-   "d": "2026-12-15",
-   "track": "app",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
-   "snip": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 15:20",
-   "d": "2026-12-15",
-   "track": "pkg",
-   "kind": "media",
-   "src": "digitimes",
-   "title": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2kwRktyTnUtYm9sNFFONFBScEhHSUNKN2lDRW5vTVJHUHpCNWVjMnMteHgwckFKUllpdnROVE5mZzh1RjdockFlTUplQjQ5NFBGQnZmOVNzTElOS2ZKS2xPa2RjRWJ2dG84WFZhNXhHODNsbFFUdVI3c1phY25ZSXBWOFo2aDd4b2kxSnU4QjdqcVhXbm91Tm5RSVpGdw?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 14:17",
-   "d": "2026-12-15",
-   "track": "infra",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vbU1JRWtiMUNPZ3FiZkRkS0plZDR6amgzLVFmM3l3V3N0RW1Bc0FyM2RrU0w1UTdwNS0tNVBuSTRyLTFYX1lzdnpNMHVESi1ER21JMmhXSlluWWliUWNZdkU4NktSbUdlWGlfRW9LMGNSc0FnVUVVQkhYSzhoUkE?oc=5",
-   "snip": "Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 14:09",
-   "d": "2026-12-15",
-   "track": "infra",
-   "kind": "kol",
-   "src": "Cathie Wood（媒体转述）",
-   "title": "Cathie Wood Keeps Trimming Nvidia Stock (NVDA). What’s Driving the Selling Spree?",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNUtTMnBCbF9CakZpWDdPeTBLN2VaXzVtTlFVLXlKbkpXYUItOFFIYjRKbU1TQ3Z4cVdQS1JyTGlOLURwYkZUQUppSldHdTRlazZUMXVYV3ItbTNfUGhPR2p5cHVkZS1hRkRXclFQUVh3VzM1Z1cyRTJ3cFAwNTBLM0N4SHZOTm44SlhNcjR2dDRlLXFQNG8wTDBxaGp5VnFTdmJBdjRLNVcxUQ?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 14:06",
-   "d": "2026-12-15",
-   "track": "pkg",
-   "kind": "media",
-   "src": "Seeking Alpha",
-   "title": "Sell TSMC: Shareholder Returns Devoured By Never-Ending Capex (NYSE:TSM)",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGwwZUdXWHlhVERXSE5rTW1EMEUxdXJYN3R3OW1UUE1NRkE4QTg5QUlCdUQ2bkxaMnp6b1ZmT20xdWNWRWNTd0RsNjRDWXRGb2hKV0l3UnZDVzlxRmhfUWw1NkVrWk1sdmQ4aS1TZ0VKYmRmVEVuYl9rcW1GaUJMeU41RjBOSTU1SHQ3akEzUEJ5bkMyY3VXTHRsdHJ1Z2ZUamFv?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 10:11",
-   "d": "2026-12-15",
-   "track": "app",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "Dan Ives Says Palantir’s AI Play Is About 'Giving Customers The Use Cases'— 'Karp’s Been That Sort Of Flashlight In A Dark Tunnel’",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVUt2cDFJQUJlNFc1NU5lbEVaNE5sSUo4WXFGQlJMRThmNVZKMVpUNzNGdUYzcG11WjJQcmNSRzZVcndYWXJNODFBMWhRVl9tV3lQNkdGZGtVX1lOUmFEd2FoTjZ4TlZzWTk5cDhmWmZVanVwa0lBX3NsSzdwUy1tQTVZdDVaY2laS2dqckpXbTVFaVE?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 09:06",
-   "d": "2026-12-15",
-   "track": "pkg",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "Taiwan's TSMC reaches record 74% global foundry market share",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQblkwOVN5U0R6YXVxUWpROXpCTl9BQ1FDQ3BSMEhVV1VzRnJ3Q0lkSTdUNFdtUHp4aW5QdUN4NVlIWFkwT1A2eHF0ZEVsNmlXVGtnR2FKSXpkalU2cE4xZ1NSX3RGbXBBbk4tOHhGTDViOWdscE5fNW1RUU5RU3BiLW93YWlXRWxOWkI0cUxHLWFOUzZRMUE?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 08:08",
-   "d": "2026-12-15",
-   "track": "sec",
-   "kind": "media",
-   "src": "Cybersecurity Dive",
-   "title": "Akira ransomware group disrupted in sweeping global crackdown",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdG1tQjN1QzBULU5BbkQ2Q2VhVXBib2Q0TU5hWDlZQ0ZuN2JGN2FGdEVna3JBTTF6Q0JBWDljYi1sT25SQ2d3V3d6dXVjOWtXeld5N1pWM1AzLUt0cmhIalpPRFZNTG1nLU9HWEcyMmUtdHI1d0MzbVZ4QTRodkk?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 07:10",
-   "d": "2026-12-15",
-   "track": "app",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Florida joins states investigating Meta's Muse AI agent over privacy concerns - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcHZBRkhLQWdFYUdyZTB3OVBGSExfUWFnVU9ReWtKYkVuOEM3bDVjWHFLMV9RSjFiVnJFaDlaRl90Z0dyUEFiWV9BLWdnZS1qWjAtcUNQWmZXcWZFcHNURVF0Z04yb3QyaDR0aHhuclBtZzVNWVZscGF1OU5vUkk4WjdOdkFCVlh5bEtwZXFJLVBEQ2FldWh3VllVMFV3T1NZamlIMmQwcVpPOGhGMTV0Qm9XUFNUQXgxR094NE9kMFBrb1diNXpObA?oc=5",
-   "snip": "Florida joins states investigating Meta's Muse AI agent over privacy concerns Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 07:00",
-   "d": "2026-12-15",
-   "track": "app",
-   "kind": "media",
-   "src": "Seeking Alpha",
-   "title": "ServiceNow: Still Bullish At 15.7 Times 2027 Earnings As The Vibe Coding Fear Has Gone Too Far",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORjgyakI4OHNmalBqeWR0T2otZXZYNUxSYkV6QTJZOXNDUlNhaEgyS1JiUUYwLUVnSnN1ZmI1emNweTNLMlpsbHRwS3EzMjdPNUkySkhLd0prM2JYV2R3SExLMWh5c2EzMy0xWmFJaUlZMVNwS3BBLXpJeTBvdkJadEZLRGVHMXc2VGQ3QTNCWUdjRUVXOFlCX1pjUVdzU091dDZxZ21SS1FCM0VTcTBRSFFiUFBzRUowYUdtMXczNklSaF9CaDlFeWpiVmVvMEU?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 06:27",
-   "d": "2026-12-15",
-   "track": "edge",
-   "kind": "media",
-   "src": "CNBC 科技",
-   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-   "snip": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 06:09",
-   "d": "2026-12-15",
-   "track": "edge",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMWhlUHBaZk5DT01YazlLR0pCWkMzbUxNX0FMaXNxdjltdGZtcGNDT1NSSFVtR3h1NWNuTlFsUHQ5bGNna2xtVXNRcG5ldTAwdmxZRnM1WGdUN1BMeURPMG1XRDdDOEM0ci1oQ2tLU25hZWUzQWlfZEZ6NmdySXdSdWxRbVlwRlFDLVNySDNuSmU5bnFhdWp6bm9SY0JpZWRaMEhvanllckhtNFhYUjRDNmFFWUYtVEozQ3FWV3hZVnk2ZTlza2toSXh6aHg1WHJXTFNUNG5B?oc=5",
-   "snip": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 06:05",
-   "d": "2026-12-15",
-   "track": "bio",
-   "kind": "media",
-   "src": "Everyday Health",
-   "title": "FDA Expands Approval of GLP-1 Pill Foundayo (Orforglipron) to Include Type 2 Diabetes Treatment",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFNRUGF1S2hKWEtCZHFXTzNZS29BV19GamFQbGVXbzJ6V1JjNGZvOV9aT1RKOXFyV1duanA4ZTR0Z2NqNFNueXJtdG9HZFNldWl2QzJxVFJTSklRMlpfUVlLZjVIT3RQa3ZCcTE0UG1HRlpZbmlxNEpESVRxQ2NXdnR0cVJnVHVjZjYyLVZpT2FTQmh5TkF0Uw?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 05:05",
-   "d": "2026-12-15",
-   "track": "sec",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Multinational operation disrupts Akira ransomware group, police say",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkFMeDlsTjNGRUlBLXFNMFBPa201dS1QTmNIdEtqV252Sjk5eWRWcFBXX3B4QVNFSDVKbzBhUjM4cGRZWVVwZU14cEJBWWhQaVRpdGRyN2UxbmUxbk1IcVB3dmNLRjhaeHo2anhJS2NhdUl2Y295QkRtbmlIcDJ6d05aR2M2YmVZbkYtTXBtS0xDX0I4OW1QdEdTWnNJZ1dCWUZWTGppTzIzeVJyNXZWa05kQWZVeldCTlFwSGM5b3BmQW5VSXJNY3NaOA?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 03:57",
-   "d": "2026-12-15",
-   "track": "cpu",
-   "kind": "kol",
-   "src": "Cathie Wood（媒体转述）",
-   "title": "Cathie Wood's ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT0szcWRzNU9GNnAtNUlvdC1QZHpoQjh2a3FTZHZKOGk5OC04N042aXk0bzRUQkFxMGQtSzdBVnZnX1ZfUkRHd3JMZjVjbkRtZWNlSTJ5dThfUS1XaV9OSUI0ZTNraU5WakdibXFrSVBWQ0Fqa1NjY1JNaGw1MURab184R0pmTDNDOFlEZm1iS2pxQjFqdmFmb1pua3M1eThncmV0SXpfdmZVVHFVVElieldPWlRYOWhLY1YyNnpmUTgzS0NweVF3Z0F4RGpWZHh5cUNJbVhTLWlxN09IZkxxUHNwSmYwa0VhLWdjMlBTaEc3cmhUN043SDJVQUtkbnhrZHhSVlFzWWk?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 01:58",
-   "d": "2026-12-15",
-   "track": "bio",
-   "kind": "media",
-   "src": "STAT",
-   "title": "Lilly’s GLP-1 pill wins another FDA approval",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVlBb1U5Rlk1OE44S1N0Y0piUDFaemVyeWdhMTBaR1JqOHltd0xQZFFtM2FLN1lJVkxQSlh5dHh5OUVlNW80cFhrNDlmZ0tSR1pvX0RqVlp1SkEzRW9WV2txNE81Q3VlRlRMZ0FKOHJYcGxUNktkNTF6cUJzY010Mkp2Z2g1V1UyTXNCaDdWNWtINTdtbnVjOUN6YzQ?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 01:15",
-   "d": "2026-12-15",
-   "track": "fin",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Fintech giant Circle seeks Brazil license and opens local office",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUmQ0RG5PSlBua093cWRSWVhtS2FXOUgtdUdIbFNPUVRET0dHaERUNlJDbExmWU5GNTRqZUJGTEp6TW1mUjlVWldOTG9iRHZsNFpjblZ1S2VvMU0tcGVwb1F2VWl6dVRJU3JfaXo3anpKRmpKOU1rR2hwTFlVTHlMcEZRTXZyLUhwYXVhbHdza3pOaElMcnk4NTlmR1lra2c1ZlRiWU01WjNKYUd5M3YxWQ?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 00:32",
-   "d": "2026-12-15",
-   "track": "cpu",
-   "kind": "media",
-   "src": "www.tokenpost.com",
-   "title": "GF Securities Forecasts Stronger 2027 CPU Orders for AMD, Intel and Arm",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMEhvTkhWVVpzaFRPVmFOYkpPclhsSXVJTUdlVzFiSTlNWFM5aGR3NzVfbDhFLU1aZTNjVWFXX0dReHowLWNkRTAyYTVsaHd0bENOWkk0R1cxZFE?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-15 00:26",
-   "d": "2026-12-15",
-   "track": "cpu",
-   "kind": "media",
-   "src": "TradingView",
-   "title": "AMD, Intel, Arm eye strong CPU shipments in 2027: GF",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN1I2d3RVNC1pMnBXVFhVYVdmWDMxdGVDTlhzN0RfbUtSaW5rTzVlcWt4aVV5NVlyc2ZRYmplaTdxTzlCMEJhejc0TmdJYXh1eGdhUnE2M2xlZG5sN2l1dVAzWDBiN0NQc2ZzcXBuVFFwTGNMcDlaVUFkaHF2LUJ4aVk5aDJXcDBfZmc4cEJteEt1TmxCVlRTS2l5X1EtYmNmOVFUdExGZGkzYnZtblNQdFpR?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 23:37",
-   "d": "2026-12-14",
-   "track": "pkg",
-   "kind": "media",
-   "src": "Tom's Hardware",
-   "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM — CoWoS roadmap scales to 24 HBM5E stacks on massive interposers over 12,000 mm²",
-   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPbFpINGxWR1ZXLWp0Rng0eXZnWWFXQXZDSjQ3Nl9EYnV4aFRvTWppMTRkSzdiSDd1VGtTdGt6WW9LSjRFbE9QNE1kTDZlVU01NDU0S0hFZUpvd1ZQeWFqMEczU09yc0lJVHZpNUIyMTN2dEF4VHI0S2trN1VfYjJwbHFTTG9oRlc0cW43YkswQkhmWUpZQ2xLMnVjWHhkRi1RZS1JNVNiQzNDNExscWJ5Vm9hWExjNzVreE1rMkR1bTkycFdCdURuSlZiaWRQNmg4R3J3SlFuVHlXbHBSUUJwRFJrQXEwNEpYdnNheHRWYlozdVJOdDZjUGtUd2NVSHVLZWVNdUE1b29rSmhUZC16UGZaS1kwdnFYNEE5dDlQcHFaWGNoNUZsTGlmMUZkUWVsNUN5RlU4d0RFUTNzRWc?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 23:30",
-   "d": "2026-12-14",
-   "track": "bio",
-   "kind": "media",
-   "src": "Fierce Biotech",
-   "title": "Roche’s Chugai taps Frontier for $1B oncology discovery pact",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1hoWUhiczZvZF9hT2NROG9pQ3haWVo1NGZJZ3NNY3g5bjZoU0QtbENVWmhLcnA3MlA3dWxzOHNpRHowb0IwdUFVQXdPTmFMVnBjcnMtekE5U0x0U05ETjhXYWxKc0FpamY1Z1VXUmtCdktKVDJ6ckZYZjhyLVh4dXI5blFkWHpEc05ldkh4S1lwbHFkVV9j?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 23:08",
-   "d": "2026-12-14",
-   "track": "cpu",
-   "kind": "media",
-   "src": "AMD",
-   "title": "The Workloads Behind Every Agent: 6th Gen AMD EPYC™ Server CPUs Lead Across the Data Center",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQREI5NmN0WmhBQzllTXhsdFBiNl91NjFUQ0J5SlhDNmhkcUVKb1JMSlN1emgtUnpwYmRvRDFHNC0yRUFHc2tXSkFxSml5Yl9oekJCX3BLbUJCemcwaWxVOUoxRDJYTzNiTDRNY2VoWXNHTmwwZHQtUF9jaGZmSEFFcVNVWmV2SGhJcnhtY3hjek9lT1Z2WjR6SERR?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 22:15",
-   "d": "2026-12-14",
-   "track": "edge",
-   "kind": "media",
-   "src": "Seeking Alpha",
-   "title": "Apple looks poised to outperform in 2027, Citi says",
-   "url": "https://seekingalpha.com/news/4682151-apple-looks-poised-to-outperform-in-2027-citi-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
    "snip": "",
    "isNew": false
   }
