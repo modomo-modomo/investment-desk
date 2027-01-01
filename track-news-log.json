@@ -1,5 +1,71 @@
 [
  {
+  "t": "2027-01-02 01:01",
+  "d": "2027-01-02",
+  "track": "phy",
+  "kind": "media",
+  "src": "Mashable",
+  "title": "Tesla is teaching its Optimus robots how to play soccer",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lVE85WFFwYlk3Y05FZVUxWndZejZDSy1vQnNJejVrcHEtTURiTndSRkd6T2FXcXNVV09fQkgzWXQ4VnFCU2pDX0kxb2paeENtSDJGRXBxclFTenE3eVhfMTVIQURjWkVJWVlzVjVWbmhBVklmN2JDcXI5cw?oc=5",
+  "snip": "",
+  "isNew": true
+ },
+ {
+  "t": "2027-01-02 00:40",
+  "d": "2027-01-02",
+  "track": "phy",
+  "kind": "media",
+  "src": "The Next Web",
+  "title": "Two Tesla Optimus Gen 3 robots play a three-minute football match",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
+  "snip": "",
+  "isNew": true
+ },
+ {
+  "t": "2027-01-02 00:35",
+  "d": "2027-01-02",
+  "track": "bio",
+  "kind": "media",
+  "src": "Fortune",
+  "title": "David Protein CEO says ‘diet trends are over’ because of GLP-1s: ‘What’s next is really hard to predict’",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOE5QUldUWVo3Zll1eWNtSktFUGZlYVc5dWxjeW9qZGZ3Mnc1cWYtM0UtcDhoN2U3cXhhM05hZXJ4amd4akxVclp1MDlhTzNneUphWlRISHJLZ1p5Zi1IQlBudUxPUjczZEJvXzd6ZVdLM0l6LVJNa1VBaVFvdk5lOGdmbGZKQVFCSmdQTWFWbjJHR1BWeGhmZFhLRlNTSWc?oc=5",
+  "snip": "",
+  "isNew": true
+ },
+ {
+  "t": "2027-01-02 00:16",
+  "d": "2027-01-02",
+  "track": "phy",
+  "kind": "media",
+  "src": "www.trendingtopics.eu",
+  "title": "Optimus 3: Tesla’s Robot Plays Soccer So Well That Many Suspect a Human Inside",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HdmdvM19tV185V3lHdmFzbDhJaUNOREczUk5HYzNxU3M5eldhRGxxUm8waDBtdy1XOVJfVkI3ZmhrOUpMMGM5Vi0wVjNkd2czcmxZN0VRMldzMGFYSXl1MzZ1YktZdmxjbjdueFVsc3ZkbmM?oc=5",
+  "snip": "",
+  "isNew": true
+ },
+ {
+  "t": "2027-01-01 23:57",
+  "d": "2027-01-01",
+  "track": "infra",
+  "kind": "kol",
+  "src": "Gavin Baker（媒体转述）",
+  "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPckltMEtJN0VjWkdtYXp3UUtEQ0VWSjRkdzg4dGp3X2dNRzRqeEN2ZE12Wk5aRXl3WjFnbmhKUENEaVFmVnhyajktM2VTMHhmcXBfOVZ5aFN3OC0zQlFEclF6aDYwd29pRHUyX3cyS01pVDZqZGxyVjdMd1I1V25tdlgwaWVQNHA4ckNqVEpKMjVKcVdRajZncTI0SUthaEhkQi05SkRDTTJEUVFYR3RPZGxoZGFtYmxQU1MwMmNmV0xkeUE3Z3d6LUhYczBGRkJvRDJjMDZOUm8zVkZlYXVHN3hHcnNRUXVQMnc?oc=5",
+  "snip": "",
+  "isNew": true
+ },
+ {
+  "t": "2027-01-01 23:30",
+  "d": "2027-01-01",
+  "track": "app",
+  "kind": "media",
+  "src": "Yahoo Finance",
+  "title": "Why Is Salesforce (CRM) Down 16.6% Since Last Earnings Report?",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGcxV2UyT0xGOFJQcWkxVVJfekdLTnRHREo5U01SazJMRHJka2x6N2ExYzYyekdsRnlkRjk3OHpWS2R6Y2lTbThYQmRHUloxbTJIVFBuNXJ1WVpMTkozalR2OUxtYkZGYlFNb0dwcTJBUVpOZVJWSkFMVVJ1aS1TSXB2cnNBMnVuSEUwckFJQ0RiVFB3b3c?oc=5",
+  "snip": "",
+  "isNew": true
+ },
+ {
   "t": "2027-01-01 21:48",
   "d": "2027-01-01",
   "track": "sec",
@@ -8,7 +74,7 @@
   "title": "网络安全从业者：AI网络攻击频繁 应急团队跟不上节奏",
   "url": "https://news.futunn.com/post/1008730387?futusource=news_stock_stockpagenews_news&ns_stock_id=77502685072912&report_id=1008730387&report_type=stock&src=43&stock_news_tab=news",
   "snip": "网络安全从业者表示，人工智能驱动的网络攻击、AI突破线上防御的威胁，正造成服务频繁中断，应急响应团队已经跟不上节奏。网络安全公司Counter Hack的创始人兼首席执行官埃德·斯库迪斯说：“这些安全服务商的业务已经饱和，甚至连和客户签订的应急服务协议都难以履约。”银行服务、储蓄账户通道、交通、政府补助等美国人日常依赖",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 21:43",
@@ -19,7 +85,7 @@
   "title": "Anthropic、美光科技、Palo Alto Networks等：本周投资者热议的5只股票",
   "url": "https://news.futunn.com/post/1008730360/anthropic-micron-palo-alto-networks-and-more-5-stocks-investors?futusource=news_stock_stockpagenews_news&ns_stock_id=202597&report_id=1008730360&report_type=stock&src=43&stock_news_tab=news",
   "snip": "在X和Reddit的r/WallStreetBets上，散户投资者在本周（12月28日至12月31日）热议五只热门股票，其上涨动力来自散户炒作、财报、AI基础设施热度以及公司新闻。美光科技（纳斯达克代码：MU）、Anthropic PBC（纳斯达克代码：ANT）、英伟达公司（纳斯达克代码：NVDA）、Palo Alto",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 20:30",
@@ -30,7 +96,7 @@
   "title": "'Every week... they get faster, they get smarter': Tesla showcases its Optimus Gen 3 robots for the first time, as they play soccer, carry sofas, and pick up apples",
   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNTlGcGJleGRCWHdQYmhMZXlKSjlMWnd5clQ2bW9LaUNVS1dBTDRDd1BFNlZjLXRFUVVzTU0zUGRMOGFIb3lDdVJSSXhiaGhlelFKVmJFRlJZWXFMX0wwNU9keEZtaFFUWFpaOEVjVXljR0ExbkN3TmM1X2R5bHhITHNSZ3cyLWlKbUNuNFNqNDBVbFc3Q0d0M2tETHVuSVQtNFM3RmdIZWVDUkt5bGs3by1CdlFvWkpWNTBFTTh6MzJUbFZ6akJZcXp2RlFLVDBjRjdfOWR5S1BsUTBfNThRMGJnbElWRXhTRXpvbzljWjBZVFEwdXlfWFBZLVF1VUdlUm5nV01OR1BCVU5zLXBacHFSalNtVG02SjhRME1JdmJDZlU?oc=5",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 20:28",
@@ -41,7 +107,7 @@
   "title": "How much will Tesla's Optimus robot cost? Musk's $20,000 to $30,000 estimate, and why Tesla may rent",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUJTRnVxbUhjNExuejRkQUlLQlU3aGFpQ0p0N01iVmhyU1BrYno1TVE2QUczMXZ5VjA5dENHc2tiWTR1UG40TFVybjBpNGVROHhSWW0tZTRTb1lwRllzeXdnU0hEd3pZM1pxX3piWlpqMTRRYlg1SHd0eXF4QWYzdmItdVhEdXFxWkttRjhadUJuRmVfdVFJaU5n?oc=5",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 20:07",
@@ -52,7 +118,7 @@
   "title": "海外云厂网络安全专家交流",
   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202701012103579868dd81&s=b",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 20:04",
@@ -63,7 +129,7 @@
   "title": "快讯 | 特斯拉2026年在挪威新车注册量中位居第一，连续第六年蝉联榜首，市场份额为15.9%，而2025年为19.1%",
   "url": "https://news.futunn.com/flash/1008729366/tesla-tops-norway-new-car-registration-in-2026-for-the?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008729366&report_type=stock&src=43&stock_news_tab=news",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 20:00",
@@ -74,7 +140,7 @@
   "title": "Humanoid Robots Will Take Over CES 2027. The 1 Stock I'd Buy Before the Show -- and the 1 I'd Avoid.",
   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNDU4b05uNEJFeUota2lrYmpkU1pWcjJmZ0p1bUtvTHFFam16NGFqYlVnOHNMZ29NUFYydWxrWjY5UW0ySk5MaklpREw3OXZmbk1DQk5EamNScFQyS1VQM2tiUXV4S0szWVNWaE92QVZPYjg2SXE3bm9xTnBrVFJSQjFITEhhS093X0ZzUldLWDd2MGl6Zi1Td2RoNlU5VnhiSFgyUXFfWS1jSV8xTmU5REQtTGtRbmdRdk5jRnU5OEp4NXNGbElNaHZyWl9Pc29zcmc?oc=5",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 19:26",
@@ -85,7 +151,7 @@
   "title": "Can you buy Tesla's Optimus Gen 3 robot? Not yet: what the new video shows, and when sales may start",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFQtV1pvYXI5SF84TWI4eEdYalFocjJwTnVWTHBkUGRxWVBuRVpuNV9BLVZTVVlscW1BcmtBVjZDOVhVaTZjbGd1ZGF4SktZZ0hmVkJMSUJQVWZPdGdmYTAyQ1BTVTNINmdjR0t3NlRUR3B1d3BMakF4YUVucE1JVE5OTlVBWlhKbHFpbmxqT0tMTHpqVWJGQThsQldBYnB0MnFKRVNHWXIwRTQ?oc=5",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 19:11",
@@ -96,7 +162,7 @@
   "title": "微软：2027 年将是 Windows Server 2028 大有看头的一年",
   "url": "https://news.futunn.com/post/1008728961?futusource=news_stock_stockpagenews_news&ns_stock_id=201345&report_id=1008728961&report_type=stock&src=43&stock_news_tab=news",
   "snip": "继 2026 年 11 月公布 Windows Server 2028 预览版后，微软趁着岁末年初再度为新系统预热，宣称 2027 年将是 Windows Server 2028 的“重头年”，AI、安全、存储和虚拟化等方面均有重大升级。",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 19:10",
@@ -107,7 +173,7 @@
   "title": "2027年美股AI公司怎么选？晨星“低估值”清单和福布斯“低配七巨头”组合",
   "url": "https://news.futunn.com/post/1008728655/how-to-select-us-ai-stocks-in-2027-morningstar-s?futusource=news_stock_stockpagenews_news&ns_stock_id=201345&report_id=1008728655&report_type=stock&src=43&stock_news_tab=news",
   "snip": "①截至2026年12月24日被认定估值偏低，包括微软、英伟达、Alphabet、Meta、台积电、博通、腾讯、阿里巴巴、甲骨文、Adobe、美满电子和百度； ②福布斯列出五位美国基金经理的2027年首选，每人2只、共10只，仅Alphabet属于“美股七巨头”。",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 18:02",
@@ -118,7 +184,7 @@
   "title": "Tesla posts first videos of Gen 3 Optimus robots playing soccer",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTZtdERHV1JqYjRYeWVsZ1ZPY25fQmdIN29MWVNCY1M2TjZoQ2RWb2NKMnNCS1dSTDV4TjBfZFRHZXhRVFkyQmFtdTdHcDlZMjBaVHBWUFJmbUt1NkRRWVlobExXLXdPR2RISTdhbG1xb0xaVlRQTUxjTWlXWmpoRFl5RVBFSy1zb1lCbUJzeE9IeVU?oc=5",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 18:00",
@@ -129,7 +195,7 @@
   "title": "Tesla posts the first videos of its new Optimus humanoids playing a soccer match",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2JHSENGNEJyTlJOV1pnOXZtTy0yeGlwNnBwVTdtSHhGdkdPVEtWbjFBNW1kYUJJWUU1bUZFcWdVSG9YYzdRejh6XzBFR1dQRFpYRTZpc0xYSDRIQTUzYlBMOU53T1Z2ZGZUZjUyOV9SSXRtNlZieHI3SEIwNTV6bnZQaHV6WXZvN3B1WjcwbG9XYmoyYjVoTE93V0NkbENMdGxjWVNCc0ptX29QVUhFUUxlNld5UUluOVJiQUhRN3RkVmhoY2dz?oc=5",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 17:30",
@@ -140,7 +206,7 @@
   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持亚马逊(AMZN.US)与 Palantir",
   "url": "https://news.futunn.com/post/1008726916/ark-invest-s-year-end-2026-portfolio-rebalancing-significant-increase?futusource=news_stock_stockpagenews_news&ns_stock_id=79512729769513&report_id=1008726916&report_type=stock&src=43&stock_news_tab=news",
   "snip": "凯西·伍德领军的方舟投资在 2026 年最后一个交易日调整组合，增持 Circle、Coinbase 及 Bullish 等加密相关标的，合计买入约 2,355 万美元，同时减持亚马逊、Palantir、Shopify 等科技股，并调整生物技术与航天持仓。",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 17:00",
@@ -151,6 +217,17 @@
   "title": "Dan Ives表示，人工智能领域在2027年的最大争夺战将围绕数据中心展开——“如今谁拥有数据中心，谁的价值就更高”",
   "url": "https://news.futunn.com/post/1008726410/dan-ives-says-ai-s-biggest-battle-in-2027-will?futusource=news_stock_stockpagenews_news&ns_stock_id=201345&report_id=1008726410&report_type=stock&src=43&stock_news_tab=news",
   "snip": "丹·艾夫斯周四表示，数据中心容量将成为科技行业2027年竞争的核心焦点，当时投资者正权衡人工智能股的大幅抛售。“数据中心容量之争将在2027年前成为科技行业的核心议题，”约克维尔·艾夫斯公司高级董事总经理艾夫斯在X平台上发文称。随着AI算力供应趋紧，超大规模云服务商占据优势这场竞争有利于那些已经掌控大量算力的企业，尤其",
+  "isNew": false
+ },
+ {
+  "t": "2027-01-01 16:42",
+  "d": "2027-01-01",
+  "track": "cpu",
+  "kind": "media",
+  "src": "Reuters",
+  "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+  "snip": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters",
   "isNew": true
  },
  {
@@ -162,7 +239,7 @@
   "title": "快讯 | 泰国进口电动车消费税上调正式生效 特斯拉泰国大幅上调车型售价",
   "url": "https://news.futunn.com/flash/1008726094/thailand-s-increased-excise-tax-on-imported-electric-vehicles-officially?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008726094&report_type=stock&src=43&stock_news_tab=news",
   "snip": "泰国自2027年1月1日起对进口电动汽车实施新的消费税结构，将纯电动车消费税由10%上调至35%，增程式电动车由15%上调至35%。特斯拉成为首批调整售价的汽车品牌之一。2027年1月1日，特斯拉泰国上调Model 3和Model Y共7款车型的售价，新订单售价较调整前上调52万至94万泰铢，最高涨幅约45%。其中，此",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 16:02",
@@ -173,7 +250,7 @@
   "title": "2027年趋势一览 AI、能源、消费、汽车、私募有这些标的值得关注",
   "url": "https://news.futunn.com/post/1008725688/2027-trend-outlook-notable-investment-opportunities-in-ai-energy-consumer?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008725688&report_type=stock&src=43&stock_news_tab=news",
   "snip": "本文梳理了来年将重塑全球商业格局的各类驱动因素，包括AI资本开支热潮能否延续、处境艰难的传统车企或将迎来更多挑战等。人工智能与科技值得关注的趋势利率上行、美国民众对数据中心的抵触情绪、股市震荡，为2027年AI资本开支热潮蒙上阴影。美国企业原本计划新建近40吉瓦的AI数据中心算力，该目标落地的可能性下降，这一规模约为现",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 15:55",
@@ -184,7 +261,7 @@
   "title": "英伟达创2022年以来最差年度表现，2027年能靠什么翻身？",
   "url": "https://news.futunn.com/post/1008725665/nvidia-posts-its-worst-annual-performance-since-2022-what-will?futusource=news_stock_stockpagenews_news&ns_stock_id=202597&report_id=1008725665&report_type=stock&src=43&stock_news_tab=news",
   "snip": "尽管股价创2022年以来最差年度表现，英伟达却仍获近八成分析师看涨。收紧客户融资、强化合规和扩大回购，能否帮助公司扭转市场情绪？",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 15:32",
@@ -195,7 +272,7 @@
   "title": "“太美了，我爱它”：Travis Kalanick曾支持Waymo而非特斯拉——如今他盛赞Cybercab，称自己“几乎每天”都在使用",
   "url": "https://news.futunn.com/post/1008725036/it-s-beautiful-love-it-travis-kalanick-once-backed-waymo?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008725036&report_type=stock&src=43&stock_news_tab=news",
   "snip": "优步公司（纽约证券交易所代码：UBER）联合创始人特拉维斯·卡拉尼克盛赞了特斯拉公司（纳斯达克代码：TSLA）的Cybercab，透露自己几乎每天都在使用这款自动驾驶汽车，并强调了这家汽车制造商在技术和制造方面的优势。卡兰尼克盛赞特斯拉的自动驾驶技术周四，卡兰尼克在《通往自动驾驶之路》播客节目中与格雷森·布鲁特交谈时，",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 14:41",
@@ -206,7 +283,7 @@
   "title": "英特尔任命新任首席会计官，提供价值600万美元的入职激励",
   "url": "https://news.futunn.com/post/1008724267?futusource=news_stock_stockpagenews_news&ns_stock_id=201926&report_id=1008724267&report_type=stock&src=43&stock_news_tab=news",
   "snip": "英特尔于12月31日披露，已任命维什努·文卡特什（Vishnu Gangaswamy Venkatesh）为公司副总裁兼首席会计官，任命将于2027年2月1日正式生效。根据聘用协议，英特尔将为其提供约269万美元的年度目标薪酬，以及价值600万美元的一次性现金及股权激励。现年47岁的文卡特什此前担任电子制造服务商San",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 14:29",
@@ -217,7 +294,7 @@
   "title": "美国批准第二个太空数据中心项目，Starcloud将部署8.8万颗卫星",
   "url": "https://news.futunn.com/post/1008723807?futusource=news_stock_stockpagenews_news&ns_stock_id=202597&report_id=1008723807&report_type=stock&src=43&stock_news_tab=news",
   "snip": "当地时间2026年12月31日，美国联邦通信委员会（FCC）宣布，批准美国太空计算初创企业Starcloud在低地球轨道部署最多8.8万颗卫星，用于建设分布式人工智能数据中心。根据该公司的设计方案，整个卫星星座建成后的计算设施电力规模将超过20吉瓦。这是继2026年11月批准SpaceX建设由最多100万颗卫星组成的S",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 12:52",
@@ -228,7 +305,7 @@
   "title": "礼来下调Zepbound自费价格，正面应对诺和Glemway低价上市",
   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20270101130659a6aa1e5b&s=b",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 12:29",
@@ -238,6 +315,17 @@
   "src": "Seeking Alpha",
   "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGxDdTV1dmI5QlZDTWVpeFA1QWI1UEdjczZmMXd0cEZGYXZ0VjlfNHJnU2pMdUxsNkdaWWt0UUZVYTBtSzhCT3RGMnFxeHNqSlktdjJka1kzMlhVUXM3eVFfVDl5M0ZIaWFNYWwwdEZJb1plSUk0RlBaZ0g1M2NiMnFqT1EtLUtzdVg0alE3MGZ4ejlzSFFtZjM3cUhaT1FROW1tSFlueUk?oc=5",
+  "snip": "",
+  "isNew": false
+ },
+ {
+  "t": "2027-01-01 11:09",
+  "d": "2027-01-01",
+  "track": "app",
+  "kind": "media",
+  "src": "Stocktwits",
+  "title": "Apple And Palantir To Kick Off Tech Earnings In Another Crucial Week, AMD To Settle Chip Debate After Intel’s Warning",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQY3prenBFX0M3MU5PbjNfM0pRa0tNUEwtZ3p5d05ucEprYmNFWjIxRXF5SFZvRWtBbjVwSTZQbkRjNzJkYUtYd25QRWhjWVdudUVGVnoyaW5uS1ZHQy1mMU1WWG9HNHFMMElDYXlPb0ZlX2dvZ0xsR3V6R3lsaGIxcmlZVGNlbDlrTndLNFlHV2QwbFlxbmJGUjJyN0MyUE9Dc3pJUldQQ2hYdk90WWx3RzVJa0w5dTVFWWZPNmkzeW9BTWFQaEJWSWE5ck9YR2RpY1JiTmQ1dElXQzRENHZhOHlGSFVOSnEwaTNnZGxaOWVJT2RZQ3NOdVphRFNjZ0JLVFpUNHN5aHRFWXQz?oc=5",
   "snip": "",
   "isNew": true
  },
@@ -250,7 +338,7 @@
   "title": "特斯拉亮出第三代“擎天柱”，全自主踢球、抬沙发，网友：“真实得像在骗人”",
   "url": "https://news.futunn.com/post/1008719322/tesla-unveils-the-third-generation-optimus-demonstrating-fully-autonomous-soccer?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008719322&report_type=stock&src=43&stock_news_tab=news",
   "snip": "2026年跨年夜，特斯拉发布第三代擎天柱（Optimus Gen 3）实机演示，展示其纯视觉、无远程操控下踢球、抬沙发及分拣杂货的能力。“无遥控操作”声明引发网友激烈争论。网友称：“看起来像穿着戏服的人类在踢足球，太不真实了！”",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 10:13",
@@ -272,7 +360,7 @@
   "title": "瞄准台积电，就是反制美国的最佳途径",
   "url": "https://www.guancha.cn/yanmo/2027_01_01_914559.shtml",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 09:17",
@@ -294,7 +382,7 @@
   "title": "特斯拉2026年股价下跌逾13%，为上市以来第二差一年",
   "url": "https://news.futunn.com/post/1008715594?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008715594&report_type=stock&src=43&stock_news_tab=news",
   "snip": "特斯拉股价2026年累计下跌逾13%，这是该公司自2010年上市以来表现第二差的一年，仅次于2022年，当时受电动汽车需求放缓担忧以及首席执行官埃隆·马斯克收购推特事件的影响，特斯拉股价曾暴跌65%。马斯克旗下另一家公司在特斯拉股价的下跌中扮演了重要角色。12月，在特斯拉与SpaceX因估值分歧终止合并谈判后，特斯拉股",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 06:37",
@@ -305,7 +393,7 @@
   "title": "快讯 | Coinbase将58种个股及ETF永续合约统一改为2036年12月固定到期日",
   "url": "https://news.futunn.com/flash/1008712708/coinbase-has-standardized-the-fixed-maturity-date-for-58-individual?futusource=news_stock_stockpagenews_news&ns_stock_id=80328773540970&report_id=1008712708&report_type=stock&src=43&stock_news_tab=news",
   "snip": "1月1日，FOX Business记者Eleanor Terrett发文称，Coinbase Derivatives已决定为现有58种个股及ETF永续合约设置固定到期日，统一调整为2036年12月，相关变更自2027年1月1日起生效。此次调整发生在联邦法官裁定个股永续合约很可能属于SEC监管范围内的证券型掉期两天后。",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 06:27",
@@ -319,6 +407,17 @@
   "isNew": false
  },
  {
+  "t": "2027-01-01 06:05",
+  "d": "2027-01-01",
+  "track": "cpu",
+  "kind": "media",
+  "src": "Reuters",
+  "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
+  "snip": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports Reuters",
+  "isNew": true
+ },
+ {
   "t": "2027-01-01 06:01",
   "d": "2027-01-01",
   "track": "fin",
@@ -327,7 +426,7 @@
   "title": "华尔街在个股永续合约监管争议中暂获阶段性胜利，CFTC提起上诉",
   "url": "https://news.futunn.com/post/1008712597?futusource=news_stock_stockpagenews_news&ns_stock_id=80328773540970&report_id=1008712597&report_type=stock&src=43&stock_news_tab=news",
   "snip": "金色财经报道，1月1日，美国商品期货交易委员会（CFTC）已于周三提交上诉通知，针对联邦法官暂停其批准Kalshi、Coinbase Derivatives和Bitnomial提供个股永续合约的裁决提起上诉。此前，纽约南区联邦地区法院法官Lorna Schofield认定，这类允许交易者押注个股价格走势且没有到期日的合",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:57",
@@ -338,7 +437,7 @@
   "title": "投资组合的“砰”然一响：跨年夜看那些炙手可热的股票",
   "url": "https://news.futunn.com/post/1008711499/pop-goes-the-portfolio-a-new-year-s-eve-look?futusource=news_stock_stockpagenews_news&ns_stock_id=203375&report_id=1008711499&report_type=stock&src=43&stock_news_tab=news",
   "snip": "跨年夜依然少不了香槟祝酒，但随着酒吧里的人越来越少，酒饮行业正迈向2027年。Axios援引盖洛普的数据指出，35岁以下成年人的饮酒比例已从2023年的59%降至2025年的50%。健康习惯与减肥药物健康顾虑是这一转变的重要原因，如今多数美国人认为即使每天饮用一两杯酒也有损健康。GLP-1类药物又增添了一股压力，其中以",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:55",
@@ -349,7 +448,7 @@
   "title": "2026年“美股七巨头”成绩单：苹果、亚马逊领跑，四只个股跑输标普500指数",
   "url": "https://news.futunn.com/post/1008711477/magnificent-seven-2026-scorecard-apple-amazon-lead-the-way-with?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008711477&report_type=stock&src=43&stock_news_tab=news",
   "snip": "尽管2026年股市指数创下历史新高，但对于“七巨头”而言，这一年表现喜忧参半，而它们仍是投资者最为关注的标的之一。以下将回顾这七只股票在2026年的表现、与2025年的对比，以及2027年可能面临的走势。七武士表演在2026年，七巨头中的股票仅有三只实现正回报，而道琼斯工业平均指数的30只成分股中则有18只全年录得正收",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:30",
@@ -360,7 +459,7 @@
   "title": "台积电期权聚焦：12月31日成交10.78万张，未平仓合约209.94万张",
   "url": "https://news.futunn.com/post/1008710595/taiwan-semiconductor-options-spot-on-on-december-31st-107-79k?futusource=news_stock_stockpagenews_news&ns_stock_id=202020&report_id=1008710595&report_type=stock&src=43&stock_news_tab=news",
   "snip": "美东时间12月31日，$台积电(TSM.US)$期权成交活跃，当日期权总成交量达10.78万张，其中看跌期权占总成交量的49.29%，看涨期权占50.71%。数据显示，截至当日收盘，$台积电(TSM.US)$未平仓合约（即没有买卖或行权的期权合约）总计约209.94万张，与其近30交易日均值比为98.36%。值得注意的",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:30",
@@ -371,7 +470,7 @@
   "title": "Coinbase期权聚焦：12月31日成交14.47万张，未平仓合约110.91万张",
   "url": "https://news.futunn.com/post/1008710578/coinbase-options-spot-on-on-december-31st-144-69k-contracts?futusource=news_stock_stockpagenews_news&ns_stock_id=80328773540970&report_id=1008710578&report_type=stock&src=43&stock_news_tab=news",
   "snip": "美东时间12月31日，$Coinbase(COIN.US)$期权成交活跃，当日期权总成交量达14.47万张，其中看跌期权占总成交量的36.3%，看涨期权占63.7%。数据显示，截至当日收盘，$Coinbase(COIN.US)$未平仓合约（即没有买卖或行权的期权合约）总计约110.91万张，与其近30交易日均值比为97",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:30",
@@ -382,7 +481,7 @@
   "title": "SoFi Technologies期权聚焦：12月31日成交13.49万张，未平仓合约367.73万张",
   "url": "https://news.futunn.com/post/1008710579/sofi-technologies-options-spot-on-on-december-31st-134-92k?futusource=news_stock_stockpagenews_news&ns_stock_id=80650896107896&report_id=1008710579&report_type=stock&src=43&stock_news_tab=news",
   "snip": "美东时间12月31日，$SoFi Technologies(SOFI.US)$期权成交活跃，当日期权总成交量达13.49万张，其中看跌期权占总成交量的35.35%，看涨期权占64.65%。数据显示，截至当日收盘，$SoFi Technologies(SOFI.US)$未平仓合约（即没有买卖或行权的期权合约）总计约367",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:30",
@@ -393,7 +492,7 @@
   "title": "Robinhood期权聚焦：12月31日成交18.32万张，未平仓合约167.51万张",
   "url": "https://news.futunn.com/post/1008710565/robinhood-options-spot-on-on-december-31st-183-21k-contracts?futusource=news_stock_stockpagenews_news&ns_stock_id=80861349505860&report_id=1008710565&report_type=stock&src=43&stock_news_tab=news",
   "snip": "美东时间12月31日，$Robinhood(HOOD.US)$期权成交活跃，当日期权总成交量达18.32万张，其中看跌期权占总成交量的33.3%，看涨期权占66.7%。数据显示，截至当日收盘，$Robinhood(HOOD.US)$未平仓合约（即没有买卖或行权的期权合约）总计约167.51万张，与其近30交易日均值比为",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:30",
@@ -404,7 +503,7 @@
   "title": "美国超微公司期权聚焦：12月31日成交42.36万张，未平仓合约330.02万张",
   "url": "https://news.futunn.com/post/1008710534/advanced-micro-devices-options-spot-on-on-december-31st-423?futusource=news_stock_stockpagenews_news&ns_stock_id=205816&report_id=1008710534&report_type=stock&src=43&stock_news_tab=news",
   "snip": "美东时间12月31日，$美国超微公司(AMD.US)$期权成交活跃，当日期权总成交量达42.36万张，其中看跌期权占总成交量的40.92%，看涨期权占59.08%。数据显示，截至当日收盘，$美国超微公司(AMD.US)$未平仓合约（即没有买卖或行权的期权合约）总计约330.02万张，与其近30交易日均值比为91.28%",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:30",
@@ -415,7 +514,7 @@
   "title": "英特尔期权聚焦：12月31日成交44.51万张，未平仓合约722.62万张",
   "url": "https://news.futunn.com/post/1008710522/intel-options-spot-on-on-december-31st-445-08k-contracts?futusource=news_stock_stockpagenews_news&ns_stock_id=201926&report_id=1008710522&report_type=stock&src=43&stock_news_tab=news",
   "snip": "美东时间12月31日，$英特尔(INTC.US)$期权成交活跃，当日期权总成交量达44.51万张，其中看跌期权占总成交量的35.96%，看涨期权占64.04%。数据显示，截至当日收盘，$英特尔(INTC.US)$未平仓合约（即没有买卖或行权的期权合约）总计约722.62万张，与其近30交易日均值比为94.0%。值得注意",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:30",
@@ -426,7 +525,7 @@
   "title": "特斯拉期权聚焦：12月31日成交203.86万张，未平仓合约512.79万张",
   "url": "https://news.futunn.com/post/1008710513/tesla-options-spot-on-on-december-31st-2-04-million?futusource=news_stock_stockpagenews_news&ns_stock_id=201335&report_id=1008710513&report_type=stock&src=43&stock_news_tab=news",
   "snip": "美东时间12月31日，$特斯拉(TSLA.US)$期权成交活跃，当日期权总成交量达203.86万张，其中看跌期权占总成交量的37.7%，看涨期权占62.3%。数据显示，截至当日收盘，$特斯拉(TSLA.US)$未平仓合约（即没有买卖或行权的期权合约）总计约512.79万张，与其近30交易日均值比为91.57%。值得注意",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:30",
@@ -437,7 +536,7 @@
   "title": "苹果期权聚焦：12月31日成交71.86万张，未平仓合约505.7万张",
   "url": "https://news.futunn.com/post/1008710518/apple-options-spot-on-on-december-31st-718-64k-contracts?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008710518&report_type=stock&src=43&stock_news_tab=news",
   "snip": "美东时间12月31日，$苹果(AAPL.US)$期权成交活跃，当日期权总成交量达71.86万张，其中看跌期权占总成交量的50.01%，看涨期权占49.99%。数据显示，截至当日收盘，$苹果(AAPL.US)$未平仓合约（即没有买卖或行权的期权合约）总计约505.7万张，与其近30交易日均值比为91.66%。值得注意的是",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 05:17",
@@ -458,6 +557,17 @@
   "src": "富途·快讯",
   "title": "快讯 | 英特尔——任命Vishnu Gangaswamy Venkatesh为公司副总裁兼首席会计官，自2027年2月1日起生效——SEC备案文件",
   "url": "https://news.futunn.com/flash/1008709482/intel-appoints-vishnu-gangaswamy-venkatesh-as-corporate-vp-and-chief?futusource=news_stock_stockpagenews_news&ns_stock_id=201926&report_id=1008709482&report_type=stock&src=43&stock_news_tab=news",
+  "snip": "",
+  "isNew": false
+ },
+ {
+  "t": "2027-01-01 04:58",
+  "d": "2027-01-01",
+  "track": "cpu",
+  "kind": "media",
+  "src": "The Globe and Mail",
+  "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDJMd2E0WkhWczMtc1RmMVR5aUdzNlpLMmF3a1VuaGtGZWk0d3VQMjN4SFFvc3ZjOG1CQ25UWHpiLWhTY3NLamxBZDVBZnlLOWJwcmJFS0xLUzl1Vm9CWlFzNDNRS1pmbVhxVG9VekQ0TTV0OW5iRkEteHVRenZIMDJtMmxpSFktUEI3ZlBXTWNrQ1dvcUVsRzRUVXFCVnRkYkkzazhxWTI2N2dBbC0waEZLU05RdEozVkVrTTQyLWRzN1Rjd2tHUkRkN0l6QlU?oc=5",
   "snip": "",
   "isNew": true
  },
@@ -591,7 +701,7 @@
   "title": "周四Robinhood Markets股票怎么了？",
   "url": "https://news.futunn.com/post/1008702940/what-s-going-on-with-robinhood-markets-stock-thursday?futusource=news_stock_stockpagenews_news&ns_stock_id=80861349505860&report_id=1008702940&report_type=stock&src=43&stock_news_tab=news",
   "snip": "Robinhood Markets, Inc.（纳斯达克股票代码：HOOD）股价周四小幅走低，市场关注焦点集中在加密货币价格及对美联储进一步加息的预期上。截至美国东部时间下午12:23，比特币（加密货币：BTC）报49,145.04美元，较前24小时上涨597.06美元，涨幅1.23%，但较美国东部时间周三下午7点下跌",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2027-01-01 01:03",
@@ -646,7 +756,7 @@
   "title": "美国超微公司与英伟达和博通的对比",
   "url": "https://news.futunn.com/post/1008698617/how-advanced-micro-devices-stacks-up-against-nvidia-and-broadcom?futusource=news_stock_stockpagenews_news&ns_stock_id=205816&report_id=1008698617&report_type=stock&src=43&stock_news_tab=news",
   "snip": "美国超微公司（纳斯达克代码：AMD）与涵盖人工智能系统、内存和存储芯片、无线技术及模拟器件的半导体和半导体设备公司进行比较。AMD目前的市盈率高达102.8，位居该组之首。以当前估值计算，AMD的市盈率为102.8，高于行业平均市盈率42.3和英伟达的市盈率14.7。AMD的市净率为11.4，高于行业平均市净率7.5，",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 22:57",
@@ -657,7 +767,7 @@
   "title": "周四苹果股价发生了什么？",
   "url": "https://news.futunn.com/post/1008696152/what-s-going-on-with-apple-stock-on-thursday?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008696152&report_type=stock&src=43&stock_news_tab=news",
   "snip": "苹果公司（纳斯达克股票代码：AAPL）周四继续交易，投资者在权衡人工智能预期、供应链动态以及法律审查等因素，此前该股周三收盘报339.88美元。随着市场临近2027年，分析师和研究报告指出，各种相互竞争的催化因素正在显现。人工智能展望与预测约克维尔艾夫斯公司的合伙人兼高级董事总经理丹·艾夫斯在CNBC上称苹果为“沉睡的",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 22:51",
@@ -701,7 +811,7 @@
   "title": "苹果高管詹妮弗·纽斯特德出售2480股公司股票 套现约85.4万美元",
   "url": "https://news.futunn.com/post/1008692323/apple-executive-jennifer-newstead-sells-2480-shares-of-company-stock?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008692323&report_type=stock&src=43&stock_news_tab=news",
   "snip": "格隆汇12月31日｜苹果公司当地时间12月30日披露的文件显示，苹果公司高级副总裁、总法律顾问兼政府事务负责人詹妮弗·纽斯特德(Jennifer Newstead)于12月29日出售2480股苹果普通股，成交价格为每股344.24美元，交易金额约85.37万美元。交易完成后，纽斯特德直接持有苹果公司24,536股股票。",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 21:25",
@@ -723,7 +833,7 @@
   "title": "消息称：台积电等8家半导体巨头，被勒索！",
   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261231214354b6360c1f&s=b",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 19:57",
@@ -734,7 +844,7 @@
   "title": "礼来推出减重药优惠计划 Zepbound首两次购药优惠100美元",
   "url": "https://news.futunn.com/post/1008686208?futusource=news_stock_stockpagenews_news&ns_stock_id=203375&report_id=1008686208&report_type=stock&src=43&stock_news_tab=news",
   "snip": "礼来公司于2026年12月31日正式宣布，为迎接新年推出针对减重药物的专项优惠计划，旨在降低自费患者的用药门槛。根据该计划，自2027年1月1日起至3月31日止，符合条件的自费患者在购买其核心减重药物Zepbound（替尔泊肽）的前两次处方时，每次可享受100美元的直接价格优惠。目前，Zepbound的2.5毫克和5毫",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 19:45",
@@ -745,7 +855,7 @@
   "title": "快讯 | 礼来公司——为自费患者提供Foundayo，前两剂每月费用为$149",
   "url": "https://news.futunn.com/flash/1008684053/eli-lilly-offers-foundayo-at-149-per-month-for-first?futusource=news_stock_stockpagenews_news&ns_stock_id=203375&report_id=1008684053&report_type=stock&src=43&stock_news_tab=news",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 19:45",
@@ -756,7 +866,7 @@
   "title": "快讯 | 礼来 - 为自费患者提供前两剂Zepbound处方$100的节省优惠，2027年1月1日至3月31日",
   "url": "https://news.futunn.com/flash/1008684051/eli-lilly-offers-100-savings-on-first-two-zepbound-fills?futusource=news_stock_stockpagenews_news&ns_stock_id=203375&report_id=1008684051&report_type=stock&src=43&stock_news_tab=news",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 19:45",
@@ -767,7 +877,7 @@
   "title": "快讯 | 礼来 - Zepbound常规价格：2.5毫克为$299，5毫克为$399",
   "url": "https://news.futunn.com/flash/1008684041/eli-lilly-regular-price-for-zepbound-is-299-for-2?futusource=news_stock_stockpagenews_news&ns_stock_id=203375&report_id=1008684041&report_type=stock&src=43&stock_news_tab=news",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 19:45",
@@ -800,7 +910,7 @@
   "title": "高盛：摩尔定律撞了墙，收费站还是台积电",
   "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261231193321a453c837&s=b",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 18:21",
@@ -811,7 +921,7 @@
   "title": "SemiAnalysis预测下一个AI硬件战场：AMD将成为CPU领域主导玩家",
   "url": "https://news.futunn.com/post/1008664657/semianalysis-predicts-the-next-ai-hardware-battlefield-amd-to-become?futusource=news_stock_stockpagenews_news&ns_stock_id=205816&report_id=1008664657&report_type=stock&src=43&stock_news_tab=news",
   "snip": "①SemiAnalysis认为，明年人工智能领域最有可能需求爆发的环节是中央处理器（CPU），而AMD的下一代EPYC芯片将超越英伟达和英特尔的产品； ②AMD在全球x86服务器处理器出货量中的份额已从去年同期的27.8%上升至第三季度的35.5%",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 17:01",
@@ -822,7 +932,7 @@
   "title": "海外研选日报1231 | 高盛称AI投资回落未必引发美国衰退，大摩看好台积电扩产前景",
   "url": "https://news.futunn.com/post/1008668805/global-research-daily-digest-1231-goldman-sachs-cooling-ai-investment?futusource=news_stock_stockpagenews_news&ns_stock_id=202020&report_id=1008668805&report_type=stock&src=43&stock_news_tab=news",
   "snip": "①高盛认为，欧洲央行本轮加息周期或已结束； ②德银看好黄金和电力基建，预计明年底金价升至每盎司4500美元； ③高盛预计，明年1月指数调仓或为金银带来逾70亿美元买盘； ④大摩预计，台积电明年资本开支将达830亿美元，先进制程晶圆或涨价5%至10%。",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 16:44",
@@ -833,7 +943,7 @@
   "title": "台积电（TSM）技术分析丨2026年12月31日",
   "url": "https://news.futunn.com/post/1008634516/taiwan-semiconductor-tsm-technical-analysis-december-31-2026?futusource=news_stock_stockpagenews_news&ns_stock_id=202020&report_id=1008634516&report_type=stock&src=43&stock_news_tab=news",
   "snip": "走势回顾：12月30日，TSMC从349.74美元开盘，盘中最低见339.94美元，最高升至349.74美元，最终收于341.38美元，跌0.35%。支撑与压力：首要支撑340.00美元（整数关口），核心支撑315.61美元（布林带下轨）上方第一压力344.74美元（20日均线），第二压力348.37美元（20日指数均",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 13:05",
@@ -866,7 +976,7 @@
   "title": "苹果iPhone Duo扛住142.5万次开合测试，每天开合100次能用39年",
   "url": "https://news.futunn.com/post/1008642271/apple-iphone-duo-withstands-1-425-million-fold-tests-folding?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008642271&report_type=stock&src=43&stock_news_tab=news",
   "snip": "格隆汇12月31日｜CNET实验室主管Matthew Murray在X平台发布推文称，针对苹果首款折叠手机iPhone Duo 的耐用性测试中，该手机已开合超过142.5万次，用于拉开手机的开合线再次断裂。若按每天开合100次来算，要攒够同样的折叠次数，需要连续使用39年多。不过，这只是理想状态下的推算，并未计入日常使",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 10:31",
@@ -899,7 +1009,7 @@
   "title": "苹果据报接受手机内存涨价30%又猛囤货，2018年的内存见顶剧本会重演吗？",
   "url": "https://news.futunn.com/post/1008629049/apple-is-reportedly-accepting-a-30-price-increase-for-mobile?futusource=news_stock_stockpagenews_news&ns_stock_id=205189&report_id=1008629049&report_type=stock&src=43&stock_news_tab=news",
   "snip": "向来以压价狠著称的苹果，据报在手机内存上接受了三星电子的涨价要求，涨幅约30%。",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-31 06:07",
@@ -2010,7 +2120,7 @@
   "title": "Cybersecurity ETFs to Buy Before 2027 as AI Chaos Reshapes Threat Landscape",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGhmZUVjQzA0NThlTUViaGEzWGpkWGE4Y2RKMmg4dllYMTFoS19CdllYbGlwengxTWQydGZOWi0yZU1fbVYtdEZMbWJreUFzZS0wLWI5MWdmOHZpWVJFR3h5dTluZ2t6RVpHTXBxLVd0cXR5YjB5S3N0bEJfZWdsMU9rLUZ4bE5FbDQxcWNFMzhpNnFSMWEwWlVR?oc=5",
   "snip": "",
-  "isNew": true
+  "isNew": false
  },
  {
   "t": "2026-12-28 20:59",
@@ -6487,116 +6597,6 @@
   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
   "snip": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-  "isNew": false
- },
- {
-  "t": "2026-12-16 10:50",
-  "d": "2026-12-16",
-  "track": "fin",
-  "kind": "kol",
-  "src": "Cathie Wood（媒体转述）",
-  "title": "Nvidia, TSM and Coinbase: Cathie Wood Sells $42.2M of One Stock, Buys $18.7M of the Other Two",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM2ZjQzR3dS1RalMwcE5zcjNCSGY1UlFtbEZuTVN5bEZ5cnlZbENtQkwtQTFET0tVQVJ1TERDaVY3V3RGSnpSdnBQdmlTMUN3SmsxOVJoV2IzaTlQZlRpY0dXbmQ1Z1FsOEw1dlBpYmhiSE5GVGxsMFpoSnRMdzFxTlctRUstLWVhNU5nLUlDcVYzQWxZMFkydlU4ZEhZQUpacWpuSlE5cEJRcU5ndnJpaldZQWFMWDRDLTRGMUIxT2pvZ2Jp?oc=5",
-  "snip": "",
-  "isNew": false
- },
- {
-  "t": "2026-12-16 10:31",
-  "d": "2026-12-16",
-  "track": "phy",
-  "kind": "media",
-  "src": "Machine Design",
-  "title": "How Semiconductor Design Choices Enable Humanoid Robots to Scale",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObWZTWE5nUVRPVGZPU09Xd05IMmM4T0pvZm9fakJBSWJVdmNqN2sxRm85MEhESnZ4bnRHcndCQUZxWnBtSjFqa1J4VlZEYnFWQ0JSVHIxa1J0Q2JvX2NpRGxiQXBLVWdVRWVNQlFIN2doaTA5VkVES3didVU4NmdSMlRQdDZyM2RKRFpxQjJjMGJWdjRsM184UHJTWWVfb1ZjN2EwblBneXo0Tjc5aGZEYzFidkxBR0RSNjZoSzF3?oc=5",
-  "snip": "",
-  "isNew": false
- },
- {
-  "t": "2026-12-16 10:31",
-  "d": "2026-12-16",
-  "track": "phy",
-  "kind": "media",
-  "src": "Machine Design",
-  "title": "Video: Design More Reliable Humanoid Robot Systems",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEdPV1huaEZwMWNMVm9oZ1FtVFEyXzRmNndfN0VrcHNmVWczdUtjb09MdHdxeXhYVzc0NlM5Q0Zoa251VXpuQmlQOVJlZGhSZUw1Sm1kU1RobmJ3V1RRRlNGQVF5NWVVN2tzd0xfbW82Z29iMTAwWEpVbWJ0eEJra0ZRbk0xOGJ4b1ktUU9aS3R6NWtmV1ZwZWxQWmEzRjdxamRHaFBCaw?oc=5",
-  "snip": "",
-  "isNew": false
- },
- {
-  "t": "2026-12-16 10:20",
-  "d": "2026-12-16",
-  "track": "infra",
-  "kind": "kol",
-  "src": "Cathie Wood（媒体转述）",
-  "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto",
-  "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQNkhaUG02ZTZpdjlvNkxXR2wtNktCZjNDQnlVLUF3b0poczIzZGw0MzR0aDcxY1BBRjhYRUxaMmRIZlBNN2c1a2xLYmUxSDBXNkxDR1Zwb2xPcm91clN2RFlBa2M2NFNDMTlpVFJnd1d4ZHdRYzZZNi1lZmhSdE03YjI4d3VFZThranhXZUJFNDdFWl9UenZSSzcxb3lpYXpqQUJfSUt2SmpQdzBtbE9ya0g2dS0tOHRwTTdmSjU1RVpWTnJvbDNRbDR1ZGVOODNZLUpUTHNSRWpSMXJXVTJ3aDZRLTZXWENrMXpjaDJFRjN2Tml6YVlJdEFhckY4NVdtS21jejNfVEpQZ2s3TUJ0eF9LMmw5UERmX05wbHk0ckFrVUJlcDV0Z0hvNkdkNHM?oc=5",
-  "snip": "",
-  "isNew": false
- },
- {
-  "t": "2026-12-16 09:42",
-  "d": "2026-12-16",
-  "track": "pkg",
-  "kind": "media",
-  "src": "Bloomberg",
-  "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
-  "snip": "",
-  "isNew": false
- },
- {
-  "t": "2026-12-16 09:11",
-  "d": "2026-12-16",
-  "track": "app",
-  "kind": "media",
-  "src": "Yahoo Finance UK",
-  "title": "ServiceNow, Inc. (NOW) Stock forecasts",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzY4MUNfYWZ2TV9SQ1RNN0NhYXhEYzR5V201dTNDOGd6LVFyQ3ZUUFg0blpSV3AySE4zMEQ0Ynp1Yi1hTW1EdXFzeTV2X01XQ01ELUoyRzBwSmFnWmpNWE1sd09QeWhmVkMwMFM4N2lFQkNXTTJ2eTR5ZEJTOG9DMWozVTZlcGR3Y1ZYMHM2cjg?oc=5",
-  "snip": "",
-  "isNew": false
- },
- {
-  "t": "2026-12-16 09:09",
-  "d": "2026-12-16",
-  "track": "infra",
-  "kind": "kol",
-  "src": "Cathie Wood（媒体转述）",
-  "title": "Cathie Wood’s ARK sells Nvidia stock, buys Absci and Circle Internet",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaEo1SHZhNTFvNHk1dWEtaGhWRUZPa05EYmx4bE5hUHJ6SkhpYk9BeG9ncjJYNW8tdkpGUks1MmFmdDkxRHZfaTMtYWt2SEh6c3o2d202eGRJenpyNXo0NVdKQXA0QnBwY1Nmc3pDTmw4VkFHRGxiS1l5RHhoZWRjTjBKWlphM2t3M0xaQzVZWUFmbVhSUGZib2VWOXpNY28yTjVzUTRmTEd0ZFo5YTVHVWJ4NjlvOHZmelctZWVWQzQ?oc=5",
-  "snip": "",
-  "isNew": false
- },
- {
-  "t": "2026-12-16 08:31",
-  "d": "2026-12-16",
-  "track": "pkg",
-  "kind": "media",
-  "src": "Startup Fortune",
-  "title": "Abbott says TSMC picked Texas for a $22.6 billion chip plant near College Station",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXJKNGZlSEthRTJFczZNa0h3THVMdUpsUVIyLV9HRG5xLUdpWWlFRXN6cnJZWjZnNVlBMVNBTXNCMFJLR2c1WlJDak5HTWNKQ3VzYWs2bk80NHpTUU96RnBMUFpVaEgwck95ZURMUW41QWlMdm1iQ2JmUXkxR05jWU5JTkNEYUgtUHFCMm1EZmdHbjNzV2xPLUh4ZkhtdE9kdGtsbGdUNHRHZjg?oc=5",
-  "snip": "",
-  "isNew": false
- },
- {
-  "t": "2026-12-16 08:07",
-  "d": "2026-12-16",
-  "track": "pkg",
-  "kind": "media",
-  "src": "Bloomberg",
-  "title": "Abbott Says TSMC to Build $22.6 Billion Chipmaking Site in Texas",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenV4aUlZMVIwN1U5cFN0OUsxekRRWkNxajJFNTUxbUFTSFNwQ1d6R3lfZDZ5aWNIYmU4UTljVnpJdGI1UHU4WHRfTlBiV2FSX3ZkWmI0bE5fRWxZR0dvMm9zdS0yeFliNUJVYk1HdlItYVBnX1NMNXhmSUVYWUY0RVBQR08ya0NjRXh4M3BRdVhWaFBtcTIzVDNmbnNsMk9LTm14NnZqXzJNcGE5clB6YWQ2ckQ?oc=5",
-  "snip": "",
-  "isNew": false
- },
- {
-  "t": "2026-12-16 07:30",
-  "d": "2026-12-16",
-  "track": "app",
-  "kind": "media",
-  "src": "Yahoo Finance",
-  "title": "Marc Benioff Says AI Is Taking Off at Salesforce. So Why Is Revenue Growth About to Slow?",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3R6ZGp5Z0VIRGRSMXRyOThUOFhtLWRNRFBoX0JRSS13VWlyeXhMNDRyVGNlM2l4TWExOWhNVXVxZGZvcW1TTzZiNXhGRGJvNjBoVEpPa1k1VExsRlljZXZKVjkwR0ZjTUhHT0JBdkRBWjZoaFJsUldoZGVWQlZSRzUyUjdKNkx2dVl4UTBGYk5wak5ZZmc?oc=5",
-  "snip": "",
   "isNew": false
  }
 ]

@@ -1,6 +1,6 @@
 window.YF_DATA = {
  "meta": {
-  "syncedAt": "2027-01-01T14:05:18.738Z",
+  "syncedAt": "2027-01-01T20:19:59.140Z",
   "source": "Yahoo Finance / Nasdaq",
   "preDate": "2027-01-01",
   "postDate": "2026-12-31"
@@ -22394,7 +22394,7 @@ window.YF_DATA = {
   ]
  },
  "earnBeat": {
-  "updatedAt": "2027-01-01T14:05:18.738Z",
+  "updatedAt": "2027-01-01T20:19:59.140Z",
   "quarters": [
    {
     "q": "2026Q4",
@@ -25092,7 +25092,7 @@ window.YF_DATA = {
  "movers": {
   "date": "20270101",
   "closeDate": "2026-12-31",
-  "ts": "2027-01-01T14:02:47.961Z",
+  "ts": "2027-01-01T20:19:03.746Z",
   "pool": 3669,
   "universe": 3673,
   "preTotal": 0,
