@@ -1,8 +1,8 @@
 window.TRACK_NEWS = {
  "meta": {
-  "syncedAt": "2026-12-31T20:07:04.513Z",
+  "syncedAt": "2027-01-01T03:57:20.468Z",
   "total": 600,
-  "fresh": 32,
+  "fresh": 21,
   "window": 21,
   "sources": {
    "futu": {
@@ -14,25 +14,25 @@ window.TRACK_NEWS = {
    "pod": {
     "ok": 6,
     "fail": 0,
-    "n": 18,
+    "n": 17,
     "label": "播客"
    },
    "media": {
-    "ok": 3,
-    "fail": 0,
-    "n": 11,
+    "ok": 2,
+    "fail": 1,
+    "n": 10,
     "label": "财经媒体"
    },
    "search": {
     "ok": 9,
     "fail": 0,
-    "n": 66,
+    "n": 65,
     "label": "赛道检索"
    },
    "kol": {
     "ok": 1,
     "fail": 0,
-    "n": 17,
+    "n": 16,
     "label": "KOL 观点"
    },
    "x": {
@@ -44,24 +44,90 @@ window.TRACK_NEWS = {
    }
   },
   "byKind": {
-   "media": 509,
-   "kol": 82,
+   "media": 510,
+   "kol": 81,
    "pod": 9
   },
   "byTrack": {
-   "bio": 31,
-   "infra": 145,
-   "phy": 122,
-   "app": 73,
-   "sec": 47,
+   "phy": 120,
+   "sec": 49,
    "cpu": 39,
-   "pkg": 68,
+   "bio": 31,
+   "infra": 143,
+   "app": 74,
    "fin": 47,
+   "pkg": 69,
    "edge": 28
   },
   "note": "富途个股资讯（聚合中文财经媒体）+ 播客（All-In/Stratechery/Sharp Tech/No Priors/Acquired/硅谷101）+ 财经媒体（CNBC/Seeking Alpha/Reuters）+ 赛道关键词检索 + KOL 观点（媒体转述）"
  },
  "items": [
+  {
+   "t": "2027-01-01 10:13",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "media",
+   "src": "The National",
+   "title": "Tesla's Optimus Gen 3 Robots can play football against each other",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjBPTFhWa21ZVW9WT0F4N1p3aklaUDhoS0JhOVRBTHVDNnhDUDRMS0J4Qzh2bHdtSmpQeThScktZUGFWS3VFbzNJNG0yc3Y2YlY3ZXhrekhVeHdqM09QT3EzNGt3QmM2em5FSEt3eEdlZkVldExFeDhEVzYxdGxsbzZRVHpsZmF6UnFQT2l6dld0bmdzblppcjlQZ2hlZw?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 09:17",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "media",
+   "src": "Gizmodo",
+   "title": "Tesla's Optimus Gen 3 Robots Play Soccer, Demo Other Work Tasks",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHowdV9ncXZwV09VSFNDWU9ZMjV2eHJxN3BvZjZVcXJ2QVlyLWZqU19VSll1QTdlWnJVR2dUODIycjJyeEpjcHJsbkY4NXJ0bW1OYThUUVpCUGlLeFZ1dXRIYUdoVHNmVm51dmFtdnlWRWxOYXJnSWZTbjN1clROY1FTakhIbDVOb1lIX2ZEMzJQWElZbnh2dWVneWxNNWM?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 06:27",
+   "d": "2027-01-01",
+   "track": "sec",
+   "kind": "media",
+   "src": "Reuters",
+   "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+   "snip": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials Reuters",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 05:17",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "media",
+   "src": "Investing.com",
+   "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQXVFMU5fNlJUVE1Vek9yUkUzMU1OamtjRGVNMUp3UFQycndndWIwMlNJdFd3eE9EaUFhQjVYSXZYZ3BpWTlqa3FZMGZvRkRfdzFJek5QQWhXREVXUHdHdmtEWEphcUVpdjBwdnBNc2owWWFIX0NEUUdPZkpWSnRuU21LZVE1Q1BWZ0hiZDhPMmVxbVdTMzZ3cWt6bm1GczUwTjFId05WbGhtekl5OEJSelBDR0ZPSEdVZzdLNnplZ0xqTkMybldv?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 04:54",
+   "d": "2027-01-01",
+   "track": "phy",
+   "kind": "media",
+   "src": "Interesting Engineering",
+   "title": "Video: Tesla debuts Optimus Gen 3, says robots operate autonomously",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2lHYWZHU1VoZzdGRlpINkVqOUh5YVNpSlR4UmlkNWVKc3ZtZ2VFdHlUQ2RHNFBFOHN6N2tRaTZ1WGE0MXFmd1IxVURCa3BRQ2RaT2hKVS1aWlp1Q0ZYS20yR0xSeUJKdHRIWHBXZ2xVODgxcVQ2RnctYU51d2dUdUtrZTN3NHBLVFVCdTA1OW9xQQ?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-01 04:26",
+   "d": "2027-01-01",
+   "track": "cpu",
+   "kind": "media",
+   "src": "Reuters",
+   "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+   "snip": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence Reuters",
+   "isNew": true
+  },
   {
    "t": "2027-01-01 03:52",
    "d": "2027-01-01",
@@ -71,7 +137,7 @@ window.TRACK_NEWS = {
    "title": "FDA drug approvals hit a record in 2026 despite internal turmoil",
    "url": "https://seekingalpha.com/news/4687868-fda-drug-approvals-hit-record-in-2026-despite-turmoil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 03:37",
@@ -81,6 +147,17 @@ window.TRACK_NEWS = {
    "src": "Seeking Alpha",
    "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers",
    "url": "https://seekingalpha.com/news/4687866-starcloud-backed-by-nvidia-gets-fcc-approval-for-orbital-data-centers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2027-01-01 03:07",
+   "d": "2027-01-01",
+   "track": "app",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmFfVXFUbzRVTjQwdTNPdU85bFQxcHVWOXBlTkRUTWZEb093emZ1d1ZuR0hxYWlVU2tpU09mZzN3VmprOXg0clhEUTJrYm45anZFT2w5THBGci1aeURJTTA0cjRIbk50MzBFTUJ2LUxzSndLQzBHeHRvNUxiR1FFX09aZWk1dUpYbm9JSGlIRE9kSUVFM0p3VHNzUQ?oc=5",
    "snip": "",
    "isNew": true
   },
@@ -93,7 +170,7 @@ window.TRACK_NEWS = {
    "title": "Tesla debuts Optimus V3 in action",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2hfQm8zamt4M3UxV2J2S3lHODhLNjFrVTRJTmUzRU5Za3dwanByVURxX0ZOWkJXWE5YN3AtRUlnOVk2bmpacmVlTW9MbHZjT09faUJwZTdRam5JN2o1MDZ6UmpmN0ZmQ3Roengzenl4Q3MtemFYSl8xRV9qVk9YN2dSSFZ1REV2a293bktONTBLcjRaMDJtMQ?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 03:03",
@@ -104,7 +181,7 @@ window.TRACK_NEWS = {
    "title": "Tesla Optimus Gen 3 Humanoid Plays Soccer and Moves Furniture in Autonomous Demo - TechEBlog -",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93cmQySjZfekprUWd6R2RmWkdRaC1ucGNHUi1xdnA3QUpDY3l1Qmo5NkJ1TWJIRjhOc1dITW5KR29HVlJUMGlnVDVvcUtPREhiTmhRbV9QbWl3U1Rtak1IQUhFRThOMURNX2sxUEw1aWZ4VkJXUmZ2NmprWlNXdw?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 02:13",
@@ -115,7 +192,7 @@ window.TRACK_NEWS = {
    "title": "Tesla Optimus Gen 3 Video Shows Robots Playing Soccer",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDbGx0VEhVRExVV2Zjc2tScWR1Q1h4VElaVGtVNFZ3TWg4R2pZa3R3NG1MYXZUWGNZMEJ2OVNvRFJES1ZLRFM0bVkxbVZDelgzVzZLSEU2UFJUaXFMOWJNWXJsbzVJUHZta0pkOUZGYzhvNzB3N1E?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 01:58",
@@ -125,6 +202,17 @@ window.TRACK_NEWS = {
    "src": "Yahoo Finance",
    "title": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMm02S3ZSbU9KX0NTTTBqNXdHUzBjM3hGcGFQZm5zV0FQaXhoQ25CNV9jalo0V0hmRk9EMWZQS0Y5WFV6Q19pUVVRRkZyaEQ2dkhDZG9RTktqU2x4VlhtckdQaDJSekNqSmFRdHNESnVFcnZMNTVfbGNLNmRDZ3laYUs4QmRwQWRJM2lUbl9JY3BFRGFUSm1yeEJRVDhEcXFGZlNDRUtDdlJzdFk?oc=5",
+   "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2027-01-01 01:41",
+   "d": "2027-01-01",
+   "track": "infra",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWQ5YXpzVk5fX2VDSk5ySFVhaUxPUWNLVHU3WXcyQS1KTFlmMzQ1Qklfc0lyNy1aU3RzejJyOTFBMnBmbE5nMGtYcnlfZXBycVlzOWNuOTZZMFZLY2RuTzNJZmxwOUxtd2NvaHFFa1JraHVIZ1ZsZ29EaUxvQVFzMjBjQzduSWpaOS1mRnE3d1Q1RmVZeFhwRy1hQl9aTEpUclFZRWR0RQ?oc=5",
    "snip": "",
    "isNew": true
   },
@@ -137,7 +225,7 @@ window.TRACK_NEWS = {
    "title": "The Fund Liquidated Following Concerns Over Aggressive Data Center Capex Accounting Microsoft Corporation (MSFT)",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWQ5YXpzVk5fX2VDSk5ySFVhaUxPUWNLVHU3WXcyQS1KTFlmMzQ1Qklfc0lyNy1aU3RzejJyOTFBMnBmbE5nMGtYcnlfZXBycVlzOWNuOTZZMFZLY2RuTzNJZmxwOUxtd2NvaHFFa1JraHVIZ1ZsZ29EaUxvQVFzMjBjQzduSWpaOS1mRnE3d1Q1RmVZeFhwRy1hQl9aTEpUclFZRWR0RQ?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 01:03",
@@ -148,7 +236,7 @@ window.TRACK_NEWS = {
    "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkZTFoWGVqQm1pdTA2YU1xT2dRc1cteXZmTGxBbkhiYmRMR0t0LVlJTmNRUEdHOHZWMGlaYWQ2V0puTzlJZmZrRXlDNW04MWZVcm9HcjM0REZzeTZ2bUJYR0R1ZHhqT1pu?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 01:00",
@@ -159,7 +247,7 @@ window.TRACK_NEWS = {
    "title": "What to know before giving personal AI agents access to your data or money",
    "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
    "snip": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 00:01",
@@ -170,7 +258,7 @@ window.TRACK_NEWS = {
    "title": "Agility Robotics: Interesting Growth Market, But Still Too Early To Know The Winner (AGLT)",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXlkUkw5QzRkU014OFU2SEpydjRlWWZrNEJpdS1Fbnh4VzlPVWhOS3NsRTB3Y2hjcF9faVBDYWtha2hoLTlGSlNBZkxOTGRvamdkRldkUHdmVW9uZlVrVlZFcWF4cGxFZlZ1cktlY3JyaklaaG1ydlhxNExvR2RzSVo3YzNGU05xblhwUFhjM3hDa2xZaTNBc3RrSl9WZTRqNG5fd1o4OEVXRmJSRVZ4T08yeGYzS1ozVGh0aDBQOA?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 23:32",
@@ -180,6 +268,17 @@ window.TRACK_NEWS = {
    "src": "Gavin Baker（媒体转述）",
    "title": "Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOU0teDNoT2NsRFZiSEZFMWxkZjk1bUdFRHBUcF8zUHYtazFfQTlhRDdVTThEWGVBYkxGSzhxWlVCSExsUF9aNGhLMzlFaWlrR1dxRUI0UVE5T2pBOUR3ckE1ZmN6RlJORWI1V0xXTmhYOGNYeEtsb1JZNGZQVUl6T21uRWJBV1k?oc=5",
+   "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2026-12-31 22:51",
+   "d": "2026-12-31",
+   "track": "fin",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "SoFi Stock Is Down More Than 50%. Here's the Price I'd Pay.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLXh2d0dmQi03S25UQXJTT0xMZEp6TmdSWWVrRTVHSGYzU0VsQ3hVOUF6bzJGdmVQbVhwazJDY0RwcjJDY1ZSWkJ6aFk5ZGJBZnBPQktRaEE4WFJ5NXRHN2lGN1NPUjV2WTNpUVVtMmpXTW9LU0JaQlN3TEpULVI1UlA2d3VRTEhRSU5uZkhmZU9MUQ?oc=5",
    "snip": "",
    "isNew": true
   },
@@ -192,6 +291,17 @@ window.TRACK_NEWS = {
    "title": "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkE4SmozcVJpVUNfOUJHV1d5VGxiTGpGMEFndVdwUmRDZWdkZnJfOVhFLWZCNG9uU1VQRzFkSlM4eUxpYUZabDJleE5PNG9PN05RbTdHUHBQckw5Yndqeng1RUdzcWJ1Mm5fNnYwT2VzQmlieEkwNm1IY3lWNG54aGVTSjBmazBhTEUxVnhUY3JBZ3QwR2U5NG8tWFpWck84?oc=5",
    "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2026-12-31 22:37",
+   "d": "2026-12-31",
+   "track": "app",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "Palantir Technologies Inc (PTXD.XC) Q2 FY2026 earnings call transcript",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeGNRVXp2cEoxZWljeUprLV9pWkpIMGdnN1FPSFVRZHBGUnFUaVFISWxIdXozYmY5TUFKYkJpeFBXODJwRnRWaXhZUEk2SElWN3lEajFrU1pMUVF5M0ZSOVY1N1lsSGdOY0tjNUpWWENnRGFXWUJicWRwbUgtY1JYZGJCdk1NNDR6QjEtZWV6WDUtMmEtcnc?oc=5",
+   "snip": "",
    "isNew": true
   },
   {
@@ -203,7 +313,7 @@ window.TRACK_NEWS = {
    "title": "Eli Lilly’s New Year’s Resolution: Turn January Dieters Into Long-Term GLP-1 Buyers",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU183TVg5QnNjTnZCaHJYSFRZa3R2NGI5SFoyWnJKX2dqQTI0NFpoeU5jbWdQMlpYU3dWRXQ2Y3phWWJpM1dRTXphX194dFBzaGk5NEI0aTdtYUZuZ0pYb2ttOWNYdjFETEg0MUl0blZPNU41NENLdmMwUkVjNFotbGxhT0JibDdTLXJ3Zw?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 19:45",
@@ -214,7 +324,7 @@ window.TRACK_NEWS = {
    "title": "Hyperscale Data's Alliance Cloud Services Announces Existing Neocloud Customer Has Completed First Installation of NVIDIA B300 Servers at Michigan Data Center",
    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQamVaZUIxcjVUd3dDV2I3UUNqeG5KTXZzREIwQW1DSnpKaVRGRW44dWxWc3R2elBvUExjb3czWUR3Y0N6U254a3dIdjZ6M2JrcnhjZjdIRjRXclQzUl9jejBlR3BVMHhuVEdFRE9NLWZWU0FOYUQzbUhXTGpoQUlBN09yYlZnRV9tM0RqRnlFbXplMzJQbTgzdndOc1BZNjRpSUNoYzViSEJua3pmUnJ5bUZUM1dLOExkcS1xNDQzcXFJdU01NFZZZTdMbUJTcXJTNEQ2aF9HZHF6YnpnV3pKaHpERDNxaS1CeE1FQ0M0ZEwzNzFqUTM5b2VWQmllMHMtSk5CdUxFYWx2RGhMc292MmpkMFAtbC1EZHU4UFpobGdWNXJkN2U1eXFOS3djeXF3TUthZmYyVHY?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 19:40",
@@ -225,7 +335,7 @@ window.TRACK_NEWS = {
    "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcXNGSDlwT05LNWVFQ0dqWWk3Vm5pX3R5QXNYYXNJakY4NldkRmh1Nk1QS0hXVjgteEZLb3dMNEtxZFc5cWRyNGpuay1ZZXlHVkxhbHNEOXl4NXhFLWFKTE9KWmhocnVzQWZ2ZFJmOThPTmRNMllBTDhKMUU1UkNvVExZYmg4QU1nUDJ0bjROS2JaSHNCckIwaUpkSXRBV2x2RzdYSVpEVG4tMmI1MERJbGpELWlraDVYdGZuUmVEZkk0TEh2Y0FOTWt0dE1BNXJsYmRLektWa2hybGgxZW5FaGZmbTVZWXllczhMenJzMA?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 13:05",
@@ -236,7 +346,7 @@ window.TRACK_NEWS = {
    "title": "SemiAnalysis Says AMD's Venice Server Chips Will Outrun Nvidia and Intel in 2027 as AI Agents Revive CPU Demand",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94OGNQMXBtNFVmQjQ0YmtyT3hkRXFWcEVHbzlNZkUwbkRuZ1NkVHpqWm1GTHA0b2M4QTM1cllOc2FVaXd6WGhCTWtmd0xSeDhBcTN6bEtBQ2xHcWhYQy1FSlFQUk9fSEhFdjF6YWQtQVJ4Z3pyR0E?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 12:43",
@@ -247,7 +357,7 @@ window.TRACK_NEWS = {
    "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQRmVySEsxZXBfYlc1Q1EteUlCWXlLSFI2RWdIakVubHhFUklSal84UURUdGlORkcxdnVnTmowYzFKQk1jLXhoak83WFk2alNuMTVUd09kcktYMEl6V0RLdVFKZ2dNemtDcVhJLUx0MjdRYUx2NXBXVjFwOEpLcVoyZlY3eDA1Q3pqblNnRHpqZ21aX2dYY1ZsV0FCcWhHQ3RfWmFtNTNBZE1JZ3VKaHV5OFM3U0VEWHpNYTRjOGNLaGtNMVpLYnZ0TGlPUG9oSF9oOXhxOTc2UHRRSkJwUXd4YWtlNnJlbTloemJUZlMtYURhTl9rLVNSZm5FM1p3b2oxd0N2ZmY5Z3R1N25qd1hmbURDU3Y?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 10:31",
@@ -283,6 +393,17 @@ window.TRACK_NEWS = {
    "isNew": false
   },
   {
+   "t": "2026-12-31 05:45",
+   "d": "2026-12-31",
+   "track": "app",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "Palantir Technologies Inc. (PLTR) Gains As Market Dips: What You Should Know",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0VmZWo1N3FqRG1tUHYycld2RndLQ1gxd2xITUktb3hua09oakc5MFpqaFBlMW5relJpTHUxcTRfUFo1cmZsUU9tY0dnWmpzWnlETlQ0ek92aVA1c3JjUEdXQzZUay01UG5WYnVXNlZYXzI4T3JldVVEaUllT21IcjExNklOcG1TYi12XzI5eV85ZW9OalpWR1NWLUFIU1pzclp3?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
    "t": "2026-12-31 05:04",
    "d": "2026-12-31",
    "track": "sec",
@@ -291,7 +412,7 @@ window.TRACK_NEWS = {
    "title": "Why Cybersecurity Stocks Okta, CrowdStrike and Palo Alto Are Climbing Wednesday, and What Wall Street Sees Next",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRi0xdlJSX2hGaE1uVUQwLUtvelVRMkw0YXlkRURzMFR4WWNJd2tjVloxMzZwQkxxY2FRbFZiZXVDcG1Obm1rZG5xZWwzaXNCY2NISFRBQUJ6Um5LQkZPMzlZS28wSHVSTHlUSEI0YWZNVHg2U2NySFJWaTVheXF4ZU9GS0dCVV9iWXU4QnI1X193NFVpVnRrWUltWkJjaTgyTldNM2otWEg1Zw?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 04:53",
@@ -313,7 +434,7 @@ window.TRACK_NEWS = {
    "title": "ServiceNow Is Down 45% in 2026 While Shopify Is Up 14%: Which Is the Better Buy?",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVDRTNlB5TnhKMGo4U0JWQzN4Rk03ek5ZOU5RbzAzVGZCUmVtWDg0c1BfamlfTTNEcW1NS1ZyWHhrb3dKbEFQS0Vybm5LLTcwT1dqSWwxWFp3Y2pib1lFbnd4S2M5QmV6WFRXTEdGSU83NEYxQnJSdlc4aVhWRTlFREdUTTA1bEp0WkxUU1FIXzZPb1J1bkFWdHZ3?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 03:48",
@@ -346,7 +467,7 @@ window.TRACK_NEWS = {
    "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUk93VzRPeW1LMkZsaE1qRnZxTkZqU2p6TDJiTU12NzRwUmJjbUl4VFcxdktoR01BdDRjazRhSHg3amRORUtFa01aV3RIajU1YUw1V1NKcjVhLTNSWkNtWXRxbk9ub0Z6UVF5OTJZQmRxWTRyUUFBT0k4cUotTzJhYzViVTVobGQ2NjZ3U3BQZU9MN28xa19JMlJOMXQ1Y0VBR05QWFN6Ul9HTm5WbUdCZ3VrRHR2Qmk1SnVoLVhLMXhJemxqaHc?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-31 02:58",
@@ -434,7 +555,7 @@ window.TRACK_NEWS = {
    "title": "Wedbush Has a bullish Message For TSMC Stock Investors",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOE54UjlQTXVyLUhlS3ZIZVo4UUtYblRmakpjWGxrQXFkY2NQZGEyWEZoSFBBeEtWV1pQZUhmaEZZSWhDbGlhQlNrcHdjQ0Z1bnppS3NNc0w2ZlJUMm41b0JNWVZhd3ZZcWVxUmV6Y1NFVk5YYmQ3MkNXd0VNWHdGT2VyRjdWdVhLMVZoV2tGeFhXZlluVTJDUkF1ZFF0UTRT?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-30 23:02",
@@ -445,7 +566,7 @@ window.TRACK_NEWS = {
    "title": "Coinbase Confirms $87.5M Solana Exploit — Hackers Began Testing the Attack 19 Months Ago",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3E4b1BxSTVlSUIxaldFb0tPb3RFV3JDLXo5U1AyZDAwcXgzWjV6enc4X2d5RXV1M2piQTNoa3dHTE5hZlh0VFkxOTh0aS1NNG1jM2lkbW9lcFJRUnc3OFlTUnRsN2pUUGhYTVhiUm56TmgzQmNDNHBfYnlhVnJrQUlqUE01SUt6Z2lJUGZNWGtNVll0Rmx5QnJjQQ?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-30 22:33",
@@ -536,6 +657,17 @@ window.TRACK_NEWS = {
    "isNew": false
   },
   {
+   "t": "2026-12-30 20:52",
+   "d": "2026-12-30",
+   "track": "sec",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "CRWD vs. PANW: Which Cybersecurity Stock Wins for 2027?",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbnR4STl6alpsWXQtS2lxRHNmZVVFNWdBQmFfdHJxSWJ2akRDeGNkM3hVTjR5S2FNSHU1RURCVy1qQ1dsTjBxdUZWSWFjWkJUT2k1eVA5aS1mTVY3alV1MHZic25rY1NsMXQ5bXBmQVZVejROcDRSUDJSbS1LT1RZZHhzY2h3ejNuZWNqekxKR3pTZnFXSTE1MGpDSXo4QQ?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
    "t": "2026-12-30 20:46",
    "d": "2026-12-30",
    "track": "cpu",
@@ -566,6 +698,17 @@ window.TRACK_NEWS = {
    "title": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmhxQnU4NUFvdU5NWkwzNF83MDVTSVMwSlhjZDJWSm5Ub2MxZHVmLVg0akxmRnJyUXdsUmJOMnlMSWswQ1B0M3lncExqVzA0dWFJYWEzTVFwVkVYaTJ5OUxYUmhBSk9LYlhiLTBzTHJvelliWGh5UzBxV2RyYVJ2V3EwUFdXZmViMTFINEZlZmlIYnJGcVFFUEtR?oc=5",
    "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2026-12-30 18:20",
+   "d": "2026-12-30",
+   "track": "sec",
+   "kind": "media",
+   "src": "Reuters",
+   "title": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5",
+   "snip": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil Reuters",
    "isNew": true
   },
   {
@@ -1050,7 +1193,7 @@ window.TRACK_NEWS = {
    "title": "Edge AI Wearables: Key Trends and Expectations from CES 2027",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWVfZnJLNWdqekJPQ3ZKUEZoV1huWWVQc2VpX096b0tSOFJmdjEtTE9FRmRpQnBZaHZDUHNXb1RLX3ZEYWo2N0pYaDdTUmVhcEpBNmZha3NSbVJYLVBCMVNZVjQydW1faFIzYnBIRDdoWkxtY2pIaDU1eDV0R3VNbWkxS1pYX05jb0dRVmk2dm5GOGhLV1BMUlBKN1l1bi1QS3B3ZFhJdw?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-29 11:23",
@@ -1183,6 +1326,17 @@ window.TRACK_NEWS = {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOWdVTGZldTJzVm94TTRYUDFIa09VMEZwSV80UnJCRk5GOFVZMk9CNGFWVDBnQ3NzRm0waWFvaVVUWmpobXVJWHJ1OC1CejBXMEdQZ1FqQk81X0htVFctV0ZQTmtUU1pwd0M3QVpVQjNxRHpVQkROd0todUdnbm9sOXppN1hqZEVQQnpyYW1aLWNRbEFBRFRZMWF1dmx4MkJydFdIR1JYS3R1ODIwb2hMc2FB?oc=5",
    "snip": "",
    "isNew": false
+  },
+  {
+   "t": "2026-12-29 04:36",
+   "d": "2026-12-29",
+   "track": "pkg",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYU5WWWJxV0p2bkVZUDV5R0hCNHZWM1VwTWdDYWdNdTdDR3BxWUt0Yk5SWkFFQ0lCRUs4bnVxLXBwQlVtalE1YUtvNmFMSTJHYWFzUzdWbWkwTi1SenNnNWFucU1uSGZfdlE5aUg0emZjZWFWRHFVQWxzZkpoSEhwYkR5SzdsSzdZZFd3cS05N1VRTlNX?oc=5",
+   "snip": "",
+   "isNew": true
   },
   {
    "t": "2026-12-29 04:33",
@@ -1457,7 +1611,7 @@ window.TRACK_NEWS = {
    "title": "Will Smart Glasses Ban Change Meta Stock Narrative",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzFFZVBCV3k5Y2Z4M0NFQjctZnFuSGM5NVVZaVNXVGRYZjFiS09WTFphLS1oZTUxQ2dvUllmYkhsYmJIdjRlYkZVZ0F4UHdXWTA4dElVamR0aTdxYUZ1N3VlUjhQXzNsQlZwblBHbm05ejExMURUaHM0a1hWN2c3VzZaOXFkajVyZ2ZDVFBuQkoxbFY1YmxXRUlB?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-28 00:00",
@@ -1600,7 +1754,7 @@ window.TRACK_NEWS = {
    "title": "What Does Meta Platforms (META) Dutch Smart Glasses Ban Mean For AI?",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjd5WFN1dkNpMm96NUpGWllKZjUtaERSWFYzdUNHMDZpYjF2aTJvdHNqb2dNLUVlYlNiSkQ2TkhJV09Td2JMaEpId2t4VGI1cGcwMzUtc0VBQlc4NVdHWUNwRndnaU1UdFEtSFRGTlZCZHAxUzljWXh3RE5HaVd3YmV1WjBYWG14dEU5LUtwbGE4c0FTTEN6Zi1n?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2026-12-26 07:55",
@@ -6505,160 +6659,6 @@ window.TRACK_NEWS = {
    "src": "Seeking Alpha",
    "title": "Apple looks poised to outperform in 2027, Citi says",
    "url": "https://seekingalpha.com/news/4682151-apple-looks-poised-to-outperform-in-2027-citi-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 21:26",
-   "d": "2026-12-14",
-   "track": "infra",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5",
-   "snip": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 21:26",
-   "d": "2026-12-14",
-   "track": "phy",
-   "kind": "media",
-   "src": "Nippon.com",
-   "title": "DNP, Startup to Collaborate on Humanoid Robot Development",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LQ1MwTFF5SG1xS2pMZDRCc2IzaHkyUFlkcnBSdko3T2JqeUtma005NUpPYnFoM3kxUGQwZkhETHE5ZUtkN25IZUVNVjNxTlNmY05nOQ?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 21:13",
-   "d": "2026-12-14",
-   "track": "phy",
-   "kind": "media",
-   "src": "Gasgoo",
-   "title": "Galbot Unveils Full-Sized Bipedal Humanoid Robot",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVUxbnJuSzdSUksxS0gwYzQtLTVBdjNVZ21fcWlER0ZwWWRKNWJvRndyMG9DeHNpRDMtazlQcmxMT1NtTzdMQzUzNXZqaldmeENCRXZwQm0tRF9SRUkzQzFUOWNZdGp0Sm1rQ19yS2o0RUFERm5fZEc1UXdqYUdMSGVGU0x6djVXZWx5eWhldlZyNVBIMDN0LTZyTXZkSVN0cEpZZzB1QmdiVHZzWkZj?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 21:09",
-   "d": "2026-12-14",
-   "track": "phy",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "Agility Robotics (AGLT) Jumps Before Updates As Valuation Questions Still Linger",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcEdVRlVsdXBIUW50YWx0YW1sQTJvMWJvQWNMS0tYZ1JPb2ZScnJiVEVOeWN2b1FWV09fd1JiYXlRVkxNNVJaejRiWnZDZUIxZGZmVlJ6RzhUcFFmNDI4dU1NVkF4ZWN3U2dOUGVuNXUwVW4ybVFDQXJZdzR4SHRyWHpTYktMRW9pOTQ3X3pJQ1BxRGlNQndHMFA1UDZqQzFVc3c?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 21:02",
-   "d": "2026-12-14",
-   "track": "phy",
-   "kind": "media",
-   "src": "InvestorPlace",
-   "title": "The Next Humanoid Robot Winners May Not Build Robots at All",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzNYZHVFckhMNjlNUnBMUG44QlRZRHZ5T2ZHdFo3eHlWU19JZDJfM0FqQnNhNXZiXzBuamZaTEdlT05zaGdMT3VRUlB5WVNMRlFWWDlySnRSQXhiWjh3Z2NwSDJkd21PTVBLbkpQVjFDRUZCRXRja1pmREVSWHM4WThGcUx5aDdERE1qNE9WUDVhSlpzYzBXUFZCLWZjZF9UQ2thOFhB?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 20:52",
-   "d": "2026-12-14",
-   "track": "app",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
-   "snip": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 20:48",
-   "d": "2026-12-14",
-   "track": "sec",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "Top AI Cybersecurity Stocks to Buy as Digital Threats Keep Rising",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXprU0RwczVIOV9kQjh3dERiQXJDcTQ0RDFpOW9MT1pUYU9PZjFQcXNkVWNqOC1XTklCWlNQVFdRMFpvZm1ucnFoRVdyX2xiVjB5UTgwb1RULWdJczZVMEFpcFZ6QUVaOXpFOXhuVmRNSHdGbHd2dE1vdnhLaWM3N1RJdk85WFh0Ul9iZnFtUElsNnBWQ0NVeUdxYw?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 20:38",
-   "d": "2026-12-14",
-   "track": "infra",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "China's H3C plans $1 billion Nvidia product purchase-credit guarantee, down from $2 billion - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeHU1WEJibHdqcGNTSWFzamQ4SW1Nb3pTSnc4QTczWFdkVEl3Xy1FTGVrUE1GbVprSUpFWk9mMHJteVVJa19RUHlVam5UY2Q2TnU4Qy03U3BtczN3V0w4bTdHWTZVWG9NWDYxeUh0SDlGV2o2ZkNwSlpRb0hXSkRDaTB3NzJCdDVJemN2bl81a29Zc1JiWUMyZU5PcVdUUGJVVW02RkRKb0w5WGRWbTdtLXRtZms5M2FVYnEwTGY3dHpEUkxXN2NLbHl2U3pRR3lK?oc=5",
-   "snip": "China's H3C plans $1 billion Nvidia product purchase-credit guarantee, down from $2 billion Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 20:35",
-   "d": "2026-12-14",
-   "track": "phy",
-   "kind": "media",
-   "src": "Yahoo Finance",
-   "title": "Buy These 3 Bigwigs With Extensive Robotics Applications for 2027",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORFZqVjVFTjNxYnNsbjBhOGFuS1piX2pLd0hiM0xNbEJVcnpaenlLM3JZZVRzZXNWQm5uZ3NxMkdraDR6bFNzQzQxRFgxWDQ4c3NaczJRd3Fucmo3MXY0bUtLdVZkS0hUVE5fWC1iVUFHekM4M1ktOWJzenRtNEc3YkdlM2ltVDREbEVxa2k5MC1NbFFYMm16dFBlUnVxdw?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 20:24",
-   "d": "2026-12-14",
-   "track": "phy",
-   "kind": "media",
-   "src": "AI Insider",
-   "title": "Atom, Dai Nippon Printing Partner to Develop Humanoid Robots in Japan",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTzJvV3dTc0Q1Q2R4NzFKUklJcU1VQm1hRDVVVzNZc2JmNzNMZ2VIcGlnR2YxRTEtWFhuRU9fZWZ6TUJ3SVZ1SjdnLVZ2aXEwSm5mZzlfaGotU1pHTWd4MjhhS2NNVFZ6SDM1S1lnNi1qdjlCMXpHUnRyWFZ2WFhGcWxLR0JYejhETGRXallqQThRekFVdXY5b3dMaDAyYkdqUUtZSFdBYmsxQQ?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 20:12",
-   "d": "2026-12-14",
-   "track": "app",
-   "kind": "kol",
-   "src": "Dan Ives（媒体转述）",
-   "title": "Dan Ives on Palantir's AI leadership and growing enterprise demand",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNk5fNDNWYXhuZXFjOWN4bnJtdG9WRE5SSFE2Z2hpek1wYzBuUE96SzBiMmljSmhYNlJHcHY1eGJnemNkX1FrWjRBcmx1Yzh6RDZualV5NFpLbVBQenVrSTVGZTU5SjBxejRqYmhnbmlQQ0FuMDVveWtDZ0ZBdGJDY19tZTRtWHVNZ0d3eWVvcmpiSnZGdnJEMWJ6Wmg1VjNzR2E2VDVpMzJKeEtT?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 18:24",
-   "d": "2026-12-14",
-   "track": "cpu",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "Ukraine's farmers face 'perfect storm' for next year - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1lyLTZ4a3ZJVEtWbi15UnllcGZ2UnhvbXJxSWYwVS1XbkkxdFE2dWxMVHBqSXR6UlRWdmxCQW13dXg2azVYWUlSN3hINl9RZktNZnB4S0pNSVNiOFk2YnBPeGJQWGkyeFQxeEhBOXo0MjhIZWo1ck9neW4tc0FjQkVvSmd0VkxtUktYTGZsVjZpbW5jbExNbnZhZEs1MmEtQWpUWQ?oc=5",
-   "snip": "Ukraine's farmers face 'perfect storm' for next year Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 18:19",
-   "d": "2026-12-14",
-   "track": "infra",
-   "kind": "media",
-   "src": "Forbes Middle East",
-   "title": "Omantel-Led Consortium Plans $1.5B AI Data Center Designed To Use Nvidia Chips: Report",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN2hadzNQRkRIWDEyOGc2TGRMdDZMNjhYU1JoVHhKN2QwSWtGVkpmNDVBVUNPZ21Ta2tqSkY0ZlZIOVlaNVpRd0g1OVQyUkpLeGtuT3lEYmJ5b3pfY0JGLVNoSEFTdzE4ZU9sanNmUVNuaFgzU3o4aXRlWml4U3lzWDBfbU9tblo1ZlA4eHNpSGdEMWJVaHV3VU9QMWJiTlhMRjZDYjRLTnd5bFJmLWJvYTJ4VVhlWlJMLWxzY2lhaFdXcjkxZ2FvdmZ2eWpmVG9aNHgyMjNsNDFIb1poUlhwZHJsUXNfeC1Qdl8tN25mb1pWblFQQ0hRc2ZBSnJqUQ?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-14 18:04",
-   "d": "2026-12-14",
-   "track": "fin",
-   "kind": "media",
-   "src": "FinTech Global",
-   "title": "FDIC final rule opens stablecoin door for US banks",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPemNqbGN0OHliNF9zUndvdXVRdzZBYlFEcC1BYUM4YXJ4bnBoRFdFSldYNWx5OWdVZGpWODhWTWZ5Qmh1dkx5SjJ3dExKSmlMTHRxZUV2VG9fdWJJcmVxWklReHJMYnJZYnlyTVVNM3VFZHBiaVo4Nk9YUEgtbEZCM19ibno5Y0tDd21teHdR?oc=5",
    "snip": "",
    "isNew": false
   }
