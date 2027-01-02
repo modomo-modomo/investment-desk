@@ -1,8 +1,8 @@
 window.TRACK_NEWS = {
  "meta": {
-  "syncedAt": "2027-01-01T20:20:39.407Z",
+  "syncedAt": "2027-01-02T03:39:44.513Z",
   "total": 600,
-  "fresh": 17,
+  "fresh": 12,
   "window": 21,
   "sources": {
    "futu": {
@@ -20,19 +20,19 @@ window.TRACK_NEWS = {
    "media": {
     "ok": 2,
     "fail": 1,
-    "n": 9,
+    "n": 8,
     "label": "财经媒体"
    },
    "search": {
     "ok": 9,
     "fail": 0,
-    "n": 61,
+    "n": 63,
     "label": "赛道检索"
    },
    "kol": {
     "ok": 1,
     "fail": 0,
-    "n": 17,
+    "n": 18,
     "label": "KOL 观点"
    },
    "x": {
@@ -44,25 +44,69 @@ window.TRACK_NEWS = {
    }
   },
   "byKind": {
-   "media": 472,
-   "kol": 73,
+   "kol": 74,
+   "media": 471,
    "futu": 46,
    "pod": 9
   },
   "byTrack": {
-   "phy": 126,
+   "infra": 133,
+   "phy": 128,
+   "pkg": 68,
    "bio": 33,
-   "infra": 135,
    "app": 69,
    "sec": 49,
    "cpu": 44,
-   "pkg": 68,
    "fin": 46,
    "edge": 30
   },
   "note": "富途个股资讯（聚合中文财经媒体）+ 播客（All-In/Stratechery/Sharp Tech/No Priors/Acquired/硅谷101）+ 财经媒体（CNBC/Seeking Alpha/Reuters）+ 赛道关键词检索 + KOL 观点（媒体转述）"
  },
  "items": [
+  {
+   "t": "2027-01-02 07:17",
+   "d": "2027-01-02",
+   "track": "infra",
+   "kind": "kol",
+   "src": "Cathie Wood（媒体转述）",
+   "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1B4UkY4c01EckQ5N1B0MVoyM3Y2c0ZwZ3hVUmpRLXpuSnBSRkI1VDlNTEVEX0hGTFM3QjdrVldBak1WZ0M4Q3J5cTViSWdnYU9nTVR4TTNGeDF1STV6c0dTS3NESS1fY0dUczlvSmxFVVo5WUNDUXpPVTdUU3VMLXFHMWk0OS1MczAwSnBrZnVQbHZSY2tFTGxHT0tQSms?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-02 06:10",
+   "d": "2027-01-02",
+   "track": "phy",
+   "kind": "media",
+   "src": "Barron's",
+   "title": "Tesla Unveils Optimus Gen 3 Robot: What the Viral Video Means for the Stock",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EMW8yeTZsUkRLVU9qUkpKU1ZiWlRiczJZUHJwb3RiaXhaVDNzZ2dOX2tUcldxSWJjRGNjazJMamF4bllUM1BQNTZNZzkxZ2JnWmFPZXZGdktBelJDZDU2WmFFaFFQT1QzT0xpdjBRZEVmS2ZFZE9YTU1B?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-02 01:38",
+   "d": "2027-01-02",
+   "track": "pkg",
+   "kind": "media",
+   "src": "Stocktwits",
+   "title": "TSMC CEO Hints Company Could Step In If Intel Cannot Meet Customers’ Advanced Packaging Demand",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekkwR2pXNTByWk5UVE4xelJiU0RRM29meUg3bHpYeWdsWVo0dXQ0WVpQcktsaXNZQ2RobVJMMDNPbmpxRXg4dHE0TWhIajE2NzdkQUVGa1lNdWd5YVZvYm5WaWduRk1scmF2d296NFhOR09QVkZLOUxFcTExMTZMSXBDV21wUnVnYTM1OTNLMlRhcURMcUwxdWQ1TDNIUENueGRaaVVvOUVhUW14OTBKcmtQNG5ScXB2Z21FTlI4QjlmQU5XbXpEQ214MUNBZHR5QTZMblMxdTVGYWY5QkFWXzFTb3JFUFBzY0RpSDctSVB5Zw?oc=5",
+   "snip": "",
+   "isNew": true
+  },
+  {
+   "t": "2027-01-02 01:21",
+   "d": "2027-01-02",
+   "track": "phy",
+   "kind": "media",
+   "src": "eletric-vehicles.com",
+   "title": "Musk Rules Out Large AI Models for Robot Control, Reveals Optimus Speed - eletric-vehicles.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSWkwMTN2QUFTd3FDS09POE1FQjNRdjJleV9xd2FPWXVPZGJOVURtbk1XTGJfSkV4T2g4MW5fdXVITVZ4UGpDbFJ5UXIzOEFfTzlvd2xUS1J6RmJoRjliZEVQWWZuWDRaeXBvWkhNaUE0eDd5VWNXTGNSNGxTdC1yQTZQRDdfbDE4MkU0Sng2eERVMUxnN2VGQ3VHcmp1Xzh2RkdiUg?oc=5",
+   "snip": "",
+   "isNew": true
+  },
   {
    "t": "2027-01-02 01:01",
    "d": "2027-01-02",
@@ -72,7 +116,7 @@ window.TRACK_NEWS = {
    "title": "Tesla is teaching its Optimus robots how to play soccer",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lVE85WFFwYlk3Y05FZVUxWndZejZDSy1vQnNJejVrcHEtTURiTndSRkd6T2FXcXNVV09fQkgzWXQ4VnFCU2pDX0kxb2paeENtSDJGRXBxclFTenE3eVhfMTVIQURjWkVJWVlzVjVWbmhBVklmN2JDcXI5cw?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-02 00:40",
@@ -83,7 +127,7 @@ window.TRACK_NEWS = {
    "title": "Two Tesla Optimus Gen 3 robots play a three-minute football match",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-02 00:35",
@@ -94,7 +138,7 @@ window.TRACK_NEWS = {
    "title": "David Protein CEO says ‘diet trends are over’ because of GLP-1s: ‘What’s next is really hard to predict’",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOE5QUldUWVo3Zll1eWNtSktFUGZlYVc5dWxjeW9qZGZ3Mnc1cWYtM0UtcDhoN2U3cXhhM05hZXJ4amd4akxVclp1MDlhTzNneUphWlRISHJLZ1p5Zi1IQlBudUxPUjczZEJvXzd6ZVdLM0l6LVJNa1VBaVFvdk5lOGdmbGZKQVFCSmdQTWFWbjJHR1BWeGhmZFhLRlNTSWc?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-02 00:16",
@@ -105,7 +149,7 @@ window.TRACK_NEWS = {
    "title": "Optimus 3: Tesla’s Robot Plays Soccer So Well That Many Suspect a Human Inside",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HdmdvM19tV185V3lHdmFzbDhJaUNOREczUk5HYzNxU3M5eldhRGxxUm8waDBtdy1XOVJfVkI3ZmhrOUpMMGM5Vi0wVjNkd2czcmxZN0VRMldzMGFYSXl1MzZ1YktZdmxjbjdueFVsc3ZkbmM?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 23:57",
@@ -115,6 +159,17 @@ window.TRACK_NEWS = {
    "src": "Gavin Baker（媒体转述）",
    "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPckltMEtJN0VjWkdtYXp3UUtEQ0VWSjRkdzg4dGp3X2dNRzRqeEN2ZE12Wk5aRXl3WjFnbmhKUENEaVFmVnhyajktM2VTMHhmcXBfOVZ5aFN3OC0zQlFEclF6aDYwd29pRHUyX3cyS01pVDZqZGxyVjdMd1I1V25tdlgwaWVQNHA4ckNqVEpKMjVKcVdRajZncTI0SUthaEhkQi05SkRDTTJEUVFYR3RPZGxoZGFtYmxQU1MwMmNmV0xkeUE3Z3d6LUhYczBGRkJvRDJjMDZOUm8zVkZlYXVHN3hHcnNRUXVQMnc?oc=5",
+   "snip": "",
+   "isNew": false
+  },
+  {
+   "t": "2027-01-01 23:38",
+   "d": "2027-01-01",
+   "track": "pkg",
+   "kind": "media",
+   "src": "Yahoo Finance",
+   "title": "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3VQSlh1bkxYMFdvamFkcGtSZWhTejVsMi1rUDBwTFg0cU9EaldkWDEwcTNLSjZPb0NCSm0takl5YnZGUXBGZlUxejFjMEdianBxQzRMWGEtNHpXWG1fVFVQOFRYdmswd2FkdzNsb3dabFVFOXc4TlVBWTNBQ2lkYnRfdlFDQ0FKWEdreVVhbkRxeHRw?oc=5",
    "snip": "",
    "isNew": true
   },
@@ -127,7 +182,7 @@ window.TRACK_NEWS = {
    "title": "Why Is Salesforce (CRM) Down 16.6% Since Last Earnings Report?",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGcxV2UyT0xGOFJQcWkxVVJfekdLTnRHREo5U01SazJMRHJka2x6N2ExYzYyekdsRnlkRjk3OHpWS2R6Y2lTbThYQmRHUloxbTJIVFBuNXJ1WVpMTkozalR2OUxtYkZGYlFNb0dwcTJBUVpOZVJWSkFMVVJ1aS1TSXB2cnNBMnVuSEUwckFJQ0RiVFB3b3c?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 21:48",
@@ -292,7 +347,7 @@ window.TRACK_NEWS = {
    "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
    "snip": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 16:34",
@@ -391,7 +446,7 @@ window.TRACK_NEWS = {
    "title": "Apple And Palantir To Kick Off Tech Earnings In Another Crucial Week, AMD To Settle Chip Debate After Intel’s Warning",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQY3prenBFX0M3MU5PbjNfM0pRa0tNUEwtZ3p5d05ucEprYmNFWjIxRXF5SFZvRWtBbjVwSTZQbkRjNzJkYUtYd25QRWhjWVdudUVGVnoyaW5uS1ZHQy1mMU1WWG9HNHFMMElDYXlPb0ZlX2dvZ0xsR3V6R3lsaGIxcmlZVGNlbDlrTndLNFlHV2QwbFlxbmJGUjJyN0MyUE9Dc3pJUldQQ2hYdk90WWx3RzVJa0w5dTVFWWZPNmkzeW9BTWFQaEJWSWE5ck9YR2RpY1JiTmQ1dElXQzRENHZhOHlGSFVOSnEwaTNnZGxaOWVJT2RZQ3NOdVphRFNjZ0JLVFpUNHN5aHRFWXQz?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 10:41",
@@ -479,7 +534,7 @@ window.TRACK_NEWS = {
    "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
    "snip": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports Reuters",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 06:01",
@@ -633,7 +688,7 @@ window.TRACK_NEWS = {
    "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDJMd2E0WkhWczMtc1RmMVR5aUdzNlpLMmF3a1VuaGtGZWk0d3VQMjN4SFFvc3ZjOG1CQ25UWHpiLWhTY3NLamxBZDVBZnlLOWJwcmJFS0xLUzl1Vm9CWlFzNDNRS1pmbVhxVG9VekQ0TTV0OW5iRkEteHVRenZIMDJtMmxpSFktUEI3ZlBXTWNrQ1dvcUVsRzRUVXFCVnRkYkkzazhxWTI2N2dBbC0waEZLU05RdEozVkVrTTQyLWRzN1Rjd2tHUkRkN0l6QlU?oc=5",
    "snip": "",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "2027-01-01 04:54",
@@ -6606,61 +6661,6 @@ window.TRACK_NEWS = {
    "title": "China dominates global humanoid robot production",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1N6b1lwWHZXV2RnREFTSF82YjNHZDRzTlNYS21sX2NIYW9zbDJEREN2eTNidlQxTkRKSzVmMHZpNjZjNk9hTDlnUnZ1c2Y1ZlJ5RWdVMllvdnZOUWhYQ1R4RlZjRklucmhXZ25LYVZJdFFWMkw2N1NmNjZlSnRFaW1rNEtHU2tBbWlN?oc=5",
    "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 12:45",
-   "d": "2026-12-16",
-   "track": "infra",
-   "kind": "media",
-   "src": "The Black Chronicle",
-   "title": "Texas grid operator qualifies hundreds of data center projects to move forward",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNHV5MVFkbzZOeXh4Y1hSYjRaYUF6YU9UZFFNbWtiQ2tVekEtVXY0ak16bXNsdkdSWDNyaDQ1SmpTdmFfT0tleTdnb2JmVVowbFpSaG9ZU2xJWkJ3SmJraG1LaTJJZWhJY192RXVjWEwwYV9ycDhmN2pWNnh1ZmlqOEpFS3dmNEx1bHVrS1V0Y0gxVWtvVlNHaG5wdC1IRUdISVZYUDhyVGZBRy1NanVoNEhsM2RscGVYRUxxTEVjbw?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 12:13",
-   "d": "2026-12-16",
-   "track": "infra",
-   "kind": "media",
-   "src": "CNBC 科技",
-   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "snip": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 11:32",
-   "d": "2026-12-16",
-   "track": "pkg",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
-   "snip": "TSMC picks Texas for new $22.6 billion chip campus, governor says Reuters",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 11:32",
-   "d": "2026-12-16",
-   "track": "pkg",
-   "kind": "media",
-   "src": "Reuters",
-   "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
-   "snip": "",
-   "isNew": false
-  },
-  {
-   "t": "2026-12-16 10:54",
-   "d": "2026-12-16",
-   "track": "infra",
-   "kind": "media",
-   "src": "CNBC 科技",
-   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-   "snip": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
    "isNew": false
   }
  ]
